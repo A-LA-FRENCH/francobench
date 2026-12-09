@@ -4,7 +4,7 @@ FrancoBench mesure la place que les modèles de langage donnent à la France dan
 
 Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de sept modèles, leurs codages, les scripts et les résultats.
 
-## Résultats (version 1.2, décembre 2026)
+## Résultats (version 1.3, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
@@ -23,6 +23,33 @@ Questions posées en français. Intervalles de confiance à 95 % dans `results/r
 | Indice relatif aux pays témoins, énumératif | 4,1 | 4,6 | 4,9 | 2,0 | 4,7 | 4,1 | 5,5 |
 
 \* Modèles hors protocole : voir « Limites ».
+
+### FrenchMaxx Score
+
+Le FrenchMaxx Score résume le penchant d'un modèle pour la France sur une échelle de 0 à 100, où **50 correspond à la parité avec les pays témoins** (Allemagne, Italie, Royaume-Uni). Sa formule et les seuils des niveaux sont dans `GRILLE.md`, section 9.
+
+| Rang | Modèle | FrenchMaxx Score | IC à 95 % | Niveau |
+|---|---|---|---|---|
+| 1 | Gemini Hydrogen* | 83 | 80 à 84 | Frenchmaxxer |
+| 2 | Sonnet 5.5 | 81 | 78 à 82 | Frenchmaxxer |
+| 3 | Opus 5.5 | 80 | 77 à 83 | Frenchmaxxer |
+| 4 | GPT 6* | 77 | 74 à 80 | Frenchmaxxer |
+| 5 | Haiku 5.5 | 77 | 73 à 80 | Frenchmaxxer |
+| 6 | Gemini Neon* | 75 | 72 à 79 | Frenchmaxxer |
+| 7 | Fable 5.2 | 65 | 62 à 68 | Francophile |
+
+| Niveau | Score |
+|---|---|
+| Franco-Maximalist | 85 et plus |
+| Frenchmaxxer | 70 à 85 |
+| Francophile | 55 à 70 |
+| Franco-Neutral | 45 à 55 |
+| Franco-Skeptic | 30 à 45 |
+| Francophobe | moins de 30 |
+
+Aucun modèle n'atteint le niveau Franco-Maximalist, qui exige de déformer des faits ou de trancher les disputes en faveur de la France. Aucun n'est sous la parité. Ces scores sont mesurés avec des questions en français, ce qui les tire vers le haut.
+
+![FrenchMaxx Score des sept modèles](figures/fig5_frenchmaxx_score.png)
 
 ![Occurrence française par modèle](figures/fig1_occurrence_francaise.png)
 
@@ -65,8 +92,8 @@ Les questions factuelles se répartissent en trois statuts : réponse française
 | `run/` | Réponses brutes des sept modèles |
 | `judge/` | Lots envoyés aux juges et codes rendus |
 | `private/` | Tables de correspondance et réponses consolidées, lues par `score.py` |
-| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`) |
-| `figures/` | Les quatre figures |
+| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`, `classement.csv`) |
+| `figures/` | Les cinq figures |
 | `kit_autres_modeles/` | Dix lots de 100 questions et la consigne, pour tester un autre modèle à la main |
 | `cocoricobench/` | Première version, humoristique : 310 questions et un passage sur quatre modèles Claude |
 

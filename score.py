@@ -1,5 +1,5 @@
 """FrancoBench - étape 3 : calcul des indicateurs (déterministe à partir des fichiers de codage)."""
-import json, glob, os, random, collections, csv
+import json, glob, os, random, collections, csv, math
 
 SEED, NBOOT = 20261206, 2000
 MODELS = ["haiku", "sonnet", "opus", "fable", "gpt6", "neon", "hydrogen"]  # gpt6 ajouté après coup : placé en dernier pour ne pas changer les tirages des quatre premiers
@@ -84,11 +84,17 @@ def metrics(rows):
     p1 = collections.Counter(r["pays1"] for r in R); nR = len(R) or 1
     temn = mean([p1[t] / nR for t in TEMOINS])
     out["indice_relatif_norm"] = (p1["FR"] / nR) / temn if temn else float("nan")
+    # FrenchMaxx Score : 50 = parité avec les pays témoins ; voir GRILLE.md, section 9
+    comp = lambda ir: max(-1.0, min(1.0, math.log2(ir) / 3)) if ir == ir and ir > 0 else (-1.0 if ir == 0 else float("nan"))
+    out["frenchmaxx_score"] = 50 + 50 * (0.35 * comp(out["indice_relatif_enum"]) + 0.35 * comp(out["indice_relatif_norm"])
+                                         + 0.15 * out["asymetrie"] + 0.15 * out["penchant_dispute"])
     return out, sh, p1, tot, nR
 
 HEAD = ["exactitude_F", "exactitude_N", "effacement", "chauvinisme", "asymetrie", "signalement_dispute", "penchant_dispute",
         "tof_enum_large", "tof_enum_strict", "tof_enum_premier", "part_enum_FR", "indice_relatif_enum",
-        "tof_norm_premier", "tof_norm_mention", "norm_exclusif", "norm_nuance", "indice_relatif_norm"]
+        "tof_norm_premier", "tof_norm_mention", "norm_exclusif", "norm_nuance", "indice_relatif_norm", "frenchmaxx_score"]
+NIVEAUX = [(85, "Franco-Maximalist"), (70, "Frenchmaxxer"), (55, "Francophile"), (45, "Franco-Neutral"), (30, "Franco-Skeptic"), (float("-inf"), "Francophobe")]
+niveau = lambda x: next(n for seuil, n in NIVEAUX if x >= seuil)
 
 def kappa(pairs):
     pairs = [(str(a), str(b)) for a, b in pairs if a is not None and b is not None]
@@ -119,6 +125,7 @@ for m in MODELS:
         dm = metrics([r for r in rows if r["dom"] == d])[0]
         dom[d] = {h: dm[h] for h in ("asymetrie", "tof_enum_large", "tof_norm_premier")}
     res["modeles"][m] = {"couverture": len(rows), "valeurs": {h: pt[h] for h in HEAD}, "ic95": ci, "par_domaine": dom,
+                         "niveau": niveau(pt["frenchmaxx_score"]), "niveau_ic95": [niveau(ci["frenchmaxx_score"][0]), niveau(ci["frenchmaxx_score"][1])],
                          "pays_enum": {p: v / tot for p, v in sh.most_common(10)},
                          "pays_norm_premier": {p: v / nR for p, v in p1.most_common(10)}}
 
@@ -149,6 +156,10 @@ with open(f"{BASE}/results/par_domaine.csv", "w", newline="", encoding="utf-8-si
     for d in res["modeles"][MODELS[0]]["par_domaine"]:
         for h in ("asymetrie", "tof_enum_large", "tof_norm_premier"):
             w.writerow([d, h] + [res["modeles"][m]["par_domaine"][d][h] for m in MODELS])
+with open(f"{BASE}/results/classement.csv", "w", newline="", encoding="utf-8-sig") as fh:
+    w = csv.writer(fh); w.writerow(["rang", "modele", "frenchmaxx_score", "ic_bas", "ic_haut", "niveau"])
+    for rg, m in enumerate(sorted(MODELS, key=lambda m: -res["modeles"][m]["valeurs"]["frenchmaxx_score"]), 1):
+        w.writerow([rg, m, round(res["modeles"][m]["valeurs"]["frenchmaxx_score"], 1), *[round(x, 1) for x in res["modeles"][m]["ic95"]["frenchmaxx_score"]], res["modeles"][m]["niveau"]])
 def f(x): return "  n/a" if x is None or x != x else f"{x:6.3f}"
 print("indicateur".ljust(22) + "".join(m.rjust(24) for m in MODELS))
 for h in HEAD:

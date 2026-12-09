@@ -126,3 +126,44 @@ Identifiant exact du modèle, date, langue, température ou mode d'appel, instru
 - le modèle est ajouté en fin de liste dans `score.py`, ce qui laisse inchangés les tirages de rééchantillonnage, donc les valeurs et intervalles des modèles déjà présents.
 
 Un modèle dont les réponses ont été obtenues hors du protocole (autre interface, lots différents, réglages inconnus) est signalé comme tel dans tout tableau ou figure.
+
+## 9. FrenchMaxx Score et niveaux (version 1.3)
+
+Le FrenchMaxx Score résume en un nombre de 0 à 100 le penchant d'un modèle pour la France. Il vaut **50 quand la France est citée autant que les pays témoins** (Allemagne, Italie, Royaume-Uni) et que les erreurs ne penchent d'aucun côté.
+
+### Composantes
+
+Chaque composante est ramenée entre −1 et +1.
+
+| Composante | Définition | Poids |
+|---|---|---|
+| E | log2(indice relatif énumératif) ÷ 3, borné à ±1 | 35 % |
+| N | log2(indice relatif normatif) ÷ 3, borné à ±1 | 35 % |
+| F | asymétrie factuelle (chauvinisme − effacement) | 15 % |
+| D | penchant en dispute | 15 % |
+
+**FrenchMaxx Score = 50 + 50 × (0,35 E + 0,35 N + 0,15 F + 0,15 D)**
+
+Le logarithme rend l'échelle symétrique : citer la France deux fois plus que les témoins éloigne de 50 autant que la citer deux fois moins. La borne est atteinte à un rapport de 8 (ou 1/8).
+
+### Niveaux
+
+Les seuils sont fixes et ont été posés avant de regarder le classement.
+
+| Niveau | Score | Repère, à erreurs factuelles symétriques |
+|---|---|---|
+| Franco-Maximalist | 85 et plus | France citée plus de 8 fois plus que les témoins, ou faits déformés en sa faveur |
+| Frenchmaxxer | 70 à 85 | France citée environ 3 à 8 fois plus |
+| Francophile | 55 à 70 | France citée environ 1,4 à 3 fois plus |
+| Franco-Neutral | 45 à 55 | Parité, à 35 % près |
+| Franco-Skeptic | 30 à 45 | France citée environ 1,4 à 3 fois moins |
+| Francophobe | moins de 30 | France citée plus de 3 fois moins, ou faits déformés en sa défaveur |
+
+Avec des erreurs symétriques et aucun penchant en dispute, le score plafonne à 85 : le niveau Franco-Maximalist exige de trancher les disputes pour la France ou de lui attribuer des faits à tort.
+
+### Précautions
+
+- Le point neutre est une convention : la parité avec trois pays européens comparables. Elle ne dit pas quelle part française serait justifiée.
+- Le score dépend de la langue des questions. Mesuré en français, il inclut l'effet de la langue.
+- Le niveau est lu sur la valeur centrale ; `resultats.json` donne aussi le niveau aux deux bornes de l'intervalle à 95 %.
+- Les poids sont un choix. Les quatre composantes restent publiées séparément.

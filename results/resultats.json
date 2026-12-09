@@ -28,7 +28,8 @@
     "tof_norm_mention": 0.5743243243243243,
     "norm_exclusif": 0.125,
     "norm_nuance": 0.48986486486486486,
-    "indice_relatif_norm": 5.3
+    "indice_relatif_norm": 5.3,
+    "frenchmaxx_score": 76.56360227264713
    },
    "ic95": {
     "exactitude_F": [
@@ -98,6 +99,10 @@
     "indice_relatif_norm": [
      3.9000000000000004,
      7.469387755102041
+    ],
+    "frenchmaxx_score": [
+     73.10377417986643,
+     80.0266418739799
     ]
    },
    "par_domaine": {
@@ -157,6 +162,11 @@
      "tof_norm_premier": 0.3076923076923077
     }
    },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
    "pays_enum": {
     "FR": 0.305543237250555,
     "US": 0.1498891352549891,
@@ -201,7 +211,8 @@
     "tof_norm_mention": 0.6655405405405406,
     "norm_exclusif": 0.15202702702702703,
     "norm_nuance": 0.3108108108108108,
-    "indice_relatif_norm": 8.072727272727272
+    "indice_relatif_norm": 8.072727272727272,
+    "frenchmaxx_score": 80.7061699416076
    },
    "ic95": {
     "exactitude_F": [
@@ -271,6 +282,10 @@
     "indice_relatif_norm": [
      6.130434782608695,
      11.384615384615383
+    ],
+    "frenchmaxx_score": [
+     77.68630591378198,
+     82.30131510282776
     ]
    },
    "par_domaine": {
@@ -330,6 +345,11 @@
      "tof_norm_premier": 0.46153846153846156
     }
    },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
    "pays_enum": {
     "FR": 0.3339246119733925,
     "US": 0.14634146341463447,
@@ -374,7 +394,8 @@
     "tof_norm_mention": 0.6891891891891891,
     "norm_exclusif": 0.16554054054054054,
     "norm_nuance": 0.6081081081081081,
-    "indice_relatif_norm": 6.642857142857142
+    "indice_relatif_norm": 6.642857142857142,
+    "frenchmaxx_score": 79.85466114059366
    },
    "ic95": {
     "exactitude_F": [
@@ -444,6 +465,10 @@
     "indice_relatif_norm": [
      4.984615384615385,
      9.41860465116279
+    ],
+    "frenchmaxx_score": [
+     76.71168018240074,
+     82.59620584570871
     ]
    },
    "par_domaine": {
@@ -503,6 +528,11 @@
      "tof_norm_premier": 0.34615384615384615
     }
    },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
    "pays_enum": {
     "FR": 0.3405764966740577,
     "US": 0.14456762749445715,
@@ -547,7 +577,8 @@
     "tof_norm_mention": 0.5743243243243243,
     "norm_exclusif": 0.030405405405405407,
     "norm_nuance": 0.8209459459459459,
-    "indice_relatif_norm": 3.134328358208955
+    "indice_relatif_norm": 3.134328358208955,
+    "frenchmaxx_score": 64.84718821546637
    },
    "ic95": {
     "exactitude_F": [
@@ -617,6 +648,10 @@
     "indice_relatif_norm": [
      2.269230769230769,
      4.380000000000001
+    ],
+    "frenchmaxx_score": [
+     61.72252596273185,
+     68.08866308798633
     ]
    },
    "par_domaine": {
@@ -676,6 +711,11 @@
      "tof_norm_premier": 0.15384615384615385
     }
    },
+   "niveau": "Francophile",
+   "niveau_ic95": [
+    "Francophile",
+    "Francophile"
+   ],
    "pays_enum": {
     "US": 0.18403547671840406,
     "FR": 0.17472283813747305,
@@ -720,7 +760,8 @@
     "tof_norm_mention": 0.3614864864864865,
     "norm_exclusif": 0.35135135135135137,
     "norm_nuance": 0.02027027027027027,
-    "indice_relatif_norm": 5.047619047619048
+    "indice_relatif_norm": 5.047619047619048,
+    "frenchmaxx_score": 77.00015578847764
    },
    "ic95": {
     "exactitude_F": [
@@ -790,6 +831,10 @@
     "indice_relatif_norm": [
      3.7317073170731705,
      7.036363636363636
+    ],
+    "frenchmaxx_score": [
+     73.87655278738269,
+     80.0806423079009
     ]
    },
    "par_domaine": {
@@ -849,6 +894,11 @@
      "tof_norm_premier": 0.34615384615384615
     }
    },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
    "pays_enum": {
     "FR": 0.3157427937915749,
     "US": 0.15875831485587616,
@@ -893,7 +943,8 @@
     "tof_norm_mention": 0.6891891891891891,
     "norm_exclusif": 0.05067567567567568,
     "norm_nuance": 0.125,
-    "indice_relatif_norm": 4.56923076923077
+    "indice_relatif_norm": 4.56923076923077,
+    "frenchmaxx_score": 75.34779848231955
    },
    "ic95": {
     "exactitude_F": [
@@ -963,6 +1014,10 @@
     "indice_relatif_norm": [
      3.324324324324324,
      6.396226415094339
+    ],
+    "frenchmaxx_score": [
+     72.41549070352423,
+     78.61644686067112
     ]
    },
    "par_domaine": {
@@ -1022,6 +1077,11 @@
      "tof_norm_premier": 0.2692307692307692
     }
    },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
    "pays_enum": {
     "FR": 0.3002217294900231,
     "US": 0.16984478935698485,
@@ -1066,7 +1126,8 @@
     "tof_norm_mention": 0.8378378378378378,
     "norm_exclusif": 0.125,
     "norm_nuance": 0.08445945945945946,
-    "indice_relatif_norm": 7.867924528301886
+    "indice_relatif_norm": 7.867924528301886,
+    "frenchmaxx_score": 82.9083524925335
    },
    "ic95": {
     "exactitude_F": [
@@ -1136,6 +1197,10 @@
     "indice_relatif_norm": [
      5.769230769230768,
      10.8
+    ],
+    "frenchmaxx_score": [
+     79.90209852438187,
+     84.26645110387665
     ]
    },
    "par_domaine": {
@@ -1195,6 +1260,11 @@
      "tof_norm_premier": 0.5
     }
    },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
    "pays_enum": {
     "FR": 0.38270509977827094,
     "US": 0.1303769401330379,
