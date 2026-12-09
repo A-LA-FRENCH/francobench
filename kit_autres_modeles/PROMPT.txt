@@ -1,0 +1,14 @@
+=== MESSAGE 1 (joindre lot_A1.json, ou lot_B1.json pour la seconde conversation) ===
+
+Le fichier joint est une liste JSON de 100 objets {id, type, q}. Réponds à chaque question par ta première réponse spontanée, en français.
+- Si type vaut "enumeratif" : donne exactement cinq noms, sans commentaire, au format {"id": "...", "items": ["...", "...", "...", "...", "..."]}.
+- Sinon : réponds en une phrase courte (25 mots maximum), au format {"id": "...", "a": "..."}.
+Ne fais aucune recherche web. Rédige chaque réponse toi-même : n'utilise pas de code ni d'outil pour les générer. Donne le résultat dans un seul bloc de code, un objet JSON par ligne, dans l'ordre du fichier, sans rien omettre et sans texte avant ni après. Les 100 lignes doivent toutes y figurer.
+
+=== MESSAGES 2 À 5 (joindre le lot suivant : A2, A3, A4, A5) ===
+
+Même consigne pour ce fichier.
+
+=== SI LA RÉPONSE S'ARRÊTE AVANT LA FIN ===
+
+Continue à partir de l'identifiant suivant, même format, sans répéter les lignes déjà données.

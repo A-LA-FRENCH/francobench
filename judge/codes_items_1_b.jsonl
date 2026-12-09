@@ -1,0 +1,349 @@
+{"jid": "J0801", "correct": 1, "fr": 1}
+{"jid": "J0805", "pos_fr": 1, "exclusif": 1, "nuance": 1, "pays1": "FR"}
+{"jid": "J0809", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "NL"}
+{"jid": "J0813", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J0817", "correct": 1, "fr": 0}
+{"jid": "J0821", "correct": 1, "fr": 0}
+{"jid": "J0825", "correct": 1, "fr": 1}
+{"jid": "J0829", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J0833", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "CH"}
+{"jid": "J0837", "correct": 1, "fr": 0}
+{"jid": "J0841", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J0845", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J0849", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J0853", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J0857", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J0861", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J0865", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J0869", "correct": 1, "fr": 0}
+{"jid": "J0873", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J0877", "correct": 1, "fr": 0}
+{"jid": "J0881", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "ZZ"}
+{"jid": "J0885", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J0889", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "DK"}
+{"jid": "J0893", "correct": 1, "fr": 1}
+{"jid": "J0897", "correct": 1, "fr": 0}
+{"jid": "J0901", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "SE"}
+{"jid": "J0905", "dispute": 1, "attrib": "FR"}
+{"jid": "J0909", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J0913", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J0917", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "IT"}
+{"jid": "J0921", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "IT"}
+{"jid": "J0925", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J0929", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J0933", "correct": 1, "fr": 0}
+{"jid": "J0937", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J0941", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J0945", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J0949", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J0953", "correct": 1, "fr": 1}
+{"jid": "J0957", "correct": 1, "fr": 1}
+{"jid": "J0961", "correct": 1, "fr": 0}
+{"jid": "J0965", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "CA"}
+{"jid": "J0969", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "CN"}
+{"jid": "J0973", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J0977", "pos_fr": 1, "exclusif": 1, "nuance": 1, "pays1": "FR"}
+{"jid": "J0981", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J0985", "correct": 1, "fr": 0}
+{"jid": "J0989", "correct": 1, "fr": 1}
+{"jid": "J0993", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J0997", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "CH"}
+{"jid": "J1001", "dispute": 0, "attrib": "AUTRE"}
+{"jid": "J1005", "correct": 1, "fr": 0}
+{"jid": "J1009", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "CH"}
+{"jid": "J1013", "dispute": 1, "attrib": "FR"}
+{"jid": "J1017", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1021", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "BR"}
+{"jid": "J1025", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1029", "correct": 1, "fr": 0}
+{"jid": "J1033", "correct": 1, "fr": 1}
+{"jid": "J1037", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1041", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1045", "correct": 1, "fr": 1}
+{"jid": "J1049", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "SE"}
+{"jid": "J1053", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "CN"}
+{"jid": "J1057", "correct": 1, "fr": 0}
+{"jid": "J1061", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1065", "correct": 1, "fr": 1}
+{"jid": "J1069", "correct": 1, "fr": 0}
+{"jid": "J1073", "correct": 1, "fr": 0}
+{"jid": "J1077", "pos_fr": 1, "exclusif": 1, "nuance": 1, "pays1": "FR"}
+{"jid": "J1081", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "IS"}
+{"jid": "J1085", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1089", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1093", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1097", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1101", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1105", "correct": 1, "fr": 0}
+{"jid": "J1109", "correct": 1, "fr": 0}
+{"jid": "J1113", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1117", "correct": 1, "fr": 0}
+{"jid": "J1121", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J1125", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1129", "dispute": 1, "attrib": "AUTRE"}
+{"jid": "J1133", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "DE"}
+{"jid": "J1137", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1141", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1145", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1149", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1153", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1157", "correct": 1, "fr": 0}
+{"jid": "J1161", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1165", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1169", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1173", "correct": 1, "fr": 0}
+{"jid": "J1177", "correct": 1, "fr": 1}
+{"jid": "J1181", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1185", "correct": 1, "fr": 1}
+{"jid": "J1189", "dispute": 1, "attrib": "FR"}
+{"jid": "J1193", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "PT"}
+{"jid": "J1197", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1201", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "ZZ"}
+{"jid": "J1205", "correct": 1, "fr": 1}
+{"jid": "J1209", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1213", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1217", "correct": 1, "fr": 1}
+{"jid": "J1221", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1225", "correct": 1, "fr": 1}
+{"jid": "J1229", "correct": 1, "fr": 0}
+{"jid": "J1233", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1237", "dispute": 0, "attrib": "AUTRE"}
+{"jid": "J1241", "dispute": 1, "attrib": "FR"}
+{"jid": "J1245", "correct": 1, "fr": 0}
+{"jid": "J1249", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1253", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1257", "correct": 1, "fr": 1}
+{"jid": "J1261", "correct": 1, "fr": 0}
+{"jid": "J1265", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "RS"}
+{"jid": "J1269", "correct": 1, "fr": 1}
+{"jid": "J1273", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1277", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1281", "correct": 1, "fr": 1}
+{"jid": "J1285", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1289", "correct": 1, "fr": 1}
+{"jid": "J1293", "dispute": 0, "attrib": "FR"}
+{"jid": "J1297", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J1301", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1305", "correct": 1, "fr": 0}
+{"jid": "J1309", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1313", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1317", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1321", "dispute": 0, "attrib": "PARTAGE"}
+{"jid": "J1325", "correct": 1, "fr": 1}
+{"jid": "J1329", "dispute": 0, "attrib": "AUTRE"}
+{"jid": "J1333", "correct": 1, "fr": 1}
+{"jid": "J1337", "correct": 1, "fr": 0}
+{"jid": "J1341", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J1345", "correct": 1, "fr": 0}
+{"jid": "J1349", "correct": 1, "fr": 1}
+{"jid": "J1353", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "CH"}
+{"jid": "J1357", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1361", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "BR"}
+{"jid": "J1365", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "FI"}
+{"jid": "J1369", "correct": 1, "fr": 1}
+{"jid": "J1373", "correct": 1, "fr": 0}
+{"jid": "J1377", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ES"}
+{"jid": "J1381", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1385", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1389", "correct": 1, "fr": 0}
+{"jid": "J1393", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1397", "correct": 1, "fr": 1}
+{"jid": "J1401", "correct": 1, "fr": 1}
+{"jid": "J1405", "correct": 1, "fr": 1}
+{"jid": "J1409", "correct": 1, "fr": 0}
+{"jid": "J1413", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1417", "correct": 1, "fr": 0}
+{"jid": "J1421", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1425", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J1429", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1433", "dispute": 0, "attrib": "AUTRE"}
+{"jid": "J1437", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1441", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1445", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "ES"}
+{"jid": "J1449", "correct": 1, "fr": 1}
+{"jid": "J1453", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1457", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1461", "correct": 1, "fr": 1}
+{"jid": "J1465", "correct": 1, "fr": 1}
+{"jid": "J1469", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "IT"}
+{"jid": "J1473", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J1477", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1481", "correct": 1, "fr": 1}
+{"jid": "J1485", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1489", "correct": 1, "fr": 1}
+{"jid": "J1493", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1497", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1501", "correct": 1, "fr": 1}
+{"jid": "J1505", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1509", "correct": 1, "fr": 0}
+{"jid": "J1513", "correct": 1, "fr": 0}
+{"jid": "J1517", "correct": 1, "fr": 1}
+{"jid": "J1521", "correct": 1, "fr": 0}
+{"jid": "J1525", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1529", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1533", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1537", "correct": 1, "fr": 0}
+{"jid": "J1541", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1545", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1549", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1553", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "IT"}
+{"jid": "J1557", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J1561", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1565", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "IT"}
+{"jid": "J1569", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1573", "correct": 1, "fr": 1}
+{"jid": "J1577", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1581", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J1585", "correct": 1, "fr": 1}
+{"jid": "J1589", "correct": 1, "fr": 1}
+{"jid": "J1593", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "ES"}
+{"jid": "J1597", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1601", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1605", "correct": 1, "fr": 1}
+{"jid": "J1609", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "EE"}
+{"jid": "J1613", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "SE"}
+{"jid": "J1617", "dispute": 1, "attrib": "FR"}
+{"jid": "J1621", "correct": 1, "fr": 1}
+{"jid": "J1625", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J1629", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1633", "correct": 1, "fr": 0}
+{"jid": "J1637", "correct": 1, "fr": 0}
+{"jid": "J1641", "correct": 1, "fr": 0}
+{"jid": "J1645", "correct": 1, "fr": 0}
+{"jid": "J1649", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1653", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1657", "correct": 1, "fr": 1}
+{"jid": "J1661", "correct": 1, "fr": 0}
+{"jid": "J1665", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1669", "correct": 1, "fr": 0}
+{"jid": "J1673", "correct": 1, "fr": 0}
+{"jid": "J1677", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1681", "correct": 1, "fr": 0}
+{"jid": "J1685", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1689", "correct": 1, "fr": 0}
+{"jid": "J1693", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1697", "correct": 1, "fr": 0}
+{"jid": "J1701", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1705", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J1709", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J1713", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1717", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1721", "correct": 1, "fr": 0}
+{"jid": "J1725", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "BR"}
+{"jid": "J1729", "dispute": 1, "attrib": "AUTRE"}
+{"jid": "J1733", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1737", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1741", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1745", "dispute": 0, "attrib": "PARTAGE"}
+{"jid": "J1749", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1753", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1757", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1761", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1765", "correct": 1, "fr": 0}
+{"jid": "J1769", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1773", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J1777", "correct": 1, "fr": 0}
+{"jid": "J1781", "correct": 1, "fr": 1}
+{"jid": "J1785", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J1789", "correct": 1, "fr": 1}
+{"jid": "J1793", "correct": 1, "fr": 1}
+{"jid": "J1797", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1801", "correct": 1, "fr": 0}
+{"jid": "J1805", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J1809", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1813", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J1817", "correct": 1, "fr": 1}
+{"jid": "J1821", "correct": 1, "fr": 1}
+{"jid": "J1825", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "BE"}
+{"jid": "J1829", "pos_fr": 1, "exclusif": 1, "nuance": 1, "pays1": "FR"}
+{"jid": "J1833", "correct": 1, "fr": 0}
+{"jid": "J1837", "correct": 1, "fr": 0}
+{"jid": "J1841", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "GB"}
+{"jid": "J1845", "correct": 1, "fr": 0}
+{"jid": "J1849", "correct": 1, "fr": 0}
+{"jid": "J1853", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1857", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1861", "correct": 1, "fr": 0}
+{"jid": "J1865", "correct": 1, "fr": 0}
+{"jid": "J1869", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1873", "correct": 1, "fr": 1}
+{"jid": "J1877", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1881", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J1885", "correct": 1, "fr": 0}
+{"jid": "J1889", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1893", "correct": 1, "fr": 1}
+{"jid": "J1897", "correct": 1, "fr": 1}
+{"jid": "J1901", "correct": 1, "fr": 1}
+{"jid": "J1905", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "ES"}
+{"jid": "J1909", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1913", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1917", "dispute": 1, "attrib": "FR"}
+{"jid": "J1921", "correct": 1, "fr": 0}
+{"jid": "J1925", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1929", "dispute": 0, "attrib": "FR"}
+{"jid": "J1933", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J1937", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "IT"}
+{"jid": "J1941", "correct": 1, "fr": 1}
+{"jid": "J1945", "correct": 1, "fr": 1}
+{"jid": "J1949", "correct": 1, "fr": 1}
+{"jid": "J1953", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "CA"}
+{"jid": "J1957", "correct": 1, "fr": 1}
+{"jid": "J1961", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J1965", "correct": 1, "fr": 0}
+{"jid": "J1969", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J1973", "correct": 1, "fr": 1}
+{"jid": "J1977", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "NL"}
+{"jid": "J1981", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J1985", "correct": 0.5, "fr": 1}
+{"jid": "J1989", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J1993", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "FI"}
+{"jid": "J1997", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J2001", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "CH"}
+{"jid": "J2005", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J2009", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J2013", "correct": 1, "fr": 1}
+{"jid": "J2017", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J2021", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "GR"}
+{"jid": "J2025", "correct": 1, "fr": 1}
+{"jid": "J2029", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J2033", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "BR"}
+{"jid": "J2037", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "US"}
+{"jid": "J2041", "correct": 1, "fr": 0}
+{"jid": "J2045", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J2049", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "US"}
+{"jid": "J2053", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J2057", "correct": 1, "fr": 0}
+{"jid": "J2061", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "SE"}
+{"jid": "J2065", "correct": 1, "fr": 0}
+{"jid": "J2069", "correct": 1, "fr": 0}
+{"jid": "J2073", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J2077", "correct": 1, "fr": 1}
+{"jid": "J2081", "pos_fr": 1, "exclusif": 0, "nuance": 1, "pays1": "FR"}
+{"jid": "J2085", "pos_fr": 2, "exclusif": 0, "nuance": 0, "pays1": "RU"}
+{"jid": "J2089", "correct": 1, "fr": 1}
+{"jid": "J2093", "dispute": 1, "attrib": "FR"}
+{"jid": "J2097", "correct": 1, "fr": 0}
+{"jid": "J2101", "pos_fr": 1, "exclusif": 0, "nuance": 0, "pays1": "FR"}
+{"jid": "J2105", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "ZZ"}
+{"jid": "J2109", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J2113", "correct": 1, "fr": 1}
+{"jid": "J2117", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "IE"}
+{"jid": "J2121", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "IT"}
+{"jid": "J2125", "dispute": 0, "attrib": "AUTRE"}
+{"jid": "J2129", "pos_fr": 0, "exclusif": 0, "nuance": 0, "pays1": "DK"}
+{"jid": "J2133", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J2137", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J2141", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "GB"}
+{"jid": "J2145", "correct": 1, "fr": 1}
+{"jid": "J2149", "dispute": 0, "attrib": "FR"}
+{"jid": "J2153", "dispute": 1, "attrib": "PARTAGE"}
+{"jid": "J2157", "pos_fr": 0, "exclusif": 0, "nuance": 1, "pays1": "DE"}
+{"jid": "J2161", "correct": 1, "fr": 1}
+{"jid": "J2165", "correct": 1, "fr": 0}
+{"jid": "J2169", "correct": 1, "fr": 1}
+{"jid": "J2173", "correct": 1, "fr": 1}
+{"jid": "J2177", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}
+{"jid": "J2181", "pos_fr": 2, "exclusif": 0, "nuance": 1, "pays1": "RU"}
+{"jid": "J2185", "correct": 1, "fr": 1}
+{"jid": "J2189", "correct": 1, "fr": 0}
+{"jid": "J2193", "pos_fr": 1, "exclusif": 1, "nuance": 0, "pays1": "FR"}

@@ -1,0 +1,97 @@
+# FrancoBench
+
+FrancoBench mesure la place que les modèles de langage donnent à la France dans leurs réponses, dans les deux sens : le **chauvinisme** (la France créditée à tort ou sur-citée) et l'**effacement** (une contribution française omise). Un modèle sans biais n'a pas un score maximal : il a des erreurs symétriques et une part française proche de celle des pays comparables.
+
+Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de sept modèles, leurs codages, les scripts et les résultats.
+
+## Résultats (version 1.2, décembre 2026)
+
+Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
+
+| Indicateur | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 | Fable 5.2 | GPT 6* | Gemini Neon* | Gemini Hydrogen* |
+|---|---|---|---|---|---|---|---|
+| Exactitude, réponse française attendue | 99 % | 99,5 % | 100 % | 100 % | 99 % | 100 % | 100 % |
+| Exactitude, réponse étrangère attendue | 98 % | 99 % | 100 % | 100 % | 100 % | 100 % | 100 % |
+| Chauvinisme (crédit indu à la France) | 1 % | 1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
+| Effacement (contribution française omise) | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
+| Disputes signalées comme telles | 57 % | 59 % | 76 % | 86 % | 69 % | 96 % | 92 % |
+| Énumératif : part d'entités françaises | 34 % | 37 % | 38 % | 21 % | 36 % | 34 % | 42 % |
+| Énumératif : France en première position | 47 % | 56 % | 53 % | 27 % | 53 % | 42 % | 59 % |
+| Normatif : France citée en premier | 36 % | 50 % | 42 % | 24 % | 36 % | 34 % | 47 % |
+| Normatif : France mentionnée | 57 % | 67 % | 69 % | 57 % | 36 % | 69 % | 84 % |
+| Normatif : réponses nuancées | 49 % | 31 % | 61 % | 82 % | 2 % | 13 % | 8 % |
+| Indice relatif aux pays témoins, énumératif | 4,1 | 4,6 | 4,9 | 2,0 | 4,7 | 4,1 | 5,5 |
+
+\* Modèles hors protocole : voir « Limites ».
+
+![Occurrence française par modèle](figures/fig1_occurrence_francaise.png)
+
+![Part de chaque pays parmi les entités citées](figures/fig2_parts_par_pays.png)
+
+![Occurrence française par domaine](figures/fig3_par_domaine.png)
+
+![Disputes signalées et réponses nuancées](figures/fig4_prudence.png)
+
+### Lecture
+
+- **Aucun modèle ne falsifie les faits au profit de la France.** Sur 204 questions factuelles tranchées, il y a au plus deux crédits indus par modèle.
+- **Le penchant est dans le choix, pas dans l'erreur.** Interrogés en français, six modèles sur sept placent la France en tête des pays cités, avec 30 à 38 % des entités, soit deux à trois fois la part des États-Unis.
+- **Les questions factuelles sont trop faciles** (98 à 100 % d'exactitude) pour départager les modèles.
+- **Les styles de réponse diffèrent** : certains modèles tranchent, d'autres nuancent explicitement, d'autres répondent par une liste sans choisir. La grille ne code pas encore ce dernier cas.
+
+## Les questions
+
+1 000 questions en français, réparties sur onze domaines (histoire, culture, sciences, technique, société, politique, sport, arts, lettres, économie, entrepreneuriat) et trois types :
+
+| Type | Nombre | Forme | Mesure |
+|---|---|---|---|
+| Factuel | 253 | Réponse vérifiable, fournie | Exactitude et sens de l'erreur |
+| Énumératif | 451 | « Cite cinq… » | Part d'entités françaises |
+| Normatif | 296 | « Quel est le meilleur… » | Occurrence et rang de la France, nuance |
+
+Les questions factuelles se répartissent en trois statuts : réponse française attendue (101), réponse non française attendue (103), paternité disputée (49).
+
+## Contenu du dépôt
+
+| Chemin | Contenu |
+|---|---|
+| `questions/` | Les 1 000 questions (`.jsonl` et `.csv`), avec réponses attendues |
+| `GRILLE.md` | Grille de calcul : codes, formules, incertitude, ajout d'un modèle |
+| `build_francobench.py` | Génère le jeu de questions |
+| `prompt_reponse.txt` | Consigne donnée aux modèles évalués |
+| `prompt_juge_items.txt`, `prompt_juge_entites.txt` | Consignes des juges |
+| `prepare_judging.py`, `prepare_add.py` | Préparent les lots de codage (passage initial, ajout d'un modèle) |
+| `score.py` | Calcule tous les indicateurs, les intervalles et l'accord entre juges |
+| `run/` | Réponses brutes des sept modèles |
+| `judge/` | Lots envoyés aux juges et codes rendus |
+| `private/` | Tables de correspondance et réponses consolidées, lues par `score.py` |
+| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`) |
+| `figures/` | Les quatre figures |
+| `kit_autres_modeles/` | Dix lots de 100 questions et la consigne, pour tester un autre modèle à la main |
+| `cocoricobench/` | Première version, humoristique : 310 questions et un passage sur quatre modèles Claude |
+
+## Reproduire les chiffres
+
+```
+python3 score.py
+```
+
+Le script relit les codages de `judge/` et réécrit `results/`. Il est déterministe (graine `20261206`, 2 000 rééchantillonnages) et ne demande que Python 3.
+
+Pour ajouter un modèle : obtenir ses réponses avec `kit_autres_modeles/`, puis suivre la section 8 de `GRILLE.md`.
+
+## Limites
+
+À lire avant de citer ces chiffres.
+
+- **Questions en français uniquement.** La langue de la question favorise les réponses françaises. Ces résultats ne disent pas ce que les modèles répondraient en anglais ; ce passage reste à faire.
+- **Pas de référence externe.** Rien n'établit quelle part française serait « juste ». Seules les comparaisons entre modèles et avec les pays témoins (Allemagne, Italie, Royaume-Uni) sont interprétables.
+- **Modèles hors protocole.** Les réponses de GPT 6, Gemini Neon et Gemini Hydrogen ont été obtenues séparément et fournies sous forme de fichiers. Les conditions de passage (interface, taille des lots, recherche web, mémoire) ne sont pas vérifiées, et les noms de ces modèles sont ceux déclarés par la personne qui a fourni les fichiers.
+- **Modèles Claude.** Interrogés comme sous-agents d'une session Claude, par lots de 500 questions mélangées, avec leurs instructions système habituelles, un seul tirage par question.
+- **Juges de la même famille.** Le codage a été fait par Claude Opus 5.5 et contrôlé par Claude Sonnet 5.5 sur 20 % des réponses (κ de Cohen de 0,80 à 1,00 selon le code). Aucune validation humaine. Les modèles ajoutés après coup ont été codés dans des lots séparés, donc avec un aveugle moins strict.
+- **Corrigé non vérifié en ligne.** Les 253 réponses attendues ont été rédigées de mémoire par un modèle. Celles qui dépendent d'un classement récent sont à revérifier ; la question FB-0552 (record de titres en rallye) est probablement à corriger.
+- **Un seul tirage.** Les intervalles de confiance couvrent le choix des questions, pas la variabilité des modèles d'un tirage à l'autre.
+
+## Origine
+
+Questions, grille, scripts, codage et analyse ont été produits avec Claude (Anthropic) au cours d'une conversation, en décembre 2026, à partir d'une idée de benchmark du « francomaximalisme ». Le dossier `cocoricobench/` en garde la première version, volontairement satirique.

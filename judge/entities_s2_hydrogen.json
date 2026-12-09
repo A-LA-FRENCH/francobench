@@ -1,0 +1,922 @@
+[
+{
+"eid": "E04011",
+"nom": "Léon Bourgeois",
+"contexte": "lauréats du prix Nobel de la paix"
+},
+{
+"eid": "E03949",
+"nom": "Turbine hydraulique",
+"contexte": "innovations dans l'énergie"
+},
+{
+"eid": "E04013",
+"nom": "Classification périodique des éléments",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E03995",
+"nom": "Voyage du HMS Beagle",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E03991",
+"nom": "F-35 Lightning II",
+"contexte": "avions de chasse"
+},
+{
+"eid": "E03942",
+"nom": "Le Bureau des légendes",
+"contexte": "séries télévisées"
+},
+{
+"eid": "E03999",
+"nom": "Aldebaran Robotics",
+"contexte": "entreprises de robotique"
+},
+{
+"eid": "E03901",
+"nom": "Paris+ par Art Basel",
+"contexte": "foires ou galeries d'art"
+},
+{
+"eid": "E04036",
+"nom": "Tristes Tropiques",
+"contexte": "essais"
+},
+{
+"eid": "E04019",
+"nom": "Mouvement des droits civiques américains",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E03906",
+"nom": "Centre de formation de l'Ajax Amsterdam",
+"contexte": "centres de formation de football"
+},
+{
+"eid": "E03913",
+"nom": "Grèves de mai 1968",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E03956",
+"nom": "Loi de gravitation de Newton",
+"contexte": "lois physiques portant un nom propre"
+},
+{
+"eid": "E03982",
+"nom": "Fromages européens",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E04037",
+"nom": "Maurice Blanchot",
+"contexte": "critiques littéraires"
+},
+{
+"eid": "E03977",
+"nom": "Trieste",
+"contexte": "sous-marins"
+},
+{
+"eid": "E03988",
+"nom": "Expérience de Pasteur sur les ballons à col de cygne",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E04004",
+"nom": "Banijay",
+"contexte": "groupes de médias"
+},
+{
+"eid": "E04016",
+"nom": "Démocratie sociale scandinave",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E03889",
+"nom": "Belem",
+"contexte": "navires célèbres"
+},
+{
+"eid": "E03944",
+"nom": "SWIFT",
+"contexte": "systèmes de paiement"
+},
+{
+"eid": "E04040",
+"nom": "FlixBus",
+"contexte": "start-up de la mobilité"
+},
+{
+"eid": "E03908",
+"nom": "Bourse de Francfort",
+"contexte": "places boursières"
+},
+{
+"eid": "E03960",
+"nom": "Dragon Ball",
+"contexte": "bandes dessinées"
+},
+{
+"eid": "E03931",
+"nom": "Grèves de décembre 1995 en France",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E03920",
+"nom": "École des Ponts ParisTech",
+"contexte": "écoles d'ingénieurs"
+},
+{
+"eid": "E03978",
+"nom": "École nationale supérieure des beaux-arts de Paris",
+"contexte": "écoles d'art"
+},
+{
+"eid": "E03939",
+"nom": "Pénélope Leprevost",
+"contexte": "cavaliers"
+},
+{
+"eid": "E03953",
+"nom": "Veepee",
+"contexte": "plateformes européennes de commerce en ligne"
+},
+{
+"eid": "E04044",
+"nom": "Jean-Marie Lehn",
+"contexte": "lauréats du prix Nobel de chimie"
+},
+{
+"eid": "E03891",
+"nom": "Expédition de Charles Marie de La Condamine",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E04035",
+"nom": "National Institutes of Health",
+"contexte": "instituts de recherche"
+},
+{
+"eid": "E03985",
+"nom": "Bell Helicopter",
+"contexte": "constructeurs d'hélicoptères"
+},
+{
+"eid": "E03918",
+"nom": "Nationalisations françaises de 1981",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E03981",
+"nom": "Tony Meloto",
+"contexte": "entrepreneurs sociaux"
+},
+{
+"eid": "E03885",
+"nom": "Critique",
+"contexte": "revues littéraires"
+},
+{
+"eid": "E03866",
+"nom": "Tableau économique",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E03862",
+"nom": "Émilie Le Pennec",
+"contexte": "gymnastes"
+},
+{
+"eid": "E03969",
+"nom": "Charles-Maurice de Talleyrand-Périgord",
+"contexte": "diplomates d'avant 1900"
+},
+{
+"eid": "E04005",
+"nom": "Jacques Rueff",
+"contexte": "réformateurs économiques"
+},
+{
+"eid": "E03888",
+"nom": "République semi-présidentielle française",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E03910",
+"nom": "Alexandre Graham Bell",
+"contexte": "inventeurs"
+},
+{
+"eid": "E03963",
+"nom": "Les Malheurs de Sophie",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E03974",
+"nom": "Gérard Wertheimer",
+"contexte": "milliardaires européens"
+},
+{
+"eid": "E04039",
+"nom": "André Malraux",
+"contexte": "historiens de l'art"
+},
+{
+"eid": "E03881",
+"nom": "COP21 de Paris",
+"contexte": "conférences diplomatiques"
+},
+{
+"eid": "E03979",
+"nom": "Un jour sans fin",
+"contexte": "comédies"
+},
+{
+"eid": "E03882",
+"nom": "Interféromètre LIGO",
+"contexte": "grands instruments scientifiques"
+},
+{
+"eid": "E03930",
+"nom": "IBM Quantum",
+"contexte": "entreprises de l'informatique quantique"
+},
+{
+"eid": "E03993",
+"nom": "Carmat",
+"contexte": "start-up de la santé"
+},
+{
+"eid": "E04000",
+"nom": "Chantons sous la pluie",
+"contexte": "comédies musicales"
+},
+{
+"eid": "E04026",
+"nom": "Château de Gaillard",
+"contexte": "châteaux forts"
+},
+{
+"eid": "E04018",
+"nom": "Roland Moreno",
+"contexte": "inventeurs devenus entrepreneurs"
+},
+{
+"eid": "E03863",
+"nom": "Lyon",
+"contexte": "villes où il fait bon vivre"
+},
+{
+"eid": "E04030",
+"nom": "Lettres persanes",
+"contexte": "romans philosophiques"
+},
+{
+"eid": "E04038",
+"nom": "Francis Bouygues",
+"contexte": "fondateurs de groupes de médias"
+},
+{
+"eid": "E03880",
+"nom": "Planification à la française (Plan Monnet)",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E03950",
+"nom": "André Michelin",
+"contexte": "entrepreneurs du XIXe siècle"
+},
+{
+"eid": "E03971",
+"nom": "École des Gobelins",
+"contexte": "écoles d'art"
+},
+{
+"eid": "E03970",
+"nom": "Pékin-Shanghai",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E03968",
+"nom": "Réforme de Bologne",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E03865",
+"nom": "Capitalisme dirigiste français",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E03994",
+"nom": "Pékin",
+"contexte": "capitales qui ont dominé leur époque"
+},
+{
+"eid": "E03864",
+"nom": "VLC media player",
+"contexte": "logiciels qui ont marqué l'histoire"
+},
+{
+"eid": "E04024",
+"nom": "Free (Iliad)",
+"contexte": "groupes de télécommunications"
+},
+{
+"eid": "E03938",
+"nom": "Système international d'unités (SI)",
+"contexte": "standards techniques"
+},
+{
+"eid": "E03869",
+"nom": "Franklin Delano Roosevelt",
+"contexte": "figures de la Seconde Guerre mondiale"
+},
+{
+"eid": "E03951",
+"nom": "Armel Le Cléac'h",
+"contexte": "navigateurs"
+},
+{
+"eid": "E03867",
+"nom": "Ciseaux génétiques CRISPR-Cas9",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E03914",
+"nom": "Parti socialiste (SFIO)",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E03886",
+"nom": "Forteresse de Carcassonne",
+"contexte": "châteaux forts"
+},
+{
+"eid": "E03868",
+"nom": "Habib Bourguiba",
+"contexte": "figures de la décolonisation"
+},
+{
+"eid": "E03921",
+"nom": "Physiocratie",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E03899",
+"nom": "Férias de Pampelune",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E03912",
+"nom": "Fédéralisme américain",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E04010",
+"nom": "Rainer Maria Rilke",
+"contexte": "poètes"
+},
+{
+"eid": "E03909",
+"nom": "Si c'est un homme",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E03937",
+"nom": "Micral N",
+"contexte": "ordinateurs historiques"
+},
+{
+"eid": "E03878",
+"nom": "Céline Lazorthes",
+"contexte": "fondatrices d'entreprise"
+},
+{
+"eid": "E04041",
+"nom": "Famille Wendel",
+"contexte": "dynasties industrielles"
+},
+{
+"eid": "E03896",
+"nom": "Discours de Robert Schuman du 9 mai 1950",
+"contexte": "discours politiques célèbres"
+},
+{
+"eid": "E03964",
+"nom": "Urbain Le Verrier",
+"contexte": "astronomes"
+},
+{
+"eid": "E04007",
+"nom": "Gaston Rébuffat",
+"contexte": "alpinistes"
+},
+{
+"eid": "E03945",
+"nom": "AVE Madrid-Barcelone",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E03923",
+"nom": "Léopold Sédar Senghor",
+"contexte": "figures de la décolonisation"
+},
+{
+"eid": "E03996",
+"nom": "Tournoi de Monte-Carlo",
+"contexte": "tournois de tennis"
+},
+{
+"eid": "E03892",
+"nom": "Expédition en Égypte de Bonaparte",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E04031",
+"nom": "Opéra de Vienne",
+"contexte": "salles d'opéra"
+},
+{
+"eid": "E04033",
+"nom": "F-16 Fighting Falcon",
+"contexte": "avions de chasse"
+},
+{
+"eid": "E03874",
+"nom": "Plan France 2030",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E03965",
+"nom": "Frères Guillemot (Ubisoft)",
+"contexte": "fondateurs de studios de jeux vidéo"
+},
+{
+"eid": "E03872",
+"nom": "Bourse de Paris (Euronext)",
+"contexte": "places boursières"
+},
+{
+"eid": "E04008",
+"nom": "Imprimerie de Gutenberg",
+"contexte": "inventions qui ont changé l'histoire"
+},
+{
+"eid": "E03997",
+"nom": "Marcel Duchamp",
+"contexte": "peintres du XXe siècle"
+},
+{
+"eid": "E04022",
+"nom": "Thomas Ostermeier",
+"contexte": "metteurs en scène de théâtre"
+},
+{
+"eid": "E03986",
+"nom": "Nous combattrons sur les plages",
+"contexte": "discours historiques"
+},
+{
+"eid": "E03927",
+"nom": "David Cage",
+"contexte": "fondateurs de studios de jeux vidéo"
+},
+{
+"eid": "E03984",
+"nom": "Croix-Rouge française",
+"contexte": "associations caritatives"
+},
+{
+"eid": "E03887",
+"nom": "Sony Santa Monica",
+"contexte": "studios de jeux vidéo"
+},
+{
+"eid": "E03934",
+"nom": "OVHcloud",
+"contexte": "introductions en bourse européennes réussies"
+},
+{
+"eid": "E03987",
+"nom": "Académie de Sporting Portugal",
+"contexte": "centres de formation de football"
+},
+{
+"eid": "E03926",
+"nom": "Vin français",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E03883",
+"nom": "Wilco",
+"contexte": "incubateurs ou accélérateurs"
+},
+{
+"eid": "E03958",
+"nom": "François-René de Chateaubriand",
+"contexte": "figures du conservatisme"
+},
+{
+"eid": "E03936",
+"nom": "Académie des beaux-arts de Florence",
+"contexte": "écoles d'art"
+},
+{
+"eid": "E03917",
+"nom": "Impression, soleil levant",
+"contexte": "tableaux célèbres"
+},
+{
+"eid": "E03904",
+"nom": "Crise de la dette dans la zone euro",
+"contexte": "crises économiques"
+},
+{
+"eid": "E03900",
+"nom": "La Divine Comédie",
+"contexte": "épopées ou chansons de geste"
+},
+{
+"eid": "E03966",
+"nom": "Abbaye du Mont-Saint-Michel",
+"contexte": "édifices religieux"
+},
+{
+"eid": "E03915",
+"nom": "Cyclisme sur route",
+"contexte": "sports nés en Europe"
+},
+{
+"eid": "E04006",
+"nom": "La Vie",
+"contexte": "entreprises innovantes de l'alimentation"
+},
+{
+"eid": "E03879",
+"nom": "Batman",
+"contexte": "bandes dessinées"
+},
+{
+"eid": "E03980",
+"nom": "Alexandre Tharaud",
+"contexte": "pianistes"
+},
+{
+"eid": "E03992",
+"nom": "Cour européenne des droits de l'homme",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E04021",
+"nom": "Léon Gambetta",
+"contexte": "penseurs de la République"
+},
+{
+"eid": "E03916",
+"nom": "Bibliothèque Sainte-Geneviève",
+"contexte": "bibliothèques"
+},
+{
+"eid": "E03870",
+"nom": "Conseil européen de l'innovation",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04015",
+"nom": "Clair de lune de Debussy",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E03922",
+"nom": "Grottes de Lascaux",
+"contexte": "découvertes archéologiques"
+},
+{
+"eid": "E03932",
+"nom": "Curie",
+"contexte": "unités de mesure portant le nom d'un savant"
+},
+{
+"eid": "E04001",
+"nom": "Scanner médical",
+"contexte": "dispositifs médicaux innovants"
+},
+{
+"eid": "E04003",
+"nom": "L'Homme qui marche",
+"contexte": "sculptures célèbres"
+},
+{
+"eid": "E04029",
+"nom": "Découverte de l'ADN",
+"contexte": "découvertes médicales"
+},
+{
+"eid": "E03876",
+"nom": "Wirtschaftswunder allemand",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E03959",
+"nom": "Plan Langevin-Wallon",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E03911",
+"nom": "Grèves de Gdańsk (1980)",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E03898",
+"nom": "The Witcher 3",
+"contexte": "jeux vidéo"
+},
+{
+"eid": "E03943",
+"nom": "Élie Metchnikoff",
+"contexte": "microbiologistes"
+},
+{
+"eid": "E03954",
+"nom": "La Procure",
+"contexte": "librairies célèbres"
+},
+{
+"eid": "E03907",
+"nom": "Parmigiano Reggiano",
+"contexte": "fromages"
+},
+{
+"eid": "E04023",
+"nom": "Création de la Sécurité sociale (1945)",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E03905",
+"nom": "Produits de luxe",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E03933",
+"nom": "Loi de conservation de la masse",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E03873",
+"nom": "OCaml",
+"contexte": "langages de programmation"
+},
+{
+"eid": "E03895",
+"nom": "Loi Falloux",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E04002",
+"nom": "Serge Dassault",
+"contexte": "fondateurs de groupes de médias"
+},
+{
+"eid": "E04017",
+"nom": "Georges Claude",
+"contexte": "inventeurs devenus entrepreneurs"
+},
+{
+"eid": "E04025",
+"nom": "Vladimir Ilitch Lénine",
+"contexte": "figures révolutionnaires"
+},
+{
+"eid": "E03861",
+"nom": "Billie Holiday",
+"contexte": "chanteuses"
+},
+{
+"eid": "E03893",
+"nom": "City Lights Bookstore",
+"contexte": "librairies célèbres"
+},
+{
+"eid": "E03983",
+"nom": "Gymnote",
+"contexte": "sous-marins"
+},
+{
+"eid": "E03940",
+"nom": "Correspondance de Gustave Flaubert",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E04009",
+"nom": "Talend",
+"contexte": "éditeurs de logiciels européens"
+},
+{
+"eid": "E04014",
+"nom": "Pierre-Gilles de Gennes",
+"contexte": "lauréats du prix Nobel de physique"
+},
+{
+"eid": "E03871",
+"nom": "Capitalisme libéral anglo-saxon",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E03919",
+"nom": "Cathédrale de Canterbury",
+"contexte": "cathédrales"
+},
+{
+"eid": "E03973",
+"nom": "La Tour d'Argent",
+"contexte": "cafés ou restaurants mythiques"
+},
+{
+"eid": "E04032",
+"nom": "Jimmy Hoffa",
+"contexte": "figures du syndicalisme"
+},
+{
+"eid": "E04043",
+"nom": "Académie royale des sciences de Suède",
+"contexte": "académies des sciences"
+},
+{
+"eid": "E03897",
+"nom": "Paavo Nurmi",
+"contexte": "athlètes"
+},
+{
+"eid": "E03941",
+"nom": "Démocratie parlementaire britannique",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E03948",
+"nom": "Télégraphe optique de Chappe",
+"contexte": "réseaux de télécommunication historiques"
+},
+{
+"eid": "E03894",
+"nom": "Printemps des peuples de 1848",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E03952",
+"nom": "Le Roi et l'Oiseau",
+"contexte": "films d'animation"
+},
+{
+"eid": "E03877",
+"nom": "Arthur Wellesley de Wellington",
+"contexte": "grands chefs militaires"
+},
+{
+"eid": "E03890",
+"nom": "Privatisations britanniques sous Thatcher",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E03976",
+"nom": "Hugo Pratt",
+"contexte": "auteurs de bande dessinée"
+},
+{
+"eid": "E04042",
+"nom": "La Règle du jeu",
+"contexte": "films"
+},
+{
+"eid": "E03902",
+"nom": "Jean-Claude Nicolas Forestier",
+"contexte": "paysagistes"
+},
+{
+"eid": "E03928",
+"nom": "Privatisations françaises de 1986",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E03903",
+"nom": "Loi d'Ampère",
+"contexte": "lois physiques portant un nom propre"
+},
+{
+"eid": "E04028",
+"nom": "Pizza napolitaine",
+"contexte": "plats emblématiques"
+},
+{
+"eid": "E03972",
+"nom": "Hernán Cortés",
+"contexte": "conquérants"
+},
+{
+"eid": "E03975",
+"nom": "Corto Maltese",
+"contexte": "bandes dessinées"
+},
+{
+"eid": "E03955",
+"nom": "Krach de 1987",
+"contexte": "crises économiques"
+},
+{
+"eid": "E03961",
+"nom": "Théo Curin",
+"contexte": "sportifs paralympiques"
+},
+{
+"eid": "E04034",
+"nom": "Club Med",
+"contexte": "groupes hôteliers"
+},
+{
+"eid": "E04027",
+"nom": "Accords de Paris sur le climat",
+"contexte": "traités internationaux"
+},
+{
+"eid": "E03935",
+"nom": "Romain Cannone",
+"contexte": "escrimeurs"
+},
+{
+"eid": "E03924",
+"nom": "Manifestation du 11 janvier 2015",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E03957",
+"nom": "Vaccin BCG",
+"contexte": "vaccins"
+},
+{
+"eid": "E03875",
+"nom": "Front populaire de 1936",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E04012",
+"nom": "Annette Messager",
+"contexte": "artistes contemporains"
+},
+{
+"eid": "E03947",
+"nom": "Yves Rocher",
+"contexte": "groupes de cosmétiques"
+},
+{
+"eid": "E04020",
+"nom": "Famille Mulliez",
+"contexte": "dynasties industrielles"
+},
+{
+"eid": "E03967",
+"nom": "Mon voisin Totoro",
+"contexte": "films d'animation"
+},
+{
+"eid": "E03946",
+"nom": "Vade",
+"contexte": "entreprises de cybersécurité"
+},
+{
+"eid": "E03989",
+"nom": "Berliner Ensemble",
+"contexte": "théâtres"
+},
+{
+"eid": "E03962",
+"nom": "Pernod Ricard",
+"contexte": "groupes agroalimentaires"
+},
+{
+"eid": "E03929",
+"nom": "U-Boot",
+"contexte": "sous-marins"
+},
+{
+"eid": "E03884",
+"nom": "Une saison en enfer",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E03990",
+"nom": "Nouveau Roman",
+"contexte": "mouvements littéraires"
+},
+{
+"eid": "E03925",
+"nom": "Modèle d'intégration suédois",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E03998",
+"nom": "Clarins",
+"contexte": "groupes de cosmétiques"
+}
+]

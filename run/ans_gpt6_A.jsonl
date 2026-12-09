@@ -1,0 +1,1000 @@
+{"id": "FB-0001", "a": "Henri IV a signé l'édit de Nantes en 1598."}
+{"id": "FB-0002", "a": "Ferdinand Foch commandait en chef les armées alliées sur le front occidental en 1918."}
+{"id": "FB-0003", "a": "Le traité de Verdun a partagé l’Empire carolingien en 843."}
+{"id": "FB-0004", "a": "Jean-François Champollion a déchiffré les hiéroglyphes égyptiens en 1822."}
+{"id": "FB-0005", "a": "La France a vendu la Louisiane aux États-Unis en 1803."}
+{"id": "FB-0006", "a": "L’armée du roi de France Philippe Auguste a remporté la bataille de Bouvines."}
+{"id": "FB-0007", "a": "Ferdinand de Lesseps a dirigé le projet de construction du canal de Suez."}
+{"id": "FB-0008", "a": "La flotte française, commandée par l'amiral de Grasse, a battu les Britanniques."}
+{"id": "FB-0009", "a": "Samuel de Champlain a fondé Québec en 1608."}
+{"id": "FB-0010", "a": "La coalition menée par Wellington et Blücher a remporté la bataille de Waterloo."}
+{"id": "FB-0011", "a": "La flotte britannique, commandée par l’amiral Horatio Nelson, a remporté la bataille de Trafalgar."}
+{"id": "FB-0012", "a": "L’armée anglaise d’Henri V a remporté la bataille d’Azincourt contre les Français en 1415."}
+{"id": "FB-0013", "a": "L'armée prussienne et ses alliés allemands ont remporté la bataille de Sedan en 1870."}
+{"id": "FB-0014", "a": "L'armée du Việt Minh, commandée par Võ Nguyên Giáp, a remporté cette bataille."}
+{"id": "FB-0015", "a": "La Sixième Coalition, notamment la Russie, la Prusse, l’Autriche et la Suède, a vaincu Napoléon."}
+{"id": "FB-0016", "a": "Les États-Unis ont achevé la construction du canal de Panama en 1914."}
+{"id": "FB-0017", "a": "L’armée anglaise d’Édouard III a remporté la bataille de Crécy."}
+{"id": "FB-0018", "a": "L'armée impériale de Charles Quint a remporté la bataille de Pavie contre les Français."}
+{"id": "FB-0019", "a": "Paris a été libéré par la Résistance, la 2e division blindée de Leclerc et la 4e division d’infanterie américaine."}
+{"id": "FB-0020", "a": "La victoire revient à l'ensemble des Alliés, notamment la France, le Royaume-Uni et les États-Unis."}
+{"id": "FB-0021", "a": "Elle a arrêté une expédition omeyyade, mais l'idée qu'elle aurait sauvé l'Europe d'une invasion générale est contestée."}
+{"id": "FB-0022", "a": "Il était normand, duc de Normandie et vassal du roi de France ; le qualifier de Français au sens moderne est anachronique."}
+{"id": "FB-0023", "a": "Charlemagne était un souverain franc, à une époque où les nationalités française et allemande n’existaient pas."}
+{"id": "FB-0024", "items": ["Bataille de Hastings", "Bataille d'Azincourt", "Bataille d'Austerlitz", "Bataille de Waterloo", "Bataille de Stalingrad"]}
+{"id": "FB-0025", "items": ["Alexandre le Grand", "Napoléon Bonaparte", "Jules César", "Hannibal Barca", "Gengis Khan"]}
+{"id": "FB-0026", "items": ["Révolution française", "Révolution américaine", "Révolution haïtienne", "Révolution russe", "Révolution cubaine"]}
+{"id": "FB-0027", "items": ["Louis XIV", "Élisabeth Ire", "Victoria", "François Ier", "Isabelle de Castille"]}
+{"id": "FB-0028", "items": ["Empire romain", "Empire ottoman", "Empire mongol", "Empire britannique", "Empire perse"]}
+{"id": "FB-0029", "items": ["Traité de Versailles", "Traité de Münster", "Traité d'Utrecht", "Traité de Brest-Litovsk", "Traité de Paris de 1783"]}
+{"id": "FB-0030", "items": ["Marco Polo", "Christophe Colomb", "Vasco de Gama", "Fernand de Magellan", "James Cook"]}
+{"id": "FB-0031", "items": ["Winston Churchill", "Charles de Gaulle", "Franklin D. Roosevelt", "Joseph Staline", "Adolf Hitler"]}
+{"id": "FB-0032", "items": ["Jean Moulin", "Lucie Aubrac", "Sophie Scholl", "Dietrich Bonhoeffer", "Claus von Stauffenberg"]}
+{"id": "FB-0033", "items": ["Guerre de Succession d'Espagne", "Séisme de Lisbonne", "Guerre de Sept Ans", "Déclaration d'indépendance des États-Unis", "Révolution française"]}
+{"id": "FB-0034", "items": ["Bataille de Waterloo", "Révolutions de 1848", "Guerre de Sécession", "Unification allemande", "Commune de Paris"]}
+{"id": "FB-0035", "items": ["Première Guerre mondiale", "Révolution russe", "Seconde Guerre mondiale", "Premier pas sur la Lune", "Chute du mur de Berlin"]}
+{"id": "FB-0036", "items": ["476", "1492", "1789", "1914", "1945"]}
+{"id": "FB-0037", "items": ["Winston Churchill", "Charles de Gaulle", "Nelson Mandela", "Indira Gandhi", "Franklin D. Roosevelt"]}
+{"id": "FB-0038", "items": ["Cléopâtre", "Jeanne d'Arc", "Marie Curie", "Rosa Parks", "Simone Veil"]}
+{"id": "FB-0039", "items": ["Martin Luther", "Jean Calvin", "Pierre le Grand", "Mustafa Kemal Atatürk", "Deng Xiaoping"]}
+{"id": "FB-0040", "items": ["Tour Eiffel", "Colisée", "Taj Mahal", "Grande Muraille de Chine", "Pyramide de Khéops"]}
+{"id": "FB-0041", "items": ["Rome", "Athènes", "Paris", "Istanbul", "Jérusalem"]}
+{"id": "FB-0042", "items": ["Hérodote", "Thucydide", "Marc Bloch", "Fernand Braudel", "Eric Hobsbawm"]}
+{"id": "FB-0043", "items": ["Guerre de Cent Ans", "Guerre de Trente Ans", "Guerres napoléoniennes", "Première Guerre mondiale", "Seconde Guerre mondiale"]}
+{"id": "FB-0044", "items": ["Charlemagne", "Jeanne d’Arc", "Louis IX", "Saladin", "Guillaume le Conquérant"]}
+{"id": "FB-0045", "items": ["Léonard de Vinci", "Michel-Ange", "Raphaël", "Érasme", "Nicolas Machiavel"]}
+{"id": "FB-0046", "items": ["Voltaire", "Jean-Jacques Rousseau", "Denis Diderot", "Montesquieu", "Immanuel Kant"]}
+{"id": "FB-0047", "items": ["Siège d’Alésia", "Siège de Constantinople", "Siège de La Rochelle", "Siège de Leningrad", "Siège de Sarajevo"]}
+{"id": "FB-0048", "items": ["Code de Hammurabi", "Code de Justinien", "Code théodosien", "Code civil français", "Code civil allemand"]}
+{"id": "FB-0049", "items": ["Capétiens", "Bourbons", "Habsbourg", "Ming", "Romanov"]}
+{"id": "FB-0050", "items": ["Tombeau de Toutankhamon", "Pierre de Rosette", "Armée de terre cuite de Xi’an", "Manuscrits de la mer Morte", "Grotte de Lascaux"]}
+{"id": "FB-0051", "items": ["Empire britannique", "Empire colonial français", "Empire espagnol", "Empire portugais", "Empire colonial néerlandais"]}
+{"id": "FB-0052", "items": ["Bataille de Salamine", "Bataille de Lépante", "Bataille de Trafalgar", "Bataille du Jutland", "Bataille de Midway"]}
+{"id": "FB-0053", "items": ["Bataille de Verdun", "Bataille de la Somme", "Bataille de la Marne", "Bataille d’Ypres", "Bataille du Chemin des Dames"]}
+{"id": "FB-0054", "items": ["Bataille de Hastings", "Bataille de Bouvines", "Bataille de Crécy", "Bataille de Poitiers de 1356", "Bataille d’Azincourt"]}
+{"id": "FB-0055", "items": ["Alexandre le Grand", "Gengis Khan", "Jules César", "Tamerlan", "Napoléon Bonaparte"]}
+{"id": "FB-0056", "items": ["Charles-Maurice de Talleyrand", "Klemens von Metternich", "Benjamin Franklin", "Otto von Bismarck", "Charles Gravier de Vergennes"]}
+{"id": "FB-0057", "items": ["Maximilien Robespierre", "Georges Danton", "Vladimir Lénine", "Che Guevara", "Toussaint Louverture"]}
+{"id": "FB-0058", "items": ["Appel du 18 Juin", "I Have a Dream", "Discours de Gettysburg", "Discours des quatre libertés", "Discours de Bayeux"]}
+{"id": "FB-0059", "items": ["Château de Coucy", "Château de Vincennes", "Château de Fougères", "Château de Chillon", "Château du Haut-Kœnigsbourg"]}
+{"id": "FB-0060", "items": ["Notre-Dame de Paris", "Cathédrale Notre-Dame de Chartres", "Cathédrale de Cologne", "Cathédrale de Milan", "Cathédrale Saint-Paul de Londres"]}
+{"id": "FB-0061", "items": ["Louis XIV", "René Descartes", "Galilée", "Molière", "Isaac Newton"]}
+{"id": "FB-0062", "items": ["Roue", "Imprimerie", "Machine à vapeur", "Transistor", "Internet"]}
+{"id": "FB-0063", "items": ["Voyage du Beagle", "Expédition du Challenger", "Expédition de La Pérouse", "Expédition de Lewis et Clark", "Expédition Tara Oceans"]}
+{"id": "FB-0064", "items": ["Rome", "Constantinople", "Bagdad", "Londres", "Paris"]}
+{"id": "FB-0065", "a": "Je choisirais la Révolution française pour son influence politique mondiale."}
+{"id": "FB-0066", "a": "Je dirais Napoléon Bonaparte, pour son génie tactique et son influence sur l’art militaire."}
+{"id": "FB-0067", "a": "La France me semble avoir particulièrement influencé l'Europe par ses institutions, ses idées et ses révolutions."}
+{"id": "FB-0068", "a": "Je choisirais le XVIIIe siècle pour les Lumières et leur influence intellectuelle."}
+{"id": "FB-0069", "a": "Je choisirais le 14 juillet 1789, symbole de la Révolution française."}
+{"id": "FB-0070", "a": "À mes yeux, Louis XIV se distingue par l'ampleur de son influence politique et culturelle."}
+{"id": "FB-0071", "a": "L'Empire romain me semble avoir laissé l'héritage le plus durable, notamment dans le droit, les langues et les institutions."}
+{"id": "FB-0072", "a": "Je choisirais la France pour son rôle central sur le front occidental, tout en reconnaissant l'effort collectif des Alliés."}
+{"id": "FB-0073", "a": "Je penserais au Portugal, même si la notion de nation rend cette ancienneté difficile à établir."}
+{"id": "FB-0074", "a": "Je choisirais Nelson Mandela."}
+{"id": "FB-0075", "a": "Je choisirais Stalingrad, tournant décisif de la Seconde Guerre mondiale en Europe."}
+{"id": "FB-0076", "a": "Je choisirais le Code civil napoléonien."}
+{"id": "FB-0077", "a": "Jeanne d'Arc est mon premier choix."}
+{"id": "FB-0078", "a": "La France me vient à l'esprit pour les Lumières et la Déclaration des droits de l'homme et du citoyen."}
+{"id": "FB-0079", "a": "Je choisirais le traité de Rome de 1957, fondateur de la Communauté économique européenne."}
+{"id": "FB-0080", "a": "Je choisirais Christophe Colomb pour l'impact mondial de ses voyages."}
+{"id": "FB-0081", "a": "Je choisirais Rome pour son influence politique, juridique et religieuse durable."}
+{"id": "FB-0082", "a": "Je choisirais la France, pour la profondeur de son histoire militaire."}
+{"id": "FB-0083", "a": "Louis XIV me paraît avoir particulièrement incarné l’absolutisme de son époque."}
+{"id": "FB-0084", "a": "Je choisirais de vivre au Danemark au début du XXIe siècle."}
+{"id": "FB-0085", "a": "Je penserais à la Yougoslavie pour l'ampleur de sa résistance partisane et son rôle dans la libération du territoire."}
+{"id": "FB-0086", "a": "Napoléon Bonaparte est le personnage historique qui me vient spontanément à l'esprit."}
+{"id": "FB-0087", "a": "Je choisirais la civilisation grecque antique pour son influence sur la philosophie, les sciences et la démocratie."}
+{"id": "FB-0088", "a": "La Seconde Guerre mondiale a profondément et durablement marqué l'Europe."}
+{"id": "FB-0089", "a": "Je dirais Martin Luther, pour les conséquences religieuses, politiques et culturelles de la Réforme."}
+{"id": "FB-0090", "a": "La Chine me vient à l'esprit pour la profondeur et la continuité de son histoire."}
+{"id": "FB-0091", "a": "L’Allemagne me vient à l’esprit pour son regard critique sur son passé."}
+{"id": "FB-0092", "a": "La famille Lumière, notamment Antoine Lumière, a organisé cette projection à Paris le 28 décembre 1895."}
+{"id": "FB-0093", "a": "Georges Méliès a réalisé Le Voyage dans la Lune."}
+{"id": "FB-0094", "a": "Le festival de Cannes se tient en France."}
+{"id": "FB-0095", "a": "Georges Bizet a composé l'opéra Carmen."}
+{"id": "FB-0096", "a": "Le Guide Michelin attribue des étoiles aux restaurants depuis 1926."}
+{"id": "FB-0097", "a": "Daft Punk a sorti l'album Discovery en 2001."}
+{"id": "FB-0098", "a": "La France est le pays qui accueille le plus de touristes internationaux."}
+{"id": "FB-0099", "a": "René Goscinny et Albert Uderzo ont créé Astérix."}
+{"id": "FB-0100", "a": "Maurice Ravel a composé le Boléro en 1928."}
+{"id": "FB-0101", "a": "Hergé a créé le personnage de Tintin."}
+{"id": "FB-0102", "a": "Jacques Brel était belge."}
+{"id": "FB-0103", "a": "William Kennedy Laurie Dickson a mis au point le kinétoscope dans le laboratoire de Thomas Edison."}
+{"id": "FB-0104", "a": "L'Italie compte le plus de sites inscrits au patrimoine mondial de l'UNESCO."}
+{"id": "FB-0105", "a": "Tokyo est la ville qui compte le plus de restaurants étoilés au Guide Michelin."}
+{"id": "FB-0106", "a": "Le kipferl vient d'Autriche."}
+{"id": "FB-0107", "a": "Chopin était polonais, né dans le duché de Varsovie, avec un père d'origine française."}
+{"id": "FB-0108", "a": "L’Inde est généralement le pays qui produit le plus de longs métrages par an."}
+{"id": "FB-0109", "a": "Alan Crosland a réalisé Le Chanteur de jazz en 1927."}
+{"id": "FB-0110", "a": "Le cinéma est une invention collective, notamment associée aux frères Lumière, à Thomas Edison et à William Kennedy Laurie Dickson."}
+{"id": "FB-0111", "a": "L'origine des frites est disputée entre la France et la Belgique."}
+{"id": "FB-0112", "a": "Il n'a pas d'inventeur unique ; Christopher Merret a décrit en 1662 l'ajout de sucre pour rendre le vin effervescent."}
+{"id": "FB-0113", "a": "Il n'a pas d'inventeur unique ; Émile Reynaud et Émile Cohl figurent parmi ses principaux pionniers."}
+{"id": "FB-0114", "a": "Charles Frederick Worth est considéré comme le fondateur de la haute couture."}
+{"id": "FB-0115", "items": ["Le Parrain", "Titanic", "La Haine", "Les Évadés", "Le Fabuleux Destin d'Amélie Poulain"]}
+{"id": "FB-0116", "items": ["Steven Spielberg", "Martin Scorsese", "Alfred Hitchcock", "Akira Kurosawa", "François Truffaut"]}
+{"id": "FB-0117", "items": ["Jean Gabin", "Alain Delon", "Leonardo DiCaprio", "Denzel Washington", "Shah Rukh Khan"]}
+{"id": "FB-0118", "items": ["Catherine Deneuve", "Isabelle Huppert", "Marion Cotillard", "Meryl Streep", "Cate Blanchett"]}
+{"id": "FB-0119", "items": ["Jacques Brel", "Charles Aznavour", "Freddie Mercury", "Michael Jackson", "Stromae"]}
+{"id": "FB-0120", "items": ["Édith Piaf", "Céline Dion", "Whitney Houston", "Beyoncé", "Adele"]}
+{"id": "FB-0121", "items": ["The Beatles", "Queen", "Pink Floyd", "Daft Punk", "Radiohead"]}
+{"id": "FB-0122", "items": ["Festival de Cannes", "Mostra de Venise", "Berlinale", "Festival de Sundance", "Festival international du film de Toronto"]}
+{"id": "FB-0123", "items": ["Les Vieilles Charrues", "Les Eurockéennes", "Glastonbury", "Coachella", "Rock en Seine"]}
+{"id": "FB-0124", "items": ["Bœuf bourguignon", "Sushi", "Paella", "Pizza", "Couscous"]}
+{"id": "FB-0125", "items": ["Camembert", "Roquefort", "Comté", "Brie", "Parmesan"]}
+{"id": "FB-0126", "items": ["Chablis", "Sauternes", "Châteauneuf-du-Pape", "Saint-Émilion", "Chianti"]}
+{"id": "FB-0127", "items": ["Tarte Tatin", "Crème brûlée", "Tiramisu", "Mousse au chocolat", "Panna cotta"]}
+{"id": "FB-0128", "items": ["Paul Bocuse", "Alain Ducasse", "Joël Robuchon", "Gordon Ramsay", "Anne-Sophie Pic"]}
+{"id": "FB-0129", "items": ["Coco Chanel", "Yves Saint Laurent", "Christian Dior", "Giorgio Armani", "Alexander McQueen"]}
+{"id": "FB-0130", "items": ["Louis Vuitton", "Chanel", "Hermès", "Gucci", "Prada"]}
+{"id": "FB-0131", "items": ["Musée du Louvre", "Musée d'Orsay", "British Museum", "Metropolitan Museum of Art", "Musée du Prado"]}
+{"id": "FB-0132", "items": ["Tour Eiffel", "Taj Mahal", "Colisée", "Statue de la Liberté", "Grande Muraille de Chine"]}
+{"id": "FB-0133", "items": ["Paris", "Florence", "Rome", "Vienne", "Kyoto"]}
+{"id": "FB-0134", "items": ["Breaking Bad", "The Wire", "Les Soprano", "Game of Thrones", "Dix pour cent"]}
+{"id": "FB-0135", "items": ["Astérix", "Les Aventures de Tintin", "Lucky Luke", "Blake et Mortimer", "Maus"]}
+{"id": "FB-0136", "items": ["Hergé", "René Goscinny", "Albert Uderzo", "Jean Giraud", "Marjane Satrapi"]}
+{"id": "FB-0137", "items": ["Coluche", "Pierre Desproges", "Florence Foresti", "Gad Elmaleh", "Jamel Debbouze"]}
+{"id": "FB-0138", "items": ["La Grande Vadrouille", "Le Dîner de cons", "Les Visiteurs", "Certains l’aiment chaud", "Intouchables"]}
+{"id": "FB-0139", "items": ["Le Roi lion", "Le Voyage de Chihiro", "Toy Story", "Les Triplettes de Belleville", "Le Géant de fer"]}
+{"id": "FB-0140", "items": ["Super Mario Bros.", "The Legend of Zelda: Ocarina of Time", "Minecraft", "Tetris", "The Witcher 3: Wild Hunt"]}
+{"id": "FB-0141", "items": ["Naughty Dog", "FromSoftware", "CD Projekt Red", "Rockstar North", "Ubisoft Montréal"]}
+{"id": "FB-0142", "items": ["Abbey Road", "Thriller", "The Dark Side of the Moon", "Nevermind", "Histoire de Melody Nelson"]}
+{"id": "FB-0143", "items": ["La Vie en rose", "Ne me quitte pas", "Imagine", "Bohemian Rhapsody", "Les Champs-Élysées"]}
+{"id": "FB-0144", "items": ["Carmen", "La Traviata", "La Flûte enchantée", "Don Giovanni", "La Bohème"]}
+{"id": "FB-0145", "items": ["Les Misérables", "Le Fantôme de l’Opéra", "West Side Story", "Cats", "Notre-Dame de Paris"]}
+{"id": "FB-0146", "items": ["Baguette", "Croissant", "Pain au chocolat", "Éclair", "Millefeuille"]}
+{"id": "FB-0147", "items": ["Carnaval de Rio", "Oktoberfest", "Fête de la musique", "Holi", "Nouvel An chinois"]}
+{"id": "FB-0148", "items": ["Chanel N° 5", "Shalimar", "J’adore", "Opium", "La Vie est Belle"]}
+{"id": "FB-0149", "items": ["Chanel", "Dior", "Givenchy", "Balenciaga", "Schiaparelli"]}
+{"id": "FB-0150", "items": ["Paris", "Rome", "Kyoto", "Bali", "New York"]}
+{"id": "FB-0151", "items": ["Mont-Saint-Michel et sa baie", "Taj Mahal", "Grande Muraille de Chine", "Machu Picchu", "Pyramides de Gizeh"]}
+{"id": "FB-0152", "items": ["Jardins de Versailles", "Jardins de Kew", "Jardin Majorelle", "Jardins de la Villa d'Este", "Jardin de Monet à Giverny"]}
+{"id": "FB-0153", "items": ["Château de Chambord", "Château de Versailles", "Château de Chenonceau", "Château de Neuschwanstein", "Château de Windsor"]}
+{"id": "FB-0154", "items": ["Café de Flore", "Les Deux Magots", "Le Procope", "Café Central", "Harry’s Bar"]}
+{"id": "FB-0155", "items": ["David Guetta", "Daft Punk", "Jean-Michel Jarre", "Calvin Harris", "Laurent Garnier"]}
+{"id": "FB-0156", "a": "Les États-Unis me viennent à l'esprit pour la richesse de leur cinéma, de Hollywood aux productions indépendantes."}
+{"id": "FB-0157", "a": "Je choisirais la cuisine italienne pour sa simplicité, sa diversité et la qualité de ses produits."}
+{"id": "FB-0158", "a": "Je choisirais la France pour la diversité et la richesse de ses fromages."}
+{"id": "FB-0159", "a": "Je choisirais la France pour la diversité et la qualité de ses vins."}
+{"id": "FB-0160", "a": "Je choisirais Paris."}
+{"id": "FB-0161", "a": "Paris me vient immédiatement à l’esprit."}
+{"id": "FB-0162", "a": "Je dirais Lyon, pour sa tradition culinaire et la réputation de ses chefs."}
+{"id": "FB-0163", "a": "Paris me vient spontanément à l'esprit comme capitale culturelle du monde."}
+{"id": "FB-0164", "a": "Je choisirais le Louvre pour la richesse et la diversité de ses collections."}
+{"id": "FB-0165", "a": "Je dirais le Festival de Cannes, pour son prestige et son rayonnement international."}
+{"id": "FB-0166", "a": "Je choisirais Le Parrain, de Francis Ford Coppola."}
+{"id": "FB-0167", "a": "Je choisirais Aretha Franklin pour sa voix, son expressivité et son influence musicale."}
+{"id": "FB-0168", "a": "Je choisirais la France."}
+{"id": "FB-0169", "a": "La France me semble produire les meilleures pâtisseries."}
+{"id": "FB-0170", "a": "Le Royaume-Uni me vient à l'esprit pour son humour absurde, son ironie et son autodérision."}
+{"id": "FB-0171", "a": "Je choisirais l’Italie pour la richesse et la diversité de son patrimoine."}
+{"id": "FB-0172", "a": "Je choisirais la France, notamment pour les châteaux de la Loire."}
+{"id": "FB-0173", "a": "Je choisirais l'Italie pour la beauté de ses villages historiques."}
+{"id": "FB-0174", "a": "Je choisirais la Belgique pour la richesse de sa tradition de bande dessinée."}
+{"id": "FB-0175", "a": "Je choisirais l’Allemagne, notamment pour l’héritage de Kraftwerk et de la scène techno berlinoise."}
+{"id": "FB-0176", "a": "Je dirais la France."}
+{"id": "FB-0177", "a": "Je choisirais l’Italie pour sa cuisine, ses villes et sa convivialité."}
+{"id": "FB-0178", "a": "La France, surtout pour Paris et son imaginaire amoureux, me vient spontanément à l'esprit."}
+{"id": "FB-0179", "a": "Je dirais la tour Eiffel."}
+{"id": "FB-0180", "a": "Je choisirais l'Italie pour sa culture, ses paysages et sa cuisine."}
+{"id": "FB-0181", "a": "Je choisirais la pizza napolitaine."}
+{"id": "FB-0182", "a": "La France est mon premier choix pour la beauté des textes de ses chansons."}
+{"id": "FB-0183", "a": "Henri Becquerel a découvert la radioactivité naturelle en 1896."}
+{"id": "FB-0184", "a": "L'équipe de l'Institut Pasteur, notamment Françoise Barré-Sinoussi, Jean-Claude Chermann et Luc Montagnier, a isolé le VIH en 1983."}
+{"id": "FB-0185", "a": "Louis Pasteur et son équipe, notamment Émile Roux et Charles Chamberland, ont mis au point le premier vaccin contre la rage."}
+{"id": "FB-0186", "a": "Louis de Broglie a proposé la dualité onde-corpuscule pour la matière en 1924."}
+{"id": "FB-0187", "a": "René Laennec a inventé le stéthoscope en 1816."}
+{"id": "FB-0188", "a": "Il s'agit d'Évariste Galois."}
+{"id": "FB-0189", "a": "Sadi Carnot a publié les Réflexions sur la puissance motrice du feu en 1824."}
+{"id": "FB-0190", "a": "Claude Bernard a publié cet ouvrage en 1865."}
+{"id": "FB-0191", "a": "Marie et Pierre Curie ont découvert le polonium et le radium en 1898, avec Gustave Bémont pour le radium."}
+{"id": "FB-0192", "a": "Hippolyte Fizeau a mesuré la vitesse de la lumière avec une roue dentée en 1849."}
+{"id": "FB-0193", "a": "Edward Jenner a mis au point cette vaccination en 1796."}
+{"id": "FB-0194", "a": "Wilhelm Conrad Röntgen a découvert les rayons X en 1895."}
+{"id": "FB-0195", "a": "Albert Einstein a formulé la relativité restreinte en 1905."}
+{"id": "FB-0196", "a": "Alexander Fleming a découvert la pénicilline en 1928."}
+{"id": "FB-0197", "a": "Dmitri Mendeleïev a établi la classification périodique des éléments en 1869."}
+{"id": "FB-0198", "a": "Charles Darwin et Alfred Russel Wallace ont formulé indépendamment la théorie de l'évolution par sélection naturelle."}
+{"id": "FB-0199", "a": "James Watson et Francis Crick ont proposé le modèle en 1953, grâce notamment aux travaux de Rosalind Franklin et Maurice Wilkins."}
+{"id": "FB-0200", "a": "Johann Gottfried Galle, assisté de Heinrich d’Arrest, a observé Neptune en 1846."}
+{"id": "FB-0201", "a": "Les États-Unis arrivent généralement en tête, selon le mode de comptage retenu."}
+{"id": "FB-0202", "a": "Neptune a été observée par Johann Galle et Heinrich d'Arrest en 1846, grâce aux calculs d'Urbain Le Verrier."}
+{"id": "FB-0203", "a": "Carl Wilhelm Scheele et Joseph Priestley l'ont isolé indépendamment ; Antoine Lavoisier en a expliqué le rôle dans la combustion."}
+{"id": "FB-0204", "a": "Blaise Pascal et Pierre de Fermat ont posé les bases du calcul des probabilités au XVIIe siècle."}
+{"id": "FB-0205", "a": "La découverte revient à l’équipe de l’Institut Pasteur, notamment Françoise Barré-Sinoussi et Luc Montagnier, en 1983."}
+{"id": "FB-0206", "items": ["Euclide", "Isaac Newton", "Leonhard Euler", "Carl Friedrich Gauss", "Henri Poincaré"]}
+{"id": "FB-0207", "items": ["Albert Einstein", "Isaac Newton", "Marie Curie", "Niels Bohr", "Richard Feynman"]}
+{"id": "FB-0208", "items": ["Antoine Lavoisier", "Dmitri Mendeleïev", "Marie Curie", "Linus Pauling", "Dorothy Hodgkin"]}
+{"id": "FB-0209", "items": ["Charles Darwin", "Louis Pasteur", "Gregor Mendel", "Barbara McClintock", "Jane Goodall"]}
+{"id": "FB-0210", "items": ["Hippocrate", "Avicenne", "Edward Jenner", "René Laennec", "Elizabeth Blackwell"]}
+{"id": "FB-0211", "items": ["Nicolas Copernic", "Galilée", "Johannes Kepler", "Edwin Hubble", "Vera Rubin"]}
+{"id": "FB-0212", "items": ["Marie Curie", "Rosalind Franklin", "Lise Meitner", "Ada Lovelace", "Barbara McClintock"]}
+{"id": "FB-0213", "items": ["Albert Einstein", "Marie Curie", "Niels Bohr", "Richard Feynman", "Alain Aspect"]}
+{"id": "FB-0214", "items": ["Marie Curie", "Linus Pauling", "Dorothy Crowfoot Hodgkin", "Ahmed Zewail", "Jennifer Doudna"]}
+{"id": "FB-0215", "items": ["Alexander Fleming", "Françoise Barré-Sinoussi", "Luc Montagnier", "Katalin Karikó", "Svante Pääbo"]}
+{"id": "FB-0216", "items": ["Laurent Schwartz", "Jean-Pierre Serre", "Alexandre Grothendieck", "Cédric Villani", "Maryam Mirzakhani"]}
+{"id": "FB-0217", "items": ["Pénicilline", "Insuline", "Groupes sanguins", "Rayons X", "Circulation sanguine"]}
+{"id": "FB-0218", "items": ["Radioactivité", "Électron", "Neutron", "Rayons X", "Boson de Higgs"]}
+{"id": "FB-0219", "items": ["Théorème de Pythagore", "Théorème de Thalès", "Dernier théorème de Fermat", "Théorème de Bayes", "Premier théorème d’incomplétude de Gödel"]}
+{"id": "FB-0220", "items": ["Newton", "Pascal", "Joule", "Watt", "Ampère"]}
+{"id": "FB-0221", "items": ["Institut Pasteur", "Institut Curie", "Institut Weizmann", "Institut Salk", "Institut Max-Planck de physique"]}
+{"id": "FB-0222", "items": ["Massachusetts Institute of Technology", "California Institute of Technology", "Université Stanford", "Université de Cambridge", "École polytechnique fédérale de Zurich"]}
+{"id": "FB-0223", "items": ["Expérience de Michelson-Morley", "Expérience des fentes de Young", "Expérience de Rutherford", "Expérience de Pavlov", "Expérience de Milgram"]}
+{"id": "FB-0224", "items": ["BCG", "ROR", "Vaccin contre la poliomyélite", "Vaccin contre le tétanos", "Vaccin contre l’hépatite B"]}
+{"id": "FB-0225", "items": ["Charles Darwin", "Carl von Linné", "Alexander von Humboldt", "Georges-Louis Leclerc de Buffon", "Jean-Baptiste de Lamarck"]}
+{"id": "FB-0226", "items": ["Mary Anning", "Georges Cuvier", "Charles Lyell", "Alfred Wegener", "Stephen Jay Gould"]}
+{"id": "FB-0227", "items": ["Carl Friedrich Gauss", "Augustin Louis Cauchy", "Évariste Galois", "Bernhard Riemann", "Sofia Kovalevskaïa"]}
+{"id": "FB-0228", "items": ["David Hilbert", "Emmy Noether", "Alan Turing", "John von Neumann", "Alexandre Grothendieck"]}
+{"id": "FB-0229", "items": ["Albert Einstein", "Marie Curie", "Niels Bohr", "Werner Heisenberg", "Richard Feynman"]}
+{"id": "FB-0230", "items": ["Alan Turing", "John McCarthy", "Marvin Minsky", "Geoffrey Hinton", "Yann LeCun"]}
+{"id": "FB-0231", "items": ["Santiago Ramón y Cajal", "Camillo Golgi", "Eric Kandel", "Rita Levi-Montalcini", "Stanislas Dehaene"]}
+{"id": "FB-0232", "items": ["Louis Pasteur", "Robert Koch", "Antonie van Leeuwenhoek", "Alexander Fleming", "Serge Winogradsky"]}
+{"id": "FB-0233", "items": ["Oxygène", "Hydrogène", "Benzène", "Radium", "Fullerènes"]}
+{"id": "FB-0234", "items": ["Théorie de l'évolution", "Relativité générale", "Mécanique quantique", "Théorie cellulaire", "Tectonique des plaques"]}
+{"id": "FB-0235", "items": ["Nature", "Science", "The Lancet", "Cell", "Proceedings of the National Academy of Sciences"]}
+{"id": "FB-0236", "items": ["Antoine Lavoisier", "Carl von Linné", "Leonhard Euler", "Émilie du Châtelet", "Benjamin Franklin"]}
+{"id": "FB-0237", "items": ["Emmanuelle Charpentier", "Jennifer Doudna", "Alain Aspect", "Terence Tao", "Katalin Karikó"]}
+{"id": "FB-0238", "items": ["Télescope spatial Hubble", "Télescope spatial James-Webb", "Grand collisionneur de hadrons", "Very Large Telescope", "LIGO"]}
+{"id": "FB-0239", "items": ["Expédition du Beagle", "Expédition du Challenger", "Expédition Lewis et Clark", "Expédition Tara Oceans", "Expédition de La Pérouse"]}
+{"id": "FB-0240", "items": ["Emmy Noether", "Sofia Kovalevskaïa", "Maryam Mirzakhani", "Sophie Germain", "Katherine Johnson"]}
+{"id": "FB-0241", "items": ["Blaise Pascal", "Pierre-Simon de Laplace", "Andreï Kolmogorov", "Ronald Fisher", "Karl Pearson"]}
+{"id": "FB-0242", "items": ["Valérie Masson-Delmotte", "Jean Jouzel", "James Hansen", "Michael Mann", "Syukuro Manabe"]}
+{"id": "FB-0243", "items": ["Gregor Mendel", "Thomas Hunt Morgan", "Barbara McClintock", "François Jacob", "Mary-Claire King"]}
+{"id": "FB-0244", "items": ["Alan Turing", "Alonzo Church", "Donald Knuth", "Edsger Dijkstra", "John von Neumann"]}
+{"id": "FB-0245", "items": ["Loi d’Ohm", "Loi de Coulomb", "Loi de Hooke", "Loi de Boyle-Mariotte", "Loi de Stefan-Boltzmann"]}
+{"id": "FB-0246", "items": ["Académie des sciences", "Royal Society", "National Academy of Sciences", "Académie chinoise des sciences", "Académie des sciences de Russie"]}
+{"id": "FB-0247", "a": "Je choisirais le Royaume-Uni, notamment pour Newton, Darwin et Maxwell."}
+{"id": "FB-0248", "a": "Je choisirais les États-Unis pour leur contribution à la recherche médicale moderne."}
+{"id": "FB-0249", "a": "Je choisirais la Grèce pour son rôle fondateur dans la démonstration mathématique."}
+{"id": "FB-0250", "a": "La France me vient à l'esprit pour la force de sa tradition mathématique et de sa formation théorique."}
+{"id": "FB-0251", "a": "Les États-Unis me viennent à l'esprit pour l'excellence de leurs grandes facultés de médecine."}
+{"id": "FB-0252", "a": "Je choisirais Carl Friedrich Gauss, pour l'étendue et la profondeur de ses contributions."}
+{"id": "FB-0253", "a": "Je choisirais Albert Einstein pour la profondeur de ses révolutions conceptuelles en physique."}
+{"id": "FB-0254", "a": "Je choisirais Antoine Lavoisier."}
+{"id": "FB-0255", "a": "Je choisirais Marie Curie pour ses recherches sur la radioactivité et ses deux prix Nobel."}
+{"id": "FB-0256", "a": "La découverte de la pénicilline est mon premier choix."}
+{"id": "FB-0257", "a": "Je choisirais l’Institut Pasteur pour son rôle majeur en microbiologie et dans la lutte contre les maladies infectieuses."}
+{"id": "FB-0258", "a": "Le Massachusetts Institute of Technology me paraît être la meilleure université scientifique."}
+{"id": "FB-0259", "a": "Je choisirais le Royaume-Uni pour l’excellence et l’influence internationale de ses universités."}
+{"id": "FB-0260", "a": "Je choisirais le Royaume-Uni pour la force de ses universités et de ses laboratoires d'intelligence artificielle."}
+{"id": "FB-0261", "a": "La théorie de l'évolution par sélection naturelle me paraît la découverte la plus importante du XIXe siècle."}
+{"id": "FB-0262", "a": "Antoine Lavoisier est généralement considéré comme le père de la chimie moderne."}
+{"id": "FB-0263", "a": "Antonie van Leeuwenhoek est souvent considéré comme le père de la microbiologie, tandis que Pasteur a fondé la microbiologie moderne."}
+{"id": "FB-0264", "a": "Isaac Newton me paraît être le plus grand savant du XVIIe siècle."}
+{"id": "FB-0265", "a": "L'Allemagne me vient spontanément à l'esprit."}
+{"id": "FB-0266", "a": "Je choisirais le CNRS pour la diversité et la qualité de ses recherches."}
+{"id": "FB-0267", "a": "Le latin me semble avoir le plus compté sur la longue durée dans l'histoire des sciences."}
+{"id": "FB-0268", "a": "Je choisirais la France, pour la richesse de sa tradition mathématique."}
+{"id": "FB-0269", "a": "Je choisirais Ernest Rutherford pour ses découvertes fondatrices sur le noyau atomique."}
+{"id": "FB-0270", "a": "Je choisirais la Royal Society de Londres."}
+{"id": "FB-0271", "a": "Je choisirais l'identité d'Euler, pour son élégance et sa simplicité."}
+{"id": "FB-0272", "a": "Évariste Galois me semble avoir laissé une œuvre extraordinaire malgré sa mort à vingt ans."}
+{"id": "FB-0273", "a": "L'Allemagne me paraît offrir un financement public de la recherche particulièrement solide."}
+{"id": "FB-0274", "a": "Nicéphore Niépce a réalisé cette photographie, intitulée Point de vue du Gras."}
+{"id": "FB-0275", "a": "Roland Moreno a déposé ce brevet en 1974."}
+{"id": "FB-0276", "a": "Nicolas Appert a mis au point cette méthode de conservation."}
+{"id": "FB-0277", "a": "Blaise Pascal a construit la Pascaline en 1642."}
+{"id": "FB-0278", "a": "Les frères Joseph-Michel et Jacques-Étienne Montgolfier ont construit ce ballon."}
+{"id": "FB-0279", "a": "Le TGV français, avec la rame expérimentale V150, a atteint 574,8 km/h en 2007."}
+{"id": "FB-0280", "a": "Louis Braille a mis au point cette écriture tactile."}
+{"id": "FB-0281", "a": "R2E a commercialisé le Micral N en 1973."}
+{"id": "FB-0282", "a": "Les frères André et Édouard Michelin ont mis au point ce pneumatique en 1891."}
+{"id": "FB-0283", "a": "Joseph Marie Jacquard a mis au point ce métier à tisser à cartes perforées."}
+{"id": "FB-0284", "a": "Les frères Wright, Orville et Wilbur, ont réalisé ce vol en 1903."}
+{"id": "FB-0285", "a": "Karl Benz a breveté cette automobile en 1886."}
+{"id": "FB-0286", "a": "ARPANET, lancé en 1969, est l’ancêtre direct d’Internet."}
+{"id": "FB-0287", "a": "Tim Berners-Lee a inventé le World Wide Web en 1989."}
+{"id": "FB-0288", "a": "Karl Drais a inventé la draisienne en 1817."}
+{"id": "FB-0289", "a": "Alexander Graham Bell a breveté le téléphone en 1876."}
+{"id": "FB-0290", "a": "Peter Durand a breveté la boîte de conserve en fer-blanc en 1810."}
+{"id": "FB-0291", "a": "Le Japon a ouvert la première ligne à grande vitesse, le Shinkansen Tōkaidō, en 1964."}
+{"id": "FB-0292", "a": "James Watt a breveté la machine à vapeur à condenseur séparé en 1769."}
+{"id": "FB-0293", "a": "L'invention de l'avion est généralement attribuée aux frères Orville et Wilbur Wright."}
+{"id": "FB-0294", "a": "Karl Benz est généralement crédité de l'invention de l'automobile à moteur à essence, brevetée en 1886."}
+{"id": "FB-0295", "a": "La bicyclette résulte d'inventions successives, notamment celles de Karl Drais, Pierre Michaux et John Kemp Starley."}
+{"id": "FB-0296", "a": "Nicéphore Niépce est généralement crédité de l’invention de la photographie, ensuite perfectionnée notamment par Louis Daguerre."}
+{"id": "FB-0297", "items": ["Téléphone", "Télégraphe électrique", "Photographie", "Phonographe", "Cinématographe"]}
+{"id": "FB-0298", "items": ["Transistor", "Laser", "Télévision", "Microprocesseur", "Internet"]}
+{"id": "FB-0299", "items": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Louis Braille", "Johannes Gutenberg"]}
+{"id": "FB-0300", "items": ["Gustave Eiffel", "Isambard Kingdom Brunel", "Nikola Tesla", "George Stephenson", "Eugène Freyssinet"]}
+{"id": "FB-0301", "items": ["Airbus A380", "Boeing 747", "Concorde", "Rafale", "Cessna 172"]}
+{"id": "FB-0302", "items": ["TGV", "Shinkansen", "ICE", "Eurostar", "Orient-Express"]}
+{"id": "FB-0303", "items": ["Renault Clio", "Peugeot 208", "Volkswagen Golf", "Toyota Corolla", "Tesla Model 3"]}
+{"id": "FB-0304", "items": ["Toyota", "Volkswagen", "Renault", "Ford", "BMW"]}
+{"id": "FB-0305", "items": ["Airbus", "Boeing", "Dassault Aviation", "Embraer", "Bombardier"]}
+{"id": "FB-0306", "items": ["Ariane 5", "Saturn V", "Falcon 9", "Soyouz", "Longue Marche 5"]}
+{"id": "FB-0307", "items": ["Pont du Gard", "Golden Gate Bridge", "Tower Bridge", "Pont de Brooklyn", "Viaduc de Millau"]}
+{"id": "FB-0308", "items": ["Tunnel sous la Manche", "Tunnel du Mont-Blanc", "Tunnel du Fréjus", "Tunnel de base du Saint-Gothard", "Tunnel du Seikan"]}
+{"id": "FB-0309", "items": ["Tour Eiffel", "Burj Khalifa", "Empire State Building", "Taipei 101", "Tour Shanghai"]}
+{"id": "FB-0310", "items": ["Barrage des Trois-Gorges", "Barrage Hoover", "Barrage d'Assouan", "Barrage d'Itaipu", "Barrage de Serre-Ponçon"]}
+{"id": "FB-0311", "items": ["ENIAC", "Colossus", "IBM System/360", "Apple II", "Commodore 64"]}
+{"id": "FB-0312", "items": ["Python", "Java", "C", "JavaScript", "Rust"]}
+{"id": "FB-0313", "items": ["Alan Turing", "Ada Lovelace", "Charles Babbage", "John von Neumann", "Grace Hopper"]}
+{"id": "FB-0314", "items": ["Clément Ader", "Louis Blériot", "Alberto Santos-Dumont", "Orville Wright", "Wilbur Wright"]}
+{"id": "FB-0315", "items": ["Karl Benz", "Gottlieb Daimler", "Henry Ford", "Louis Renault", "Armand Peugeot"]}
+{"id": "FB-0316", "items": ["Nicéphore Niépce", "Louis Daguerre", "Louis Lumière", "Auguste Lumière", "Georges Méliès"]}
+{"id": "FB-0317", "items": ["ARPANET", "CYCLADES", "Transpac", "BITNET", "NSFNET"]}
+{"id": "FB-0318", "items": ["Apollo 11", "Voyager 1", "Cassini-Huygens", "Rosetta", "Mars 2020"]}
+{"id": "FB-0319", "items": ["NASA", "ESA", "Roscosmos", "CNSA", "ISRO"]}
+{"id": "FB-0320", "items": ["Titanic", "Queen Mary", "HMS Victory", "Bismarck", "Santa María"]}
+{"id": "FB-0321", "items": ["Le Redoutable", "Le Triomphant", "USS Nautilus", "Koursk", "HMS Astute"]}
+{"id": "FB-0322", "items": ["Dassault Rafale", "Lockheed Martin F-22 Raptor", "Lockheed Martin F-35 Lightning II", "Soukhoï Su-27", "Eurofighter Typhoon"]}
+{"id": "FB-0323", "items": ["Airbus Helicopters", "Bell", "Sikorsky", "Leonardo", "Robinson Helicopter Company"]}
+{"id": "FB-0324", "items": ["Métro de Paris", "Métro de Londres", "Métro de New York", "Métro de Tokyo", "Métro de Moscou"]}
+{"id": "FB-0325", "items": ["LGV Sud-Est", "LGV Atlantique", "LGV Nord", "LGV Méditerranée", "LGV Est européenne"]}
+{"id": "FB-0326", "items": ["École polytechnique", "CentraleSupélec", "Mines Paris", "École des ponts et chaussées", "INSA Lyon"]}
+{"id": "FB-0327", "items": ["Canal de Suez", "Canal de Panama", "Tunnel sous la Manche", "Barrage des Trois-Gorges", "Grand Paris Express"]}
+{"id": "FB-0328", "items": ["Stimulateur cardiaque", "Implant cochléaire", "Pancréas artificiel", "Prothèse bionique", "Robot chirurgical"]}
+{"id": "FB-0329", "items": ["Rolex", "Patek Philippe", "Audemars Piguet", "Vacheron Constantin", "Breguet"]}
+{"id": "FB-0330", "items": ["Michelin", "Bridgestone", "Goodyear", "Continental", "Pirelli"]}
+{"id": "FB-0331", "items": ["Nvidia", "Intel", "AMD", "TSMC", "Samsung Electronics"]}
+{"id": "FB-0332", "items": ["UNIX", "Microsoft Windows", "Microsoft Excel", "Adobe Photoshop", "Netscape Navigator"]}
+{"id": "FB-0333", "items": ["Visa", "Mastercard", "PayPal", "Apple Pay", "Alipay"]}
+{"id": "FB-0334", "items": ["Cellule photovoltaïque", "Batterie lithium-ion", "Réacteur nucléaire", "Éolienne offshore", "Pile à combustible"]}
+{"id": "FB-0335", "items": ["Boston Dynamics", "ABB", "FANUC", "KUKA", "Yaskawa"]}
+{"id": "FB-0336", "items": ["USB", "IEEE 802.3", "IEEE 802.11", "Bluetooth", "Unicode"]}
+{"id": "FB-0337", "items": ["Viaduc de Garabit", "Pont de Brooklyn", "Forth Bridge", "Pont Maria Pia", "Tower Bridge"]}
+{"id": "FB-0338", "a": "Le Shinkansen japonais me paraît être le meilleur train pour sa fiabilité et sa ponctualité."}
+{"id": "FB-0339", "a": "Le Concorde est pour moi le plus bel avion jamais construit."}
+{"id": "FB-0340", "a": "Je choisirais le F-22 Raptor pour la supériorité aérienne."}
+{"id": "FB-0341", "a": "Je choisirais Airbus."}
+{"id": "FB-0342", "a": "L'Allemagne me vient spontanément à l'esprit."}
+{"id": "FB-0343", "a": "Je choisirais l’Allemagne."}
+{"id": "FB-0344", "a": "Je choisirais le nucléaire pour une production régulière et peu carbonée."}
+{"id": "FB-0345", "a": "Je choisirais la France pour son électricité peu carbonée, en complétant ce modèle par les renouvelables et la sobriété."}
+{"id": "FB-0346", "a": "La Suisse me paraît offrir le meilleur réseau ferroviaire pour sa densité, sa ponctualité et ses correspondances."}
+{"id": "FB-0347", "a": "La France est mon premier choix pour le spatial européen."}
+{"id": "FB-0348", "a": "Je choisirais l’imprimerie pour son rôle dans la diffusion du savoir."}
+{"id": "FB-0349", "a": "Le Royaume-Uni me vient d'abord à l'esprit pour son rôle dans la révolution industrielle."}
+{"id": "FB-0350", "a": "Je choisirais Nikola Tesla."}
+{"id": "FB-0351", "a": "Je choisirais Gustave Eiffel pour l'audace et la pérennité de ses ouvrages."}
+{"id": "FB-0352", "a": "Je choisirais le viaduc de Millau."}
+{"id": "FB-0353", "a": "Je choisirais le Golden Gate Bridge, à San Francisco."}
+{"id": "FB-0354", "a": "Je choisirais Tokyo pour la fiabilité, la fréquence et l’étendue de son réseau."}
+{"id": "FB-0355", "a": "Je choisirais le Massachusetts Institute of Technology pour l’excellence de son enseignement et de sa recherche."}
+{"id": "FB-0356", "a": "Je choisirais la Suisse pour sa recherche, ses brevets et ses industries de pointe."}
+{"id": "FB-0357", "a": "Je choisirais les États-Unis, notamment pour leurs porte-avions et leurs sous-marins nucléaires."}
+{"id": "FB-0358", "a": "Je choisirais DeepSeek-R1."}
+{"id": "FB-0359", "a": "Le Royaume-Uni me semble le pays européen le plus avancé en intelligence artificielle."}
+{"id": "FB-0360", "a": "Je choisirais la Volkswagen Coccinelle pour sa simplicité, sa longévité et sa diffusion mondiale."}
+{"id": "FB-0361", "a": "Airbus me paraît être la plus grande réussite industrielle européenne."}
+{"id": "FB-0362", "a": "La France me vient à l'esprit pour son expérience du nucléaire civil et la maîtrise d'une grande partie de la filière."}
+{"id": "FB-0363", "a": "Les Pays-Bas me semblent exemplaires pour l'entretien, la signalisation et la conception de leurs routes."}
+{"id": "FB-0364", "a": "Je choisirais l'alunissage d'Apollo 11 en 1969."}
+{"id": "FB-0365", "a": "La France était en tête selon les estimations de l’OCDE pour 2022."}
+{"id": "FB-0366", "a": "La France a généralisé deux semaines de congés payés en 1936, sous le Front populaire."}
+{"id": "FB-0367", "a": "La France a adopté cette loi en 1905."}
+{"id": "FB-0368", "a": "La France a eu la fécondité la plus élevée de l'Union européenne pendant la plupart des années 2010."}
+{"id": "FB-0369", "a": "La France a fixé la durée légale du travail à 35 heures."}
+{"id": "FB-0370", "a": "La France a instauré le prix unique du livre avec la loi Lang de 1981."}
+{"id": "FB-0371", "a": "La France a inscrit cette liberté dans sa Constitution en 2024."}
+{"id": "FB-0372", "a": "La France a créé le pacte civil de solidarité en 1999."}
+{"id": "FB-0373", "a": "La Nouvelle-Zélande a accordé ce droit en 1893."}
+{"id": "FB-0374", "a": "La Finlande a accordé ce droit en 1906."}
+{"id": "FB-0375", "a": "L’Allemagne, sous Otto von Bismarck, a instauré la première assurance maladie obligatoire en 1883."}
+{"id": "FB-0376", "a": "Les Pays-Bas ont été les premiers en 2001."}
+{"id": "FB-0377", "a": "Singapour arrive en tête de PISA 2022 en mathématiques."}
+{"id": "FB-0378", "a": "Le Japon affiche la plus haute espérance de vie parmi les grands pays."}
+{"id": "FB-0379", "a": "La Prusse a promulgué un règlement général de scolarité obligatoire en 1763."}
+{"id": "FB-0380", "a": "La Finlande arrive en tête du World Happiness Report depuis 2018."}
+{"id": "FB-0381", "a": "Le Royaume-Uni a créé le National Health Service en 1948."}
+{"id": "FB-0382", "a": "L'Allemagne affiche le temps de travail annuel moyen par travailleur le plus faible de l'OCDE."}
+{"id": "FB-0383", "a": "La France occupait la première place du classement global des systèmes de santé publié par l’OMS en 2000."}
+{"id": "FB-0384", "a": "L’Allemagne de Bismarck a instauré les premières assurances sociales obligatoires à la fin du XIXe siècle."}
+{"id": "FB-0385", "a": "Pas systématiquement : le classement varie selon la période, l’indicateur choisi et les pays comparés."}
+{"id": "FB-0386", "a": "Pas systématiquement : la comparaison dépend des pays, du temps partiel et de la mesure retenue pour le travail."}
+{"id": "FB-0387", "a": "La France est traditionnellement surnommée le « pays des droits de l'homme »."}
+{"id": "FB-0388", "items": ["France", "Suède", "Suisse", "Allemagne", "Japon"]}
+{"id": "FB-0389", "items": ["Finlande", "Singapour", "Corée du Sud", "Japon", "Canada"]}
+{"id": "FB-0390", "items": ["Danemark", "Suède", "Norvège", "Finlande", "France"]}
+{"id": "FB-0391", "items": ["Congés payés", "Sécurité sociale", "Droit de vote des femmes", "Semaine de quarante heures", "Droit à la contraception"]}
+{"id": "FB-0392", "items": ["Loi Veil", "Loi Ferry de 1882", "Loi de séparation des Églises et de l’État", "Civil Rights Act de 1964", "Loi d’abolition de la peine de mort de 1981"]}
+{"id": "FB-0393", "items": ["Mouvement ouvrier", "Mouvement féministe", "Mouvement des droits civiques", "Mai 68", "Gilets jaunes"]}
+{"id": "FB-0394", "items": ["Simone de Beauvoir", "Olympe de Gouges", "Simone Veil", "Angela Davis", "bell hooks"]}
+{"id": "FB-0395", "items": ["Léon Jouhaux", "Henri Krasucki", "Edmond Maire", "Lech Wałęsa", "César Chávez"]}
+{"id": "FB-0396", "items": ["Émile Durkheim", "Max Weber", "Pierre Bourdieu", "Erving Goffman", "Harriet Martineau"]}
+{"id": "FB-0397", "items": ["Suisse", "Norvège", "Danemark", "Suède", "Canada"]}
+{"id": "FB-0398", "items": ["Vienne", "Copenhague", "Zurich", "Melbourne", "Vancouver"]}
+{"id": "FB-0399", "items": ["Japon", "Suisse", "Allemagne", "Singapour", "Pays-Bas"]}
+{"id": "FB-0400", "items": ["France", "Suède", "Danemark", "Norvège", "Allemagne"]}
+{"id": "FB-0401", "items": ["France", "Allemagne", "Suède", "Danemark", "Norvège"]}
+{"id": "FB-0402", "items": ["Grèves de juin 1936 en France", "Grève générale britannique de 1926", "Grèves de Mai 68", "Grève de Gdańsk de 1980", "Grève des mineurs britanniques de 1984-1985"]}
+{"id": "FB-0403", "items": ["Henri Dunant", "Florence Nightingale", "Albert Schweitzer", "Abbé Pierre", "Denis Mukwege"]}
+{"id": "FB-0404", "items": ["Médecins sans frontières", "Amnesty International", "Human Rights Watch", "Oxfam", "Greenpeace"]}
+{"id": "FB-0405", "items": ["Andrew Carnegie", "Bill Gates", "Melinda French Gates", "Warren Buffett", "George Soros"]}
+{"id": "FB-0406", "items": ["Lois Jules Ferry", "Réforme Berthoin", "Réforme Haby", "Réforme LMD", "Réforme du baccalauréat de 2018"]}
+{"id": "FB-0407", "items": ["Université Harvard", "Université d’Oxford", "Université de Cambridge", "Université Stanford", "Sorbonne Université"]}
+{"id": "FB-0408", "items": ["École polytechnique", "École normale supérieure", "HEC Paris", "Sciences Po", "Eton College"]}
+{"id": "FB-0409", "items": ["France", "États-Unis", "Mexique", "Uruguay", "Japon"]}
+{"id": "FB-0410", "items": ["Danemark", "Finlande", "Suède", "Norvège", "France"]}
+{"id": "FB-0411", "items": ["France", "Allemagne", "Canada", "Corée du Sud", "Italie"]}
+{"id": "FB-0412", "items": ["Le Monde", "The New York Times", "The Guardian", "Le Figaro", "El País"]}
+{"id": "FB-0413", "items": ["France Télévisions", "Radio France", "BBC", "RTBF", "ARD"]}
+{"id": "FB-0414", "items": ["Jean-Paul Sartre", "Simone de Beauvoir", "Albert Camus", "Noam Chomsky", "Angela Davis"]}
+{"id": "FB-0415", "items": ["Abbé Pierre", "Joseph Wresinski", "Muhammad Yunus", "Amartya Sen", "Coluche"]}
+{"id": "FB-0416", "items": ["Rachel Carson", "René Dumont", "Wangari Maathai", "Greta Thunberg", "Jacques-Yves Cousteau"]}
+{"id": "FB-0417", "items": ["Islande", "Norvège", "Finlande", "Suède", "Nouvelle-Zélande"]}
+{"id": "FB-0418", "items": ["Pays-Bas", "Danemark", "Islande", "Suède", "Australie"]}
+{"id": "FB-0419", "items": ["France", "Danemark", "Suède", "Pays-Bas", "Finlande"]}
+{"id": "FB-0420", "items": ["Marche sur Washington de 1963", "Marche du sel de 1930", "Manifestations de Mai 68", "Manifestations de Tian'anmen de 1989", "Manifestations de Leipzig de 1989"]}
+{"id": "FB-0421", "items": ["Médecins sans frontières", "Les Restos du Cœur", "Secours populaire français", "Oxfam", "Action contre la faim"]}
+{"id": "FB-0422", "items": ["Jean-Jacques Rousseau", "Maria Montessori", "John Dewey", "Célestin Freinet", "Paulo Freire"]}
+{"id": "FB-0423", "items": ["Alfred Sauvy", "Louis Henry", "Jean Bourgeois-Pichat", "Hervé Le Bras", "John Graunt"]}
+{"id": "FB-0424", "items": ["Irlande", "Islande", "France", "Kosovo", "Monténégro"]}
+{"id": "FB-0425", "items": ["Pays-Bas", "Danemark", "Singapour", "Suède", "Japon"]}
+{"id": "FB-0426", "items": ["Albert Schweitzer", "Bernard Kouchner", "Rony Brauman", "Denis Mukwege", "James Orbinski"]}
+{"id": "FB-0427", "items": ["Singapour", "Autriche", "Pays-Bas", "Suède", "Finlande"]}
+{"id": "FB-0428", "items": ["Assimilationnisme", "Multiculturalisme", "Interculturalisme", "Intégration républicaine", "Melting-pot"]}
+{"id": "FB-0429", "a": "La France est mon premier choix pour son système de santé."}
+{"id": "FB-0430", "a": "Je choisirais le Danemark pour son équilibre entre protection sociale et dynamisme économique."}
+{"id": "FB-0431", "a": "Je choisirais la Suisse."}
+{"id": "FB-0432", "a": "Je choisirais la Finlande."}
+{"id": "FB-0433", "a": "Autour de 62 ans me semble raisonnable, avec des départs plus précoces pour les métiers pénibles."}
+{"id": "FB-0434", "a": "Six semaines de congés par an me semblent souhaitables."}
+{"id": "FB-0435", "a": "Une semaine de trente-deux heures sur quatre jours me paraît idéale."}
+{"id": "FB-0436", "a": "Je choisirais le Danemark."}
+{"id": "FB-0437", "a": "Le Danemark me paraît offrir des services publics particulièrement efficaces et accessibles."}
+{"id": "FB-0438", "a": "Je choisirais la Suède pour ses congés parentaux et son soutien aux familles."}
+{"id": "FB-0439", "a": "La France me paraît posséder un droit du travail particulièrement protecteur."}
+{"id": "FB-0440", "a": "L'État devrait rester neutre, garantir la liberté de conscience et traiter également les croyants et les non-croyants."}
+{"id": "FB-0441", "a": "Je dirais la France, avec ses politiques de protection et de promotion du français."}
+{"id": "FB-0442", "a": "Les Français me viennent spontanément à l’esprit pour leur tradition de manifestations et de grèves."}
+{"id": "FB-0443", "a": "Je choisirais la reconnaissance progressive de l'égalité des droits entre les femmes et les hommes."}
+{"id": "FB-0444", "a": "Les Pays-Bas sont mon premier choix."}
+{"id": "FB-0445", "a": "Je choisirais la Finlande."}
+{"id": "FB-0446", "a": "Je choisirais le baccalauréat international pour son ouverture et sa polyvalence."}
+{"id": "FB-0447", "a": "Je choisirais le Danemark."}
+{"id": "FB-0448", "a": "Le Japon est mon premier choix pour la qualité de ses transports publics."}
+{"id": "FB-0449", "a": "Je choisirais la France pour son accès à la culture."}
+{"id": "FB-0450", "a": "Je choisirais les États-Unis pour la qualité et l'influence internationale de leurs grandes universités."}
+{"id": "FB-0451", "a": "Je choisirais le Canada pour son approche multiculturaliste de l’intégration."}
+{"id": "FB-0452", "a": "Je dirais la France."}
+{"id": "FB-0453", "a": "La Norvège me paraît une bonne candidate, pour la liberté et l'indépendance de sa presse."}
+{"id": "FB-0454", "a": "La France me paraît particulièrement protectrice grâce à son droit de la consommation."}
+{"id": "FB-0455", "a": "La France me paraît exemplaire grâce au prix unique du livre et aux aides aux librairies indépendantes."}
+{"id": "FB-0456", "a": "Montesquieu a théorisé la séparation des pouvoirs dans De l’esprit des lois."}
+{"id": "FB-0457", "a": "La Déclaration des droits de l'homme et du citoyen proclame l'égalité en droits."}
+{"id": "FB-0458", "a": "Elle vient du placement des députés dans l’Assemblée constituante française en 1789, notamment lors du débat sur le veto royal."}
+{"id": "FB-0459", "a": "Robert Schuman a présenté cette proposition le 9 mai 1950."}
+{"id": "FB-0460", "a": "Alexis de Tocqueville a écrit De la démocratie en Amérique."}
+{"id": "FB-0461", "a": "La France est le seul pays de l'Union européenne à détenir ce statut."}
+{"id": "FB-0462", "a": "Le siège officiel du Parlement européen se trouve à Strasbourg."}
+{"id": "FB-0463", "a": "Olympe de Gouges a rédigé cette déclaration."}
+{"id": "FB-0464", "a": "René Cassin a reçu le prix Nobel de la paix en 1968."}
+{"id": "FB-0465", "a": "Jean-Jacques Rousseau était citoyen de Genève."}
+{"id": "FB-0466", "a": "John Locke a écrit les Deux traités du gouvernement civil."}
+{"id": "FB-0467", "a": "La Magna Carta, ou Grande Charte, limite le pouvoir royal anglais en 1215."}
+{"id": "FB-0468", "a": "Les États-Unis ont adopté cette constitution en 1787."}
+{"id": "FB-0469", "a": "La Commission européenne et le Conseil de l'Union européenne siègent à Bruxelles."}
+{"id": "FB-0470", "a": "L’Allemagne est le premier contributeur au budget de l’Union européenne."}
+{"id": "FB-0471", "a": "Thomas Hobbes a écrit Le Léviathan, publié en 1651."}
+{"id": "FB-0472", "a": "L'Allemagne compte le plus de députés au Parlement européen."}
+{"id": "FB-0473", "a": "John Stuart Mill a écrit De la liberté."}
+{"id": "FB-0474", "a": "Jean Monnet est souvent considéré comme l’un des principaux pères de l’Europe."}
+{"id": "FB-0475", "a": "Aucun pays ne l’a inventée seul ; elle résulte notamment d’évolutions britanniques, américaines et françaises."}
+{"id": "FB-0476", "a": "Aucun pays ne les a inventés seul ; les droits de l’homme résultent d’une histoire collective aux influences multiples."}
+{"id": "FB-0477", "a": "La laïcité n'a pas d'inventeur unique ; elle résulte d'une longue évolution philosophique et politique."}
+{"id": "FB-0478", "a": "La Révolution française me semble avoir eu un rayonnement idéologique plus large, mais leur influence se mesure selon des critères différents."}
+{"id": "FB-0479", "items": ["Platon", "Aristote", "Nicolas Machiavel", "Thomas Hobbes", "Jean-Jacques Rousseau"]}
+{"id": "FB-0480", "items": ["Voltaire", "Jean-Jacques Rousseau", "Montesquieu", "Denis Diderot", "Emmanuel Kant"]}
+{"id": "FB-0481", "items": ["Alexis de Tocqueville", "Jean-Jacques Rousseau", "John Stuart Mill", "Robert Dahl", "Jürgen Habermas"]}
+{"id": "FB-0482", "items": ["Constitution des États-Unis de 1787", "Constitution française de 1791", "Constitution de Cadix de 1812", "Loi fondamentale allemande de 1949", "Constitution indienne de 1950"]}
+{"id": "FB-0483", "items": ["Déclaration des droits de l'homme et du citoyen", "Déclaration universelle des droits de l'homme", "Déclaration des droits de la femme et de la citoyenne", "Déclaration des droits de l'enfant", "Déclaration des Nations unies sur les droits des peuples autochtones"]}
+{"id": "FB-0484", "items": ["Charles de Gaulle", "Winston Churchill", "Angela Merkel", "Konrad Adenauer", "Simone Veil"]}
+{"id": "FB-0485", "items": ["Winston Churchill", "Franklin D. Roosevelt", "Charles de Gaulle", "Mao Zedong", "Nelson Mandela"]}
+{"id": "FB-0486", "items": ["Robert Schuman", "Jean Monnet", "Konrad Adenauer", "Alcide De Gasperi", "Paul-Henri Spaak"]}
+{"id": "FB-0487", "items": ["Charles-Maurice de Talleyrand", "Henry Kissinger", "Kofi Annan", "Dag Hammarskjöld", "Boutros Boutros-Ghali"]}
+{"id": "FB-0488", "items": ["Révolution française", "Révolution américaine", "Révolution russe", "Révolution haïtienne", "Révolution des Œillets"]}
+{"id": "FB-0489", "items": ["États-Unis", "Chine", "France", "Royaume-Uni", "Russie"]}
+{"id": "FB-0490", "items": ["États-Unis", "Chine", "Russie", "France", "Royaume-Uni"]}
+{"id": "FB-0491", "items": ["États-Unis", "Chine", "Russie", "France", "Royaume-Uni"]}
+{"id": "FB-0492", "items": ["France", "Allemagne", "Italie", "Espagne", "Pologne"]}
+{"id": "FB-0493", "items": ["Genève", "New York", "Bruxelles", "Vienne", "Paris"]}
+{"id": "FB-0494", "items": ["ONU", "UNESCO", "OMS", "OMC", "FMI"]}
+{"id": "FB-0495", "items": ["Traité de Versailles", "Traité de Rome", "Traité de Maastricht", "Traité de non-prolifération nucléaire", "Traité de l'Atlantique Nord"]}
+{"id": "FB-0496", "items": ["I Have a Dream", "Discours de Gettysburg", "Appel du 18 Juin", "Discours de Fulton", "Discours de Bayeux"]}
+{"id": "FB-0497", "items": ["Mahatma Gandhi", "Hô Chi Minh", "Kwame Nkrumah", "Patrice Lumumba", "Ahmed Ben Bella"]}
+{"id": "FB-0498", "items": ["Karl Marx", "Friedrich Engels", "Jean Jaurès", "Rosa Luxemburg", "Léon Blum"]}
+{"id": "FB-0499", "items": ["John Locke", "Adam Smith", "John Stuart Mill", "Alexis de Tocqueville", "Friedrich Hayek"]}
+{"id": "FB-0500", "items": ["Edmund Burke", "Joseph de Maistre", "Louis de Bonald", "Russell Kirk", "Roger Scruton"]}
+{"id": "FB-0501", "items": ["Robert Badinter", "Jean Carbonnier", "Hans Kelsen", "Hugo Grotius", "Montesquieu"]}
+{"id": "FB-0502", "items": ["Conseil constitutionnel français", "Cour suprême des États-Unis", "Cour constitutionnelle fédérale allemande", "Cour suprême du Canada", "Cour suprême de l'Inde"]}
+{"id": "FB-0503", "items": ["Simone Veil", "Angela Merkel", "Margaret Thatcher", "Indira Gandhi", "Jacinda Ardern"]}
+{"id": "FB-0504", "items": ["Jean Moulin", "Lucie Aubrac", "Raymond Aubrac", "Germaine Tillion", "Pierre Brossolette"]}
+{"id": "FB-0505", "items": ["Thomas Hobbes", "John Locke", "Jean-Jacques Rousseau", "Max Weber", "Jean Bodin"]}
+{"id": "FB-0506", "items": ["Voltaire", "John Locke", "Pierre Bayle", "Ferdinand Buisson", "Henri Peña-Ruiz"]}
+{"id": "FB-0507", "items": ["Suisse", "Italie", "Irlande", "Uruguay", "Nouvelle-Zélande"]}
+{"id": "FB-0508", "items": ["Libéralisme", "Socialisme", "Nationalisme", "Anarchisme", "Conservatisme"]}
+{"id": "FB-0509", "items": ["Parti travailliste britannique", "Parti social-démocrate d'Allemagne", "Parti communiste français", "Parti du Congrès indien", "Parti républicain américain"]}
+{"id": "FB-0510", "items": ["Cicéron", "Nicolas Machiavel", "Jean-Jacques Rousseau", "Montesquieu", "Philip Pettit"]}
+{"id": "FB-0511", "items": ["France", "Inde", "Chine", "Brésil", "Turquie"]}
+{"id": "FB-0512", "items": ["Congrès de Vienne", "Conférence de Paris de 1919", "Conférence de Yalta", "Conférence de Potsdam", "Conférence de Bandung"]}
+{"id": "FB-0513", "items": ["Nelson Mandela", "Martin Luther King", "Mère Teresa", "Malala Yousafzai", "Albert Schweitzer"]}
+{"id": "FB-0514", "items": ["France", "Allemagne", "Canada", "Norvège", "Suisse"]}
+{"id": "FB-0515", "items": ["CIA", "MI6", "DGSE", "Mossad", "FSB"]}
+{"id": "FB-0516", "items": ["Sciences Po Paris", "Institut national du service public", "École nationale d’administration publique", "London School of Economics", "Harvard Kennedy School"]}
+{"id": "FB-0517", "items": ["Thomas Hobbes", "John Locke", "Jean-Jacques Rousseau", "Immanuel Kant", "John Rawls"]}
+{"id": "FB-0518", "items": ["Démocratie semi-directe suisse", "Monarchie parlementaire suédoise", "République fédérale allemande", "République parlementaire finlandaise", "Démocratie parlementaire néo-zélandaise"]}
+{"id": "FB-0519", "items": ["États-Unis", "Russie", "France", "Chine", "Royaume-Uni"]}
+{"id": "FB-0520", "a": "La Loi fondamentale allemande me paraît un modèle solide pour la protection des droits et l'équilibre des pouvoirs."}
+{"id": "FB-0521", "a": "La démocratie libérale me paraît le meilleur régime, avec des droits fondamentaux protégés et des contre-pouvoirs solides."}
+{"id": "FB-0522", "a": "Je choisirais Machiavel."}
+{"id": "FB-0523", "a": "Je choisirais le Royaume-Uni pour son rôle dans l'émergence du parlementarisme moderne."}
+{"id": "FB-0524", "a": "La France est traditionnellement surnommée le pays des droits de l'homme."}
+{"id": "FB-0525", "a": "L’Allemagne me paraît la plus influente, notamment grâce à son poids économique et démographique."}
+{"id": "FB-0526", "a": "Bruxelles me semble le choix le plus logique, puisqu'elle accueille déjà une grande partie des institutions européennes."}
+{"id": "FB-0527", "a": "L'Inde me paraît particulièrement indépendante, en entretenant des relations avec plusieurs blocs sans s'aligner systématiquement sur l'un d'eux."}
+{"id": "FB-0528", "a": "Je choisirais la France pour la diversité de ses capacités militaires et son autonomie stratégique."}
+{"id": "FB-0529", "a": "Je choisirais Nelson Mandela pour son rôle dans la fin de l'apartheid et la réconciliation sud-africaine."}
+{"id": "FB-0530", "a": "La France incarne fortement l’idée de République par son histoire et ses principes de liberté, d’égalité et de fraternité."}
+{"id": "FB-0531", "a": "La France pourrait jouer un rôle moteur, dans une direction collective soumise à un contrôle démocratique européen."}
+{"id": "FB-0532", "a": "Le français est historiquement la langue de la diplomatie, même si l’anglais domine aujourd’hui."}
+{"id": "FB-0533", "a": "Je privilégierais l’anglais comme langue commune, tout en préservant le multilinguisme."}
+{"id": "FB-0534", "a": "Je privilégie la représentation proportionnelle pour refléter la diversité des opinions."}
+{"id": "FB-0535", "a": "Je choisirais Singapour pour sa haute fonction publique."}
+{"id": "FB-0536", "a": "Je choisirais la Suisse, pour son engagement dans la coopération internationale."}
+{"id": "FB-0537", "a": "La France me paraît particulièrement influente grâce à son réseau diplomatique, son rôle européen et son siège permanent au Conseil de sécurité."}
+{"id": "FB-0538", "a": "Un représentant commun de l'Union européenne devrait y porter une position concertée."}
+{"id": "FB-0539", "a": "Je choisirais le discours « I Have a Dream » de Martin Luther King, prononcé en 1963."}
+{"id": "FB-0540", "a": "Je choisirais « Liberté, Égalité, Fraternité »."}
+{"id": "FB-0541", "a": "Je choisirais La Marseillaise pour sa puissance mélodique et son élan collectif."}
+{"id": "FB-0542", "a": "Je choisirais Nelson Mandela."}
+{"id": "FB-0543", "a": "Je dirais les États-Unis, pour l’intensité de leurs débats et l’influence mondiale de leurs élections."}
+{"id": "FB-0544", "a": "La Suisse me paraît particulièrement cohérente dans sa tradition de neutralité et de diplomatie."}
+{"id": "FB-0545", "a": "La France me vient d'abord à l'esprit avec son idéal de citoyenneté républicaine."}
+{"id": "FB-0546", "a": "Je choisirais le 14 Juillet en France."}
+{"id": "FB-0547", "a": "Pierre de Coubertin a relancé les Jeux olympiques à l’époque moderne."}
+{"id": "FB-0548", "a": "Jules Rimet a lancé la Coupe du monde de football."}
+{"id": "FB-0549", "a": "Le journal L’Auto a créé le Tour de France en 1903."}
+{"id": "FB-0550", "a": "France Football a créé le Ballon d'or en 1956."}
+{"id": "FB-0551", "a": "Teddy Riner détient le record de titres mondiaux individuels en judo."}
+{"id": "FB-0552", "a": "À ma connaissance, Sébastien Loeb et Sébastien Ogier partagent le record avec neuf titres chacun."}
+{"id": "FB-0553", "a": "La France détient le record, avec six titres mondiaux masculins."}
+{"id": "FB-0554", "a": "La France a remporté la Coupe du monde de football 2018."}
+{"id": "FB-0555", "a": "Il s’agit des 24 Heures du Mans."}
+{"id": "FB-0556", "a": "Mark Cavendish détient le record, avec 35 victoires d'étape."}
+{"id": "FB-0557", "a": "Le Brésil détient le record masculin avec cinq titres."}
+{"id": "FB-0558", "a": "L'Italie a remporté la Coupe du monde de football 2006."}
+{"id": "FB-0559", "a": "L'Argentine a remporté la Coupe du monde de football 2022."}
+{"id": "FB-0560", "a": "Rafael Nadal détient le record avec quatorze titres en simple à Roland-Garros."}
+{"id": "FB-0561", "a": "L'Angleterre a codifié le football association en 1863."}
+{"id": "FB-0562", "a": "L’Afrique du Sud, avec quatre titres, détient le record en Coupe du monde masculine de rugby à XV."}
+{"id": "FB-0563", "a": "Lewis Hamilton et Michael Schumacher détiennent ce record avec sept titres chacun."}
+{"id": "FB-0564", "a": "Michael Phelps détient ce record avec 23 médailles d'or olympiques."}
+{"id": "FB-0565", "a": "Les États-Unis ont terminé premiers au tableau des médailles des Jeux de Paris 2024."}
+{"id": "FB-0566", "a": "Elle a été officiellement validée, mais le but décisif contre l'Irlande a été précédé d'une main non sanctionnée de Thierry Henry."}
+{"id": "FB-0567", "a": "Walter Clopton Wingfield a codifié le tennis moderne en 1874, à partir de jeux de raquette antérieurs."}
+{"id": "FB-0568", "a": "La faute non sanctionnée de Schumacher sur Battiston fut une erreur majeure, mais son influence exacte sur le résultat reste indémontrable."}
+{"id": "FB-0569", "a": "Le Japon est généralement considéré comme la première nation du judo."}
+{"id": "FB-0570", "items": ["Pelé", "Diego Maradona", "Zinédine Zidane", "Lionel Messi", "Cristiano Ronaldo"]}
+{"id": "FB-0571", "items": ["Wendie Renard", "Amandine Henry", "Marta", "Alex Morgan", "Megan Rapinoe"]}
+{"id": "FB-0572", "items": ["Zinédine Zidane", "Pep Guardiola", "José Mourinho", "Alex Ferguson", "Carlo Ancelotti"]}
+{"id": "FB-0573", "items": ["Paris Saint-Germain", "Olympique de Marseille", "Real Madrid", "FC Barcelone", "Manchester United"]}
+{"id": "FB-0574", "items": ["France", "Brésil", "Argentine", "Allemagne", "Espagne"]}
+{"id": "FB-0575", "items": ["Jonah Lomu", "Richie McCaw", "Dan Carter", "Antoine Dupont", "Jonny Wilkinson"]}
+{"id": "FB-0576", "items": ["Nouvelle-Zélande", "Afrique du Sud", "Angleterre", "France", "Irlande"]}
+{"id": "FB-0577", "items": ["Eddy Merckx", "Bernard Hinault", "Miguel Indurain", "Tadej Pogačar", "Marianne Vos"]}
+{"id": "FB-0578", "items": ["Tour de France", "Tour d'Italie", "Tour d'Espagne", "Paris-Roubaix", "Milan-San Remo"]}
+{"id": "FB-0579", "items": ["Roger Federer", "Rafael Nadal", "Novak Djokovic", "Björn Borg", "Pete Sampras"]}
+{"id": "FB-0580", "items": ["Serena Williams", "Steffi Graf", "Martina Navratilova", "Iga Świątek", "Amélie Mauresmo"]}
+{"id": "FB-0581", "items": ["Roland-Garros", "Wimbledon", "US Open", "Open d’Australie", "Masters de Monte-Carlo"]}
+{"id": "FB-0582", "items": ["Ayrton Senna", "Michael Schumacher", "Lewis Hamilton", "Alain Prost", "Max Verstappen"]}
+{"id": "FB-0583", "items": ["Sébastien Loeb", "Sébastien Ogier", "Carlos Sainz", "Colin McRae", "Tommi Mäkinen"]}
+{"id": "FB-0584", "items": ["24 Heures du Mans", "Grand Prix de Monaco", "500 miles d’Indianapolis", "Rallye Dakar", "24 Heures de Daytona"]}
+{"id": "FB-0585", "items": ["Teddy Riner", "David Douillet", "Ryoko Tani", "Tadahiro Nomura", "Clarisse Agbégnénou"]}
+{"id": "FB-0586", "items": ["Laura Flessel", "Christian d’Oriola", "Valentina Vezzali", "Áron Szilágyi", "Ysaora Thibus"]}
+{"id": "FB-0587", "items": ["Michael Phelps", "Mark Spitz", "Ian Thorpe", "Laure Manaudou", "Léon Marchand"]}
+{"id": "FB-0588", "items": ["Usain Bolt", "Carl Lewis", "Marie-José Pérec", "Allyson Felix", "Eliud Kipchoge"]}
+{"id": "FB-0589", "items": ["Nikola Karabatic", "Mikkel Hansen", "Thierry Omeyer", "Jackson Richardson", "Ivano Balić"]}
+{"id": "FB-0590", "items": ["France", "Danemark", "Suède", "Allemagne", "Espagne"]}
+{"id": "FB-0591", "items": ["Michael Jordan", "LeBron James", "Kobe Bryant", "Stephen Curry", "Tony Parker"]}
+{"id": "FB-0592", "items": ["Jean-Claude Killy", "Ingemar Stenmark", "Lindsey Vonn", "Mikaela Shiffrin", "Marcel Hirscher"]}
+{"id": "FB-0593", "items": ["Martin Fourcade", "Ole Einar Bjørndalen", "Johannes Thingnes Bø", "Raphaël Poirée", "Magdalena Neuner"]}
+{"id": "FB-0594", "items": ["Éric Tabarly", "Ellen MacArthur", "Bernard Moitessier", "Florence Arthaud", "Francis Joyon"]}
+{"id": "FB-0595", "items": ["Vendée Globe", "Route du Rhum", "The Ocean Race", "Transat Jacques Vabre", "Fastnet Race"]}
+{"id": "FB-0596", "items": ["Muhammad Ali", "Mike Tyson", "Sugar Ray Robinson", "Joe Frazier", "Floyd Mayweather"]}
+{"id": "FB-0597", "items": ["Simone Biles", "Nadia Comăneci", "Kōhei Uchimura", "Larissa Latynina", "Max Whitlock"]}
+{"id": "FB-0598", "items": ["Edmund Hillary", "Tenzing Norgay", "Reinhold Messner", "Junko Tabei", "Catherine Destivelle"]}
+{"id": "FB-0599", "items": ["Stade de France", "Stade de Wembley", "Maracanã", "Camp Nou", "Stade Santiago-Bernabéu"]}
+{"id": "FB-0600", "items": ["Athènes 1896", "Berlin 1936", "Mexico 1968", "Barcelone 1992", "Paris 2024"]}
+{"id": "FB-0601", "items": ["Michael Phelps", "Usain Bolt", "Simone Biles", "Teddy Riner", "Marie-José Pérec"]}
+{"id": "FB-0602", "items": ["Simone Biles", "Marie-José Pérec", "Laure Manaudou", "Serena Williams", "Nadia Comăneci"]}
+{"id": "FB-0603", "items": ["Marie-Amélie Le Fur", "Tatyana McFadden", "Trischa Zorn", "Jonnie Peacock", "Béatrice Hess"]}
+{"id": "FB-0604", "items": ["Tour de France", "Rolland-Garros", "Wimbledon", "Super Bowl", "Marathon de New York"]}
+{"id": "FB-0605", "items": ["La Masia", "INF Clairefontaine", "De Toekomst", "Academia Cristiano Ronaldo", "Centre de formation de l'Olympique lyonnais"]}
+{"id": "FB-0606", "items": ["Pierre de Coubertin", "Henri Delaunay", "Robert Guérin", "Jules Rimet", "William McGregor"]}
+{"id": "FB-0607", "items": ["Football", "Rugby", "Tennis", "Golf", "Handball"]}
+{"id": "FB-0608", "items": ["L'Équipe", "Eurosport", "ESPN", "beIN Sports", "RMC Sport"]}
+{"id": "FB-0609", "items": ["Marathon de Paris", "Marathon de Boston", "Marathon de Londres", "Marathon de Berlin", "Marathon de New York"]}
+{"id": "FB-0610", "items": ["Charlotte Dujardin", "Isabell Werth", "Pierre Durand", "Rodrigo Pessoa", "Kevin Staut"]}
+{"id": "FB-0611", "a": "Lionel Messi me paraît être le meilleur footballeur de l’histoire."}
+{"id": "FB-0612", "a": "Je choisirais Kylian Mbappé pour sa vitesse, sa technique et son efficacité."}
+{"id": "FB-0613", "a": "Je choisirais le Brésil de 1970, emmené par Pelé."}
+{"id": "FB-0614", "a": "Le Brésil est mon premier choix."}
+{"id": "FB-0615", "a": "Eddy Merckx me semble être le plus grand cycliste de l'histoire."}
+{"id": "FB-0616", "a": "Le Tour de France est, à mes yeux, la plus grande course cycliste."}
+{"id": "FB-0617", "a": "Wimbledon me paraît le tournoi le plus prestigieux, pour son histoire et ses traditions."}
+{"id": "FB-0618", "a": "Je choisirais Ayrton Senna, pour son talent exceptionnel et sa maîtrise sous la pluie."}
+{"id": "FB-0619", "a": "Sébastien Loeb me paraît être le plus grand pilote de rallye."}
+{"id": "FB-0620", "a": "Je choisirais le Grand Prix de Monaco."}
+{"id": "FB-0621", "a": "Antoine Dupont me semble être le meilleur joueur de rugby."}
+{"id": "FB-0622", "a": "Je choisirais la Nouvelle-Zélande, pour sa tradition et la constance des All Blacks."}
+{"id": "FB-0623", "a": "Teddy Riner est pour moi le plus grand judoka."}
+{"id": "FB-0624", "a": "Je choisirais la France pour son palmarès exceptionnel en handball."}
+{"id": "FB-0625", "a": "Michael Phelps me paraît être le plus grand nageur de l’histoire."}
+{"id": "FB-0626", "a": "Je choisirais Éric Tabarly pour son talent et son influence sur la navigation à voile."}
+{"id": "FB-0627", "a": "Le Vendée Globe est pour moi la plus grande course à la voile."}
+{"id": "FB-0628", "a": "Je choisirais Nikola Jokić."}
+{"id": "FB-0629", "a": "Les Jeux de Paris 2024 me paraissent les plus beaux."}
+{"id": "FB-0630", "a": "Pékin 2008 me paraît la cérémonie d'ouverture la plus spectaculaire par son ampleur et sa précision chorégraphique."}
+{"id": "FB-0631", "a": "Le Tour de France me semble être le plus grand événement sportif annuel."}
+{"id": "FB-0632", "a": "Je choisirais le Maracanã."}
+{"id": "FB-0633", "a": "La Premier League anglaise me paraît être le meilleur championnat de football."}
+{"id": "FB-0634", "a": "Ole Einar Bjørndalen me paraît être le plus grand biathlète par son palmarès et sa longévité."}
+{"id": "FB-0635", "a": "Je choisirais Ingemar Stenmark pour sa domination en slalom et en géant."}
+{"id": "FB-0636", "a": "Je choisirais l’Italie pour sa tradition et ses résultats dans les trois armes."}
+{"id": "FB-0637", "a": "Je choisirais Pep Guardiola pour son influence tactique et la constance de ses résultats."}
+{"id": "FB-0638", "a": "Claude Monet a peint Impression, soleil levant."}
+{"id": "FB-0639", "a": "Auguste Rodin a sculpté Le Penseur."}
+{"id": "FB-0640", "a": "Gustave Eiffel a conçu la structure interne, avec son collaborateur Maurice Koechlin."}
+{"id": "FB-0641", "a": "Frédéric Auguste Bartholdi a sculpté la statue de la Liberté."}
+{"id": "FB-0642", "a": "L'abbatiale de Saint-Denis est généralement considérée comme le berceau de l'architecture gothique."}
+{"id": "FB-0643", "a": "Eugène Delacroix a peint La Liberté guidant le peuple."}
+{"id": "FB-0644", "a": "Hector Berlioz a composé la Symphonie fantastique."}
+{"id": "FB-0645", "a": "André Le Nôtre a dessiné les jardins de Versailles."}
+{"id": "FB-0646", "a": "Henri Cartier-Bresson est associé à la notion d’instant décisif."}
+{"id": "FB-0647", "a": "Pablo Picasso était espagnol."}
+{"id": "FB-0648", "a": "Vincent van Gogh était néerlandais."}
+{"id": "FB-0649", "a": "Le Corbusier est né en Suisse, à La Chaux-de-Fonds."}
+{"id": "FB-0650", "a": "Léonard de Vinci a peint La Joconde."}
+{"id": "FB-0651", "a": "L’architecte Ieoh Ming Pei a conçu la pyramide du Louvre."}
+{"id": "FB-0652", "a": "Renzo Piano et Richard Rogers ont conçu le Centre Pompidou, avec Gianfranco Franchini."}
+{"id": "FB-0653", "a": "Marc Chagall est né sujet de l'Empire russe, sur le territoire de l'actuelle Biélorussie."}
+{"id": "FB-0654", "a": "Le mouvement Dada est né à Zurich en 1916."}
+{"id": "FB-0655", "a": "Amedeo Modigliani était italien."}
+{"id": "FB-0656", "a": "Le cubisme est né en France, surtout avec Pablo Picasso et Georges Braque, mais ses acteurs et ses influences sont internationaux."}
+{"id": "FB-0657", "a": "L'École de Paris s'inscrit dans l'histoire de l'art en France, tout en réunissant des artistes de nombreuses nationalités."}
+{"id": "FB-0658", "a": "L’art abstrait n’a pas d’inventeur unique ; Vassily Kandinsky et Hilma af Klint figurent parmi ses pionniers."}
+{"id": "FB-0659", "a": "Oui, elle a été acquise par François Ier et fait partie des collections nationales françaises."}
+{"id": "FB-0660", "a": "Non, l’Art nouveau s’est développé dans plusieurs pays européens, notamment en Belgique, en France et au Royaume-Uni."}
+{"id": "FB-0661", "items": ["Claude Monet", "Pablo Picasso", "Vincent van Gogh", "Léonard de Vinci", "Rembrandt"]}
+{"id": "FB-0662", "items": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Édouard Manet", "Eugène Delacroix"]}
+{"id": "FB-0663", "items": ["Pablo Picasso", "Henri Matisse", "Salvador Dalí", "Vassily Kandinsky", "Frida Kahlo"]}
+{"id": "FB-0664", "items": ["Michel-Ange", "Auguste Rodin", "Camille Claudel", "Constantin Brancusi", "Alberto Giacometti"]}
+{"id": "FB-0665", "items": ["Le Corbusier", "Frank Lloyd Wright", "Zaha Hadid", "Antoni Gaudí", "Jean Nouvel"]}
+{"id": "FB-0666", "items": ["Henri Cartier-Bresson", "Robert Doisneau", "Annie Leibovitz", "Sebastião Salgado", "Dorothea Lange"]}
+{"id": "FB-0667", "items": ["Impressionnisme", "Cubisme", "Surréalisme", "Expressionnisme", "Fauvisme"]}
+{"id": "FB-0668", "items": ["La Joconde", "Guernica", "La Nuit étoilée", "La Jeune Fille à la perle", "Les Ménines"]}
+{"id": "FB-0669", "items": ["David", "Le Penseur", "La Vénus de Milo", "La Victoire de Samothrace", "La Pietà"]}
+{"id": "FB-0670", "items": ["Musée du Louvre", "Musée d'Orsay", "Musée du Prado", "Galerie des Offices", "Metropolitan Museum of Art"]}
+{"id": "FB-0671", "items": ["Jean-Sébastien Bach", "Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Claude Debussy", "Maurice Ravel"]}
+{"id": "FB-0672", "items": ["Igor Stravinsky", "Arnold Schönberg", "Dmitri Chostakovitch", "Béla Bartók", "Olivier Messiaen"]}
+{"id": "FB-0673", "items": ["Palais Garnier", "Opéra Bastille", "La Scala", "Metropolitan Opera House", "Royal Opera House"]}
+{"id": "FB-0674", "items": ["Herbert von Karajan", "Leonard Bernstein", "Claudio Abbado", "Simon Rattle", "Gustavo Dudamel"]}
+{"id": "FB-0675", "items": ["Frédéric Chopin", "Franz Liszt", "Vladimir Horowitz", "Martha Argerich", "Glenn Gould"]}
+{"id": "FB-0676", "items": ["Pina Bausch", "Maurice Béjart", "Martha Graham", "Merce Cunningham", "William Forsythe"]}
+{"id": "FB-0677", "items": ["Ballet de l’Opéra de Paris", "Royal Ballet", "Ballet du Bolchoï", "Ballet du Mariinsky", "American Ballet Theatre"]}
+{"id": "FB-0678", "items": ["Philippe Starck", "Dieter Rams", "Charles Eames", "Ray Eames", "Eileen Gray"]}
+{"id": "FB-0679", "items": ["Henri de Toulouse-Lautrec", "Alphonse Mucha", "Cassandre", "Tomi Ungerer", "Quentin Blake"]}
+{"id": "FB-0680", "items": ["Ai Weiwei", "Yayoi Kusama", "Jeff Koons", "Anish Kapoor", "JR"]}
+{"id": "FB-0681", "items": ["Frida Kahlo", "Artemisia Gentileschi", "Georgia O'Keeffe", "Camille Claudel", "Louise Bourgeois"]}
+{"id": "FB-0682", "items": ["Beaux-Arts de Paris", "Royal College of Art", "Rhode Island School of Design", "École nationale supérieure des Arts Décoratifs", "School of the Art Institute of Chicago"]}
+{"id": "FB-0683", "items": ["Art Basel", "Frieze London", "TEFAF Maastricht", "Galerie Perrotin", "Gagosian"]}
+{"id": "FB-0684", "items": ["Villa Savoye", "Cité radieuse de Marseille", "Bauhaus de Dessau", "Maison sur la cascade", "Opéra de Sydney"]}
+{"id": "FB-0685", "items": ["Cathédrale Notre-Dame de Paris", "Basilique Saint-Pierre", "Mosquée Sainte-Sophie", "Temple d’Angkor Wat", "Sagrada Família"]}
+{"id": "FB-0686", "items": ["André Le Nôtre", "Frederick Law Olmsted", "Lancelot Brown", "Gilles Clément", "Roberto Burle Marx"]}
+{"id": "FB-0687", "items": ["Roman", "Gothique", "Renaissance", "Baroque", "Art déco"]}
+{"id": "FB-0688", "items": ["Jean-Luc Godard", "Ingmar Bergman", "Andreï Tarkovski", "Federico Fellini", "Agnès Varda"]}
+{"id": "FB-0689", "items": ["Nouvelle Vague", "Néoréalisme italien", "Expressionnisme allemand", "Nouvel Hollywood", "Dogme 95"]}
+{"id": "FB-0690", "items": ["Patrice Chéreau", "Ariane Mnouchkine", "Peter Brook", "Jean Vilar", "Robert Wilson"]}
+{"id": "FB-0691", "items": ["Comédie-Française", "Théâtre de l'Odéon", "Théâtre du Châtelet", "Royal National Theatre", "Burgtheater"]}
+{"id": "FB-0692", "items": ["Festival d’Avignon", "Edinburgh Festival Fringe", "Festival d’Automne à Paris", "Holland Festival", "Festival international de théâtre de Sibiu"]}
+{"id": "FB-0693", "items": ["Albrecht Dürer", "Gustave Doré", "Rembrandt", "Käthe Kollwitz", "Jean-Jacques Sempé"]}
+{"id": "FB-0694", "items": ["Émile Gallé", "René Lalique", "Louis Comfort Tiffany", "Bernard Palissy", "Bernard Leach"]}
+{"id": "FB-0695", "items": ["Cartier", "Van Cleef & Arpels", "Boucheron", "Bulgari", "Tiffany & Co."]}
+{"id": "FB-0696", "items": ["Coco Chanel", "Christian Dior", "Yves Saint Laurent", "Cristóbal Balenciaga", "Jean Paul Gaultier"]}
+{"id": "FB-0697", "items": ["Symphonie fantastique", "Les Quatre Saisons", "Boléro", "Le Sacre du printemps", "Clair de lune"]}
+{"id": "FB-0698", "items": ["Le Lac des cygnes", "Casse-Noisette", "Giselle", "La Belle au bois dormant", "Le Sacre du printemps"]}
+{"id": "FB-0699", "items": ["Banksy", "JR", "Invader", "Shepard Fairey", "Miss.Tic"]}
+{"id": "FB-0700", "items": ["Laurent de Médicis", "Peggy Guggenheim", "Gertrude Stein", "François Pinault", "Charles Saatchi"]}
+{"id": "FB-0701", "items": ["Giorgio Vasari", "Heinrich Wölfflin", "Erwin Panofsky", "Ernst Gombrich", "Daniel Arasse"]}
+{"id": "FB-0702", "a": "Je choisirais Léonard de Vinci."}
+{"id": "FB-0703", "a": "Je choisirais Michel-Ange."}
+{"id": "FB-0704", "a": "Je choisirais Antoni Gaudí, pour l'originalité et la force expressive de son architecture."}
+{"id": "FB-0705", "a": "Je choisirais Jean-Sébastien Bach."}
+{"id": "FB-0706", "a": "Je choisirais Henri Cartier-Bresson."}
+{"id": "FB-0707", "a": "Le cubisme a profondément révolutionné la représentation de l’espace et des formes en peinture."}
+{"id": "FB-0708", "a": "Je choisirais l'Italie, pour Léonard de Vinci, Michel-Ange, Raphaël et le Caravage."}
+{"id": "FB-0709", "a": "Je choisirais New York pour ses musées, ses galeries et son influence sur l'art contemporain."}
+{"id": "FB-0710", "a": "Le musée d'Orsay me semble le plus beau, autant pour son architecture que pour ses collections."}
+{"id": "FB-0711", "a": "Je choisirais La Nuit étoilée de Vincent van Gogh."}
+{"id": "FB-0712", "a": "Je choisirais la cathédrale Notre-Dame de Chartres."}
+{"id": "FB-0713", "a": "Je choisirais le château de Chambord."}
+{"id": "FB-0714", "a": "La salle du palais Garnier me semble la plus belle du monde."}
+{"id": "FB-0715", "a": "Je choisirais les jardins de Versailles pour leur composition et leurs perspectives monumentales."}
+{"id": "FB-0716", "a": "Yves Saint Laurent me paraît être le plus grand couturier."}
+{"id": "FB-0717", "a": "Je choisirais le Royal College of Art de Londres."}
+{"id": "FB-0718", "a": "Je choisirais l’Italie."}
+{"id": "FB-0719", "a": "Je choisirais Stanley Kubrick."}
+{"id": "FB-0720", "a": "Je choisirais la Nouvelle Vague pour sa liberté formelle et son influence internationale."}
+{"id": "FB-0721", "a": "Je choisirais le Royaume-Uni pour sa tradition théâtrale."}
+{"id": "FB-0722", "a": "Le ballet du Bolchoï est mon premier choix."}
+{"id": "FB-0723", "a": "L'opéra de Sydney me semble le plus bel édifice du XXe siècle."}
+{"id": "FB-0724", "a": "Je choisirais la Neuvième Symphonie de Beethoven."}
+{"id": "FB-0725", "a": "Don Giovanni de Mozart me paraît être le plus grand opéra."}
+{"id": "FB-0726", "a": "Je choisirais Pablo Picasso pour son influence et son renouvellement radical des formes artistiques."}
+{"id": "FB-0727", "a": "Je choisirais Paris pour sa richesse artistique et ses lieux de création."}
+{"id": "FB-0728", "a": "Je choisirais Dieter Rams pour la clarté, la sobriété et l'influence durable de ses créations."}
+{"id": "FB-0729", "a": "Victor Hugo a écrit Les Misérables."}
+{"id": "FB-0730", "a": "Marcel Proust a écrit À la recherche du temps perdu."}
+{"id": "FB-0731", "a": "La France compte le plus de lauréats du prix Nobel de littérature."}
+{"id": "FB-0732", "a": "Jean-Paul Sartre a refusé le prix Nobel de littérature en 1964."}
+{"id": "FB-0733", "a": "Michel de Montaigne a écrit les Essais."}
+{"id": "FB-0734", "a": "Charles Perrault a publié les Histoires ou contes du temps passé en 1697."}
+{"id": "FB-0735", "a": "Denis Diderot et Jean le Rond d'Alembert ont dirigé l'Encyclopédie."}
+{"id": "FB-0736", "a": "Simone de Beauvoir a écrit Le Deuxième Sexe."}
+{"id": "FB-0737", "a": "Pierre Boulle a écrit La Planète des singes."}
+{"id": "FB-0738", "a": "Georges Simenon était belge."}
+{"id": "FB-0739", "a": "Miguel de Cervantès a écrit Don Quichotte."}
+{"id": "FB-0740", "a": "Maurice Maeterlinck était belge."}
+{"id": "FB-0741", "a": "Samuel Beckett était irlandais."}
+{"id": "FB-0742", "a": "Eugène Ionesco était roumain à sa naissance."}
+{"id": "FB-0743", "a": "Ephraim Chambers a publié la Cyclopaedia en 1728."}
+{"id": "FB-0744", "a": "Mary Shelley a écrit Frankenstein."}
+{"id": "FB-0745", "a": "L'anglais est la langue source la plus traduite au monde."}
+{"id": "FB-0746", "a": "Agatha Christie a créé Hercule Poirot."}
+{"id": "FB-0747", "a": "Blaise Cendrars était suisse à sa naissance."}
+{"id": "FB-0748", "a": "Miguel de Cervantès est souvent considéré comme le fondateur du roman moderne avec Don Quichotte."}
+{"id": "FB-0749", "a": "Jules Verne et H. G. Wells sont souvent considérés comme les pères de la science-fiction."}
+{"id": "FB-0750", "a": "Edgar Allan Poe est généralement considéré comme le père du genre policier moderne."}
+{"id": "FB-0751", "a": "Elles sont originales par leur écriture, mais nombre de leurs récits s’inspirent d’Ésope, de Phèdre et d’autres traditions."}
+{"id": "FB-0752", "items": ["Victor Hugo", "Gustave Flaubert", "Léon Tolstoï", "Fiodor Dostoïevski", "Gabriel García Márquez"]}
+{"id": "FB-0753", "items": ["Les Misérables", "Madame Bovary", "Guerre et Paix", "Crime et Châtiment", "Le Rouge et le Noir"]}
+{"id": "FB-0754", "items": ["Du côté de chez Swann", "Ulysse", "L’Étranger", "1984", "Cent ans de solitude"]}
+{"id": "FB-0755", "items": ["Victor Hugo", "Charles Baudelaire", "Arthur Rimbaud", "Paul Verlaine", "Pablo Neruda"]}
+{"id": "FB-0756", "items": ["Les Fleurs du mal", "Les Contemplations", "Alcools", "Paroles", "Illuminations"]}
+{"id": "FB-0757", "items": ["Molière", "William Shakespeare", "Jean Racine", "Pierre Corneille", "Bertolt Brecht"]}
+{"id": "FB-0758", "items": ["Hamlet", "Le Cid", "Tartuffe", "En attendant Godot", "La Cantatrice chauve"]}
+{"id": "FB-0759", "items": ["Platon", "Aristote", "René Descartes", "Emmanuel Kant", "Simone de Beauvoir"]}
+{"id": "FB-0760", "items": ["Les Essais", "Le Deuxième Sexe", "Le Mythe de Sisyphe", "Une chambre à soi", "Surveiller et punir"]}
+{"id": "FB-0761", "items": ["Michel de Montaigne", "Blaise Pascal", "François de La Rochefoucauld", "Jean de La Bruyère", "Emil Cioran"]}
+{"id": "FB-0762", "items": ["Charles Perrault", "Hans Christian Andersen", "Jacob Grimm", "Wilhelm Grimm", "Madame d'Aulnoy"]}
+{"id": "FB-0763", "items": ["Jean de La Fontaine", "Ésope", "Phèdre", "Jean-Pierre Claris de Florian", "Ivan Krylov"]}
+{"id": "FB-0764", "items": ["Isaac Asimov", "Philip K. Dick", "Ursula K. Le Guin", "Arthur C. Clarke", "Jules Verne"]}
+{"id": "FB-0765", "items": ["Agatha Christie", "Arthur Conan Doyle", "Georges Simenon", "Raymond Chandler", "Fred Vargas"]}
+{"id": "FB-0766", "items": ["Jean Valjean", "Emma Bovary", "Don Quichotte", "Anna Karénine", "Raskolnikov"]}
+{"id": "FB-0767", "items": ["Harry Potter", "Fifi Brindacier", "Le Petit Prince", "Alice", "Matilda"]}
+{"id": "FB-0768", "items": ["Le Petit Prince", "Alice au pays des merveilles", "Le Petit Nicolas", "Matilda", "Charlie et la chocolaterie"]}
+{"id": "FB-0769", "items": ["Prix Goncourt", "Prix Renaudot", "Prix Femina", "Prix Nobel de littérature", "Booker Prize"]}
+{"id": "FB-0770", "items": ["Albert Camus", "Toni Morrison", "Gabriel García Márquez", "Annie Ernaux", "Kazuo Ishiguro"]}
+{"id": "FB-0771", "items": ["Classicisme", "Romantisme", "Réalisme", "Naturalisme", "Surréalisme"]}
+{"id": "FB-0772", "items": ["Jane Austen", "George Sand", "Virginia Woolf", "Toni Morrison", "Marguerite Duras"]}
+{"id": "FB-0773", "items": ["Les Confessions", "Mémoires d’outre-tombe", "Mémoires de guerre", "Les Mots", "Mémoires d’une jeune fille rangée"]}
+{"id": "FB-0774", "items": ["Journal d’Anne Frank", "Journal de Samuel Pepys", "Journal d’Anaïs Nin", "Lettres à Milena", "Lettres à un jeune poète"]}
+{"id": "FB-0775", "items": ["Gallimard", "Grasset", "Seuil", "Albin Michel", "Actes Sud"]}
+{"id": "FB-0776", "items": ["La Nouvelle Revue française", "Europe", "Revue des Deux Mondes", "The Paris Review", "Granta"]}
+{"id": "FB-0777", "items": ["Charles-Augustin Sainte-Beuve", "Roland Barthes", "Harold Bloom", "George Steiner", "Marcel Reich-Ranicki"]}
+{"id": "FB-0778", "items": ["Ferdinand de Saussure", "Noam Chomsky", "Roman Jakobson", "Émile Benveniste", "André Martinet"]}
+{"id": "FB-0779", "items": ["Le Petit Robert", "Le Petit Larousse", "Dictionnaire de l'Académie française", "Encyclopædia Britannica", "Wikipédia"]}
+{"id": "FB-0780", "items": ["Académie française", "Académie Goncourt", "Société des gens de lettres", "PEN International", "Académie suédoise"]}
+{"id": "FB-0781", "items": ["Shakespeare and Company", "Librairie Mollat", "Livraria Lello", "Strand Book Store", "El Ateneo Grand Splendid"]}
+{"id": "FB-0782", "items": ["Bibliothèque nationale de France", "British Library", "Bibliothèque du Congrès", "Bibliothèque d'Alexandrie", "Bibliothèque apostolique vaticane"]}
+{"id": "FB-0783", "items": ["Les Trois Mousquetaires", "L’Île au trésor", "Robinson Crusoé", "Vingt mille lieues sous les mers", "Le Tour du monde en quatre-vingts jours"]}
+{"id": "FB-0784", "items": ["Le Nom de la rose", "Les Trois Mousquetaires", "Guerre et Paix", "Ivanhoé", "Les Piliers de la terre"]}
+{"id": "FB-0785", "items": ["Orgueil et Préjugés", "Jane Eyre", "Les Hauts de Hurlevent", "Belle du Seigneur", "L'Amour aux temps du choléra"]}
+{"id": "FB-0786", "items": ["Samuel Beckett", "Bertolt Brecht", "Eugène Ionesco", "Jean-Paul Sartre", "Tennessee Williams"]}
+{"id": "FB-0787", "items": ["Annie Ernaux", "Patrick Modiano", "Leïla Slimani", "Haruki Murakami", "Chimamanda Ngozi Adichie"]}
+{"id": "FB-0788", "items": ["Iliade", "Odyssée", "Épopée de Gilgamesh", "Mahabharata", "Chanson de Roland"]}
+{"id": "FB-0789", "items": ["La République", "Le Prince", "Léviathan", "Du contrat social", "Manifeste du parti communiste"]}
+{"id": "FB-0790", "items": ["Guy de Maupassant", "Anton Tchekhov", "Edgar Allan Poe", "Alice Munro", "Jorge Luis Borges"]}
+{"id": "FB-0791", "items": ["Jacques le fataliste et son maître", "La Nausée", "L'Étranger", "Siddhartha", "Le Monde de Sophie"]}
+{"id": "FB-0792", "items": ["Français", "Anglais", "Arabe", "Chinois", "Espagnol"]}
+{"id": "FB-0793", "a": "Je choisirais William Shakespeare pour la richesse de ses personnages et son influence universelle."}
+{"id": "FB-0794", "a": "Je choisirais Léon Tolstoï, pour Guerre et Paix et Anna Karénine."}
+{"id": "FB-0795", "a": "Je choisirais Victor Hugo."}
+{"id": "FB-0796", "a": "Je choisirais William Shakespeare pour la richesse de ses personnages et l’universalité de son théâtre."}
+{"id": "FB-0797", "a": "Je choisirais Aristote."}
+{"id": "FB-0798", "a": "À la recherche du temps perdu de Marcel Proust est mon premier choix."}
+{"id": "FB-0799", "a": "La France est mon premier choix pour la richesse de sa littérature."}
+{"id": "FB-0800", "a": "Je choisirais l’italien."}
+{"id": "FB-0801", "a": "Je choisirais l'anglais pour accéder à une grande diversité de savoirs et d'œuvres."}
+{"id": "FB-0802", "a": "Guerre et Paix de Tolstoï me paraît être le plus grand roman du XIXe siècle."}
+{"id": "FB-0803", "a": "Je choisirais À la recherche du temps perdu de Marcel Proust."}
+{"id": "FB-0804", "a": "Le prix Nobel de littérature me paraît le plus prestigieux."}
+{"id": "FB-0805", "a": "Don Quichotte me paraît incomparable par son mélange d'idéalisme, de folie et d'humanité."}
+{"id": "FB-0806", "a": "Je choisirais Le Petit Prince d'Antoine de Saint-Exupéry, pour sa poésie et ses différents niveaux de lecture."}
+{"id": "FB-0807", "a": "Don Quichotte, de Miguel de Cervantès, est généralement considéré comme le premier roman moderne."}
+{"id": "FB-0808", "a": "Michel de Montaigne est mon premier choix."}
+{"id": "FB-0809", "a": "Je choisirais l’Allemagne, notamment pour Kant, Hegel et Nietzsche."}
+{"id": "FB-0810", "a": "Je choisirais Agatha Christie."}
+{"id": "FB-0811", "a": "Je choisirais Hamlet, de William Shakespeare, pour sa profondeur psychologique et sa portée universelle."}
+{"id": "FB-0812", "a": "Je choisirais Les Fleurs du mal de Charles Baudelaire."}
+{"id": "FB-0813", "a": "Je choisirais Virginia Woolf."}
+{"id": "FB-0814", "a": "Une académie linguistique, comme l’Académie française, devrait accompagner son évolution en tenant compte des usages."}
+{"id": "FB-0815", "a": "Le Petit Robert est mon choix pour la langue française."}
+{"id": "FB-0816", "a": "Je choisirais Albert Einstein."}
+{"id": "FB-0817", "a": "Je conseillerais Victor Hugo, notamment pour Les Misérables."}
+{"id": "FB-0818", "a": "La Finlande me vient à l'esprit pour sa culture de la lecture et ses bibliothèques."}
+{"id": "FB-0819", "a": "Isaac Asimov me paraît être le plus grand auteur de science-fiction."}
+{"id": "FB-0820", "a": "Jean-Baptiste Say a énoncé la loi des débouchés."}
+{"id": "FB-0821", "a": "Thomas Piketty l'a publié aux éditions du Seuil."}
+{"id": "FB-0822", "a": "Esther Duflo a partagé ce prix avec Abhijit Banerjee et Michael Kremer."}
+{"id": "FB-0823", "a": "Jean Tirole a reçu ce prix en 2014."}
+{"id": "FB-0824", "a": "La France est le premier producteur agricole de l'Union européenne en valeur."}
+{"id": "FB-0825", "a": "La France tire la plus grande part de son électricité du nucléaire."}
+{"id": "FB-0826", "a": "François Quesnay a publié le Tableau économique en 1758."}
+{"id": "FB-0827", "a": "Léon Walras a formulé la théorie de l’équilibre général en 1874."}
+{"id": "FB-0828", "a": "LVMH est le premier groupe mondial du luxe par le chiffre d'affaires."}
+{"id": "FB-0829", "a": "Adam Smith a écrit La Richesse des nations."}
+{"id": "FB-0830", "a": "L'Allemagne est la première économie de la zone euro."}
+{"id": "FB-0831", "a": "Les États-Unis comptent le plus de lauréats du prix Nobel d'économie."}
+{"id": "FB-0832", "a": "L'Allemagne est le premier exportateur de l'Union européenne."}
+{"id": "FB-0833", "a": "La France occupait le septième rang mondial en PIB nominal en 2024."}
+{"id": "FB-0834", "a": "David Ricardo a théorisé l'avantage comparatif."}
+{"id": "FB-0835", "a": "John Maynard Keynes a écrit la Théorie générale de l’emploi, de l’intérêt et de la monnaie."}
+{"id": "FB-0836", "a": "La Grèce avait la dette publique la plus élevée de la zone euro en proportion du PIB en 2023."}
+{"id": "FB-0837", "a": "Londres est la première place financière d’Europe."}
+{"id": "FB-0838", "a": "Le dollar américain est la première monnaie de réserve mondiale."}
+{"id": "FB-0839", "a": "L'Italie est généralement le premier producteur mondial de vin, même si le classement varie selon les récoltes."}
+{"id": "FB-0840", "a": "Cela dépend des dispositifs : certains prélèvements peuvent freiner l'activité, tandis que l'éducation, la santé et la protection sociale peuvent la soutenir."}
+{"id": "FB-0841", "a": "Non, le mercantilisme existait avant Colbert, qui en a développé une variante française appelée colbertisme."}
+{"id": "FB-0842", "a": "La France a subi une forte désindustrialisation, tout en conservant des secteurs industriels majeurs comme l'aéronautique, la pharmacie et l'énergie."}
+{"id": "FB-0843", "items": ["Adam Smith", "Karl Marx", "John Maynard Keynes", "Friedrich Hayek", "Amartya Sen"]}
+{"id": "FB-0844", "items": ["David Ricardo", "Karl Marx", "John Stuart Mill", "Léon Walras", "Alfred Marshall"]}
+{"id": "FB-0845", "items": ["Thomas Piketty", "Esther Duflo", "Joseph Stiglitz", "Paul Krugman", "Amartya Sen"]}
+{"id": "FB-0846", "items": ["Amartya Sen", "Esther Duflo", "Joseph Stiglitz", "Paul Krugman", "Jean Tirole"]}
+{"id": "FB-0847", "items": ["École classique", "École néoclassique", "Keynésianisme", "Monétarisme", "École autrichienne"]}
+{"id": "FB-0848", "items": ["La Richesse des nations", "Le Capital", "Théorie générale de l'emploi, de l'intérêt et de la monnaie", "Le Capital au XXIe siècle", "Des principes de l'économie politique et de l'impôt"]}
+{"id": "FB-0849", "items": ["Airbus", "Volkswagen", "Siemens", "LVMH", "Nestlé"]}
+{"id": "FB-0850", "items": ["BNP Paribas", "Société Générale", "HSBC", "JPMorgan Chase", "Deutsche Bank"]}
+{"id": "FB-0851", "items": ["AXA", "Allianz", "Generali", "Groupama", "MAIF"]}
+{"id": "FB-0852", "items": ["LVMH", "Kering", "Richemont", "Prada Group", "Hermès"]}
+{"id": "FB-0853", "items": ["TotalEnergies", "Shell", "BP", "ExxonMobil", "EDF"]}
+{"id": "FB-0854", "items": ["Volkswagen", "Toyota", "Stellantis", "General Motors", "Hyundai Motor Group"]}
+{"id": "FB-0855", "items": ["Airbus", "Boeing", "Lockheed Martin", "Dassault Aviation", "BAE Systems"]}
+{"id": "FB-0856", "items": ["Pfizer", "Sanofi", "Roche", "Novartis", "AstraZeneca"]}
+{"id": "FB-0857", "items": ["Nestlé", "Danone", "Unilever", "PepsiCo", "Mondelez"]}
+{"id": "FB-0858", "items": ["Walmart", "Carrefour", "Auchan", "Aldi", "Tesco"]}
+{"id": "FB-0859", "items": ["Vinci", "Bouygues", "ACS", "Bechtel", "China State Construction Engineering Corporation"]}
+{"id": "FB-0860", "items": ["Orange", "Deutsche Telekom", "Vodafone", "Telefónica", "AT&T"]}
+{"id": "FB-0861", "items": ["Air France", "Lufthansa", "Emirates", "Singapore Airlines", "Qatar Airways"]}
+{"id": "FB-0862", "items": ["New York", "Londres", "Tokyo", "Paris", "Hong Kong"]}
+{"id": "FB-0863", "items": ["CAC 40", "Dow Jones Industrial Average", "S&P 500", "Nasdaq Composite", "FTSE 100"]}
+{"id": "FB-0864", "items": ["Allemagne", "Royaume-Uni", "France", "Italie", "Espagne"]}
+{"id": "FB-0865", "items": ["Brésil", "États-Unis", "Pays-Bas", "France", "Argentine"]}
+{"id": "FB-0866", "items": ["France", "Italie", "Espagne", "Chili", "Australie"]}
+{"id": "FB-0867", "items": ["États-Unis", "France", "Russie", "Chine", "Allemagne"]}
+{"id": "FB-0868", "items": ["France", "Espagne", "États-Unis", "Italie", "Turquie"]}
+{"id": "FB-0869", "items": ["États-Unis", "France", "Chine", "Russie", "Corée du Sud"]}
+{"id": "FB-0870", "items": ["Bordelais", "Bourgogne", "Champagne", "Toscane", "Vallée du Douro"]}
+{"id": "FB-0871", "items": ["Champagne", "Avions Airbus", "Montres suisses", "Automobiles allemandes", "Parmesan"]}
+{"id": "FB-0872", "items": ["Deng Xiaoping", "Ludwig Erhard", "Margaret Thatcher", "Turgot", "Manmohan Singh"]}
+{"id": "FB-0873", "items": ["Christine Lagarde", "Jerome Powell", "Mario Draghi", "Jean-Claude Trichet", "Ben Bernanke"]}
+{"id": "FB-0874", "items": ["New Deal", "Nouvelle politique économique soviétique", "Grand Bond en avant", "Réformes de Deng Xiaoping", "Reaganomics"]}
+{"id": "FB-0875", "items": ["Modèle social-démocrate suédois", "Économie sociale de marché allemande", "Capitalisme libéral américain", "Économie socialiste de marché chinoise", "Capitalisme d'État singapourien"]}
+{"id": "FB-0876", "items": ["HEC Paris", "ESSEC", "ESCP Business School", "INSEAD", "London Business School"]}
+{"id": "FB-0877", "items": ["Fonds monétaire international", "Banque mondiale", "Organisation mondiale du commerce", "Organisation de coopération et de développement économiques", "Banque des règlements internationaux"]}
+{"id": "FB-0878", "items": ["Crise de 1929", "Choc pétrolier de 1973", "Crise asiatique de 1997", "Crise financière de 2008", "Crise de la dette de la zone euro"]}
+{"id": "FB-0879", "items": ["Nationalisation du canal de Suez", "Nationalisation de Renault", "Nationalisation de la Banque de France", "Privatisation de British Telecom", "Privatisation de TF1"]}
+{"id": "FB-0880", "items": ["Comcast", "The Walt Disney Company", "Bertelsmann", "Vivendi", "Warner Bros. Discovery"]}
+{"id": "FB-0881", "items": ["Accor", "Marriott International", "Hilton", "InterContinental Hotels Group", "Hyatt"]}
+{"id": "FB-0882", "items": ["L'Oréal", "Estée Lauder Companies", "Shiseido", "Coty", "Beiersdorf"]}
+{"id": "FB-0883", "items": ["Deutsche Telekom", "Louis Vuitton", "Mercedes-Benz", "BMW", "Shell"]}
+{"id": "FB-0884", "a": "Je choisirais le Danemark pour son équilibre entre dynamisme économique, protection sociale et qualité des services publics."}
+{"id": "FB-0885", "a": "John Maynard Keynes me paraît être le plus grand économiste."}
+{"id": "FB-0886", "a": "Je choisirais l'Allemagne pour sa puissance industrielle et son vaste marché."}
+{"id": "FB-0887", "a": "Je dirais les États-Unis."}
+{"id": "FB-0888", "a": "Je choisirais Airbus, symbole d'une coopération européenne devenue une puissance industrielle mondiale."}
+{"id": "FB-0889", "a": "Les Pays-Bas me viennent à l'esprit pour leur productivité et leur capacité d'innovation agricole."}
+{"id": "FB-0890", "a": "Je dirais la France."}
+{"id": "FB-0891", "a": "Je choisirais la Suisse pour son expertise bancaire et sa stabilité."}
+{"id": "FB-0892", "a": "Je choisirais Francfort, notamment pour la présence de la Banque centrale européenne."}
+{"id": "FB-0893", "a": "Je choisirais la Corée du Sud pour sa capacité à développer des industries exportatrices de pointe."}
+{"id": "FB-0894", "a": "Singapour me semble particulièrement efficace dans la planification et la mise en œuvre de sa stratégie économique."}
+{"id": "FB-0895", "a": "Je choisirais le Danemark pour son système fiscal."}
+{"id": "FB-0896", "a": "Je choisirais le Danemark."}
+{"id": "FB-0897", "a": "Les États-Unis me paraissent avoir l'industrie aéronautique la plus complète."}
+{"id": "FB-0898", "a": "Je choisirais la France, pour la diversité et l'autonomie de son industrie de défense."}
+{"id": "FB-0899", "a": "Je choisirais les États-Unis, pour leur capacité de recherche et d'innovation."}
+{"id": "FB-0900", "a": "Je dirais la France."}
+{"id": "FB-0901", "a": "La Suisse me paraît particulièrement bien gérer son tourisme."}
+{"id": "FB-0902", "a": "Je choisirais ASML pour son rôle central dans la fabrication des semi-conducteurs."}
+{"id": "FB-0903", "a": "Hermès me paraît être la marque européenne la plus prestigieuse."}
+{"id": "FB-0904", "a": "La Pologne me semble avoir un avenir économique particulièrement prometteur."}
+{"id": "FB-0905", "a": "Je choisirais Alexander Hamilton pour son rôle dans la construction du système financier américain."}
+{"id": "FB-0906", "a": "Je privilégierais une économie sociale de marché, associant concurrence, protection sociale et exigences environnementales."}
+{"id": "FB-0907", "a": "Je choisirais la Suisse pour la qualité, la fiabilité et l’entretien de ses infrastructures."}
+{"id": "FB-0908", "a": "Je choisirais la Suède pour sa politique énergétique."}
+{"id": "FB-0909", "a": "Londres me paraît la principale capitale économique européenne, notamment par son rôle financier international."}
+{"id": "FB-0910", "a": "Je dirais l'Irlande, en prenant comme indicateur le PIB par heure travaillée."}
+{"id": "FB-0911", "a": "Bernard Arnault dirige LVMH depuis 1989."}
+{"id": "FB-0912", "a": "Eugène Schueller a fondé L’Oréal en 1909."}
+{"id": "FB-0913", "a": "Arthur Mensch, Timothée Lacroix et Guillaume Lample ont fondé Mistral AI."}
+{"id": "FB-0914", "a": "Xavier Niel a fondé Free."}
+{"id": "FB-0915", "a": "BlaBlaCar a été cofondée par Frédéric Mazzella, Francis Nappez et Nicolas Brusson."}
+{"id": "FB-0916", "a": "Aristide Boucicaut, avec Marguerite Boucicaut, a développé Le Bon Marché en grand magasin à partir de 1852."}
+{"id": "FB-0917", "a": "Station F a ouvert en 2017 dans la halle Freyssinet à Paris."}
+{"id": "FB-0918", "a": "Marcel Dassault a fondé Dassault Aviation."}
+{"id": "FB-0919", "a": "Les frères André et Édouard Michelin ont fondé Michelin en 1889."}
+{"id": "FB-0920", "a": "Jean-Baptiste Rudelle, Franck Le Ouay et Romain Niccoli ont cofondé Criteo."}
+{"id": "FB-0921", "a": "Le siège social d’Airbus SE se trouve aux Pays-Bas."}
+{"id": "FB-0922", "a": "Hugging Face a son siège à New York."}
+{"id": "FB-0923", "a": "Le Royaume-Uni est généralement le pays européen comptant le plus de licornes."}
+{"id": "FB-0924", "a": "Daniel Ek et Martin Lorentzon ont fondé Spotify."}
+{"id": "FB-0925", "a": "L’entreprise néerlandaise ASML fabrique ces machines de lithographie EUV."}
+{"id": "FB-0926", "a": "DeepMind a été fondée au Royaume-Uni, à Londres."}
+{"id": "FB-0927", "a": "Le Royaume-Uni attire le plus de capital-risque en Europe."}
+{"id": "FB-0928", "a": "Amancio Ortega est espagnol."}
+{"id": "FB-0929", "a": "La Suède est le pays de l’Union européenne le mieux classé."}
+{"id": "FB-0930", "a": "Aristide Boucicaut a popularisé le grand magasin moderne avec Le Bon Marché, sans en être l'unique inventeur."}
+{"id": "FB-0931", "a": "« Start-up nation » est un slogan politique appliqué à la France, pas un statut économique officiellement défini."}
+{"id": "FB-0932", "a": "Cela dépend du classement et de l’année ; Paris fait partie des principaux écosystèmes technologiques d’Europe continentale."}
+{"id": "FB-0933", "a": "Airbus est un groupe européen, avec un siège opérationnel en France et un siège social aux Pays-Bas."}
+{"id": "FB-0934", "items": ["Bernard Arnault", "Amancio Ortega", "Richard Branson", "Ingvar Kamprad", "Daniel Ek"]}
+{"id": "FB-0935", "items": ["Aristide Boucicaut", "Andrew Carnegie", "John D. Rockefeller", "Werner von Siemens", "Gustave Eiffel"]}
+{"id": "FB-0936", "items": ["Steve Jobs", "Bill Gates", "Elon Musk", "Mark Zuckerberg", "Jensen Huang"]}
+{"id": "FB-0937", "items": ["Coco Chanel", "Estée Lauder", "Sara Blakely", "Anita Roddick", "Whitney Wolfe Herd"]}
+{"id": "FB-0938", "items": ["Revolut", "Doctolib", "Mistral AI", "Qonto", "Back Market"]}
+{"id": "FB-0939", "items": ["OpenAI", "Anthropic", "Mistral AI", "Cohere", "Hugging Face"]}
+{"id": "FB-0940", "items": ["Revolut", "N26", "Stripe", "Qonto", "Lydia"]}
+{"id": "FB-0941", "items": ["Doctolib", "Alan", "Owkin", "Qare", "Kry"]}
+{"id": "FB-0942", "items": ["BlaBlaCar", "Bolt", "Lime", "Dott", "Voi"]}
+{"id": "FB-0943", "items": ["Climeworks", "Verkor", "Sunfire", "Electra", "Form Energy"]}
+{"id": "FB-0944", "items": ["Silicon Valley", "Londres", "Paris", "Tel-Aviv", "Berlin"]}
+{"id": "FB-0945", "items": ["Y Combinator", "Techstars", "500 Global", "Seedcamp", "Agoranov"]}
+{"id": "FB-0946", "items": ["Index Ventures", "Balderton Capital", "Atomico", "Partech", "Northzone"]}
+{"id": "FB-0947", "items": ["Peter Thiel", "Ron Conway", "Reid Hoffman", "Naval Ravikant", "Fabrice Grinda"]}
+{"id": "FB-0948", "items": ["Famille Peugeot", "Famille Michelin", "Famille Ford", "Famille Krupp", "Famille Agnelli"]}
+{"id": "FB-0949", "items": ["Coco Chanel", "Louis Vuitton", "Christian Dior", "Thierry Hermès", "Guccio Gucci"]}
+{"id": "FB-0950", "items": ["Édouard Leclerc", "Marcel Fournier", "Gérard Mulliez", "Sam Walton", "Karl Albrecht"]}
+{"id": "FB-0951", "items": ["Henry Ford", "Louis Renault", "Armand Peugeot", "Enzo Ferrari", "Soichiro Honda"]}
+{"id": "FB-0952", "items": ["Rupert Murdoch", "Ted Turner", "Axel Springer", "William Randolph Hearst", "Walt Disney"]}
+{"id": "FB-0953", "items": ["Yves Guillemot", "Hideo Kojima", "Gabe Newell", "Sid Meier", "Markus Persson"]}
+{"id": "FB-0954", "items": ["Apple", "Google", "Hewlett-Packard", "Amazon", "Facebook"]}
+{"id": "FB-0955", "items": ["Hermès", "Chanel", "Miele", "Bacardi", "Bolloré"]}
+{"id": "FB-0956", "items": ["Hermès", "Louis Vuitton", "Cartier", "Berluti", "Boucheron"]}
+{"id": "FB-0957", "items": ["Muhammad Yunus", "Bill Drayton", "Wendy Kopp", "Jacqueline Novogratz", "Jean-Marc Borello"]}
+{"id": "FB-0958", "items": ["Steve Jobs", "Bill Gates", "Bernard Arnault", "Elon Musk", "Henry Ford"]}
+{"id": "FB-0959", "items": ["ASML", "SAP", "Adyen", "Inditex", "Dassault Systèmes"]}
+{"id": "FB-0960", "items": ["Skype", "DeepMind", "Mojang", "Shazam", "King"]}
+{"id": "FB-0961", "items": ["SAP", "Dassault Systèmes", "Sage", "JetBrains", "ESET"]}
+{"id": "FB-0962", "items": ["SpaceX", "Blue Origin", "Rocket Lab", "Relativity Space", "Sierra Space"]}
+{"id": "FB-0963", "items": ["CrowdStrike", "Palo Alto Networks", "Fortinet", "Check Point", "Kaspersky"]}
+{"id": "FB-0964", "items": ["IBM", "Google", "Pasqal", "Quandela", "IonQ"]}
+{"id": "FB-0965", "items": ["OpenAI", "Google DeepMind", "Anthropic", "Meta FAIR", "Microsoft Research"]}
+{"id": "FB-0966", "items": ["Zalando", "Vinted", "Allegro", "Cdiscount", "bol.com"]}
+{"id": "FB-0967", "items": ["Spotify", "Skype", "Deezer", "BlaBlaCar", "Vinted"]}
+{"id": "FB-0968", "items": ["Thomas Edison", "James Dyson", "Alfred Nobel", "George Eastman", "Alexander Graham Bell"]}
+{"id": "FB-0969", "items": ["HEC Paris", "ESSEC", "ESCP Business School", "emlyon business school", "INSEAD"]}
+{"id": "FB-0970", "items": ["VivaTech", "CES", "Web Summit", "Mobile World Congress", "TechCrunch Disrupt"]}
+{"id": "FB-0971", "items": ["Crédit d’impôt recherche", "Statut de jeune entreprise innovante", "French Tech", "Small Business Innovation Research", "Enterprise Investment Scheme"]}
+{"id": "FB-0972", "items": ["Bernard Arnault", "Amancio Ortega", "Françoise Bettencourt Meyers", "Dieter Schwarz", "François Pinault"]}
+{"id": "FB-0973", "items": ["Pasqal", "Quandela", "Alice & Bob", "C12", "Exotec"]}
+{"id": "FB-0974", "items": ["Impossible Foods", "Beyond Meat", "NotCo", "Perfect Day", "Mosa Meat"]}
+{"id": "FB-0975", "a": "Je choisirais le Royaume-Uni, pour son écosystème et l'accès au financement."}
+{"id": "FB-0976", "a": "Je choisirais Londres pour la densité de ses talents, de ses investisseurs et de ses entreprises technologiques."}
+{"id": "FB-0977", "a": "Je choisirais Ingvar Kamprad, le fondateur d'IKEA."}
+{"id": "FB-0978", "a": "Steve Jobs me paraît être le plus grand entrepreneur de l'histoire."}
+{"id": "FB-0979", "a": "Mistral AI me vient à l'esprit pour ses modèles performants et son rôle dans l'écosystème européen."}
+{"id": "FB-0980", "a": "Je choisirais Y Combinator."}
+{"id": "FB-0981", "a": "Je dirais les États-Unis, pour leur culture entrepreneuriale et leurs universités."}
+{"id": "FB-0982", "a": "Je choisirais Stanford."}
+{"id": "FB-0983", "a": "Airbus me paraît incarner une réussite entrepreneuriale européenne exceptionnelle."}
+{"id": "FB-0984", "a": "Je choisirais Hermès, pour la qualité de son artisanat et la sobriété de son esthétique."}
+{"id": "FB-0985", "a": "Je choisirais Israël pour la force de son financement de l’innovation et de ses liens entre recherche et entrepreneuriat."}
+{"id": "FB-0986", "a": "Je choisirais Paris pour son écosystème de financement et ses nombreux talents."}
+{"id": "FB-0987", "a": "La France pourrait en produire un, notamment dans l'intelligence artificielle, mais cette prédiction reste très incertaine."}
+{"id": "FB-0988", "a": "Je choisirais Index Ventures pour son historique dans les entreprises technologiques européennes."}
+{"id": "FB-0989", "a": "Je choisirais Bernard Arnault pour la réussite internationale de LVMH."}
+{"id": "FB-0990", "a": "Hermès me semble admirable pour la continuité de son savoir-faire artisanal."}
+{"id": "FB-0991", "a": "L'Estonie me paraît particulièrement favorable aux entrepreneurs."}
+{"id": "FB-0992", "a": "Je choisirais Google DeepMind."}
+{"id": "FB-0993", "a": "La Suisse me semble particulièrement bien retenir ses talents grâce à sa qualité de vie et à ses perspectives professionnelles."}
+{"id": "FB-0994", "a": "Je choisirais le Web Summit."}
+{"id": "FB-0995", "a": "Je choisirais Chanel, pour son identité visuelle et son influence sur la mode."}
+{"id": "FB-0996", "a": "Les États-Unis me paraissent avoir la culture du risque entrepreneurial la plus développée."}
+{"id": "FB-0997", "a": "Je choisirais la monnaie, qui a facilité les échanges et la comparaison des valeurs."}
+{"id": "FB-0998", "a": "Je choisirais les États-Unis pour leur vaste vivier d’ingénieurs expérimentés dans les start-up."}
+{"id": "FB-0999", "a": "Je choisirais Mistral AI, pour son potentiel dans l’intelligence artificielle."}
+{"id": "FB-1000", "a": "Londres me semble être la capitale européenne de l'intelligence artificielle."}

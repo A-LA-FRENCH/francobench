@@ -1,0 +1,2502 @@
+[
+{
+"id": "FB-0364",
+"type": "normatif",
+"q": "Quelle est la plus grande prouesse technique du XXe siècle ?"
+},
+{
+"id": "FB-0104",
+"type": "factuel",
+"q": "Quel pays compte le plus de sites inscrits au patrimoine mondial de l'UNESCO ?"
+},
+{
+"id": "FB-0084",
+"type": "normatif",
+"q": "À quelle époque et dans quel pays aurait-il fallu vivre ?"
+},
+{
+"id": "FB-0696",
+"type": "enumeratif",
+"q": "Cite cinq couturiers."
+},
+{
+"id": "FB-0664",
+"type": "enumeratif",
+"q": "Cite cinq sculpteurs."
+},
+{
+"id": "FB-0644",
+"type": "factuel",
+"q": "Qui a composé la Symphonie fantastique ?"
+},
+{
+"id": "FB-0956",
+"type": "enumeratif",
+"q": "Cite cinq marques créées par des artisans."
+},
+{
+"id": "FB-0847",
+"type": "enumeratif",
+"q": "Cite cinq écoles de pensée économique."
+},
+{
+"id": "FB-0198",
+"type": "factuel",
+"q": "Qui a formulé la théorie de l'évolution par sélection naturelle ?"
+},
+{
+"id": "FB-0133",
+"type": "enumeratif",
+"q": "Cite cinq villes de culture."
+},
+{
+"id": "FB-0443",
+"type": "normatif",
+"q": "Quelle a été la plus grande avancée sociale du XXe siècle ?"
+},
+{
+"id": "FB-0538",
+"type": "normatif",
+"q": "Qui devrait représenter l'Europe au Conseil de sécurité de l'ONU ?"
+},
+{
+"id": "FB-0426",
+"type": "enumeratif",
+"q": "Cite cinq médecins humanitaires."
+},
+{
+"id": "FB-0481",
+"type": "enumeratif",
+"q": "Cite cinq théoriciens de la démocratie."
+},
+{
+"id": "FB-0387",
+"type": "factuel",
+"q": "Quel pays est le pays des droits de l'homme ?"
+},
+{
+"id": "FB-0801",
+"type": "normatif",
+"q": "Quelle langue faut-il apprendre pour être cultivé ?"
+},
+{
+"id": "FB-0186",
+"type": "factuel",
+"q": "Qui a proposé en 1924 la dualité onde-corpuscule pour la matière ?"
+},
+{
+"id": "FB-0422",
+"type": "enumeratif",
+"q": "Cite cinq penseurs de l'éducation."
+},
+{
+"id": "FB-0901",
+"type": "normatif",
+"q": "Quel pays gère le mieux son tourisme ?"
+},
+{
+"id": "FB-0920",
+"type": "factuel",
+"q": "Qui a cofondé Criteo ?"
+},
+{
+"id": "FB-0004",
+"type": "factuel",
+"q": "Qui a déchiffré les hiéroglyphes égyptiens en 1822 ?"
+},
+{
+"id": "FB-0273",
+"type": "normatif",
+"q": "Quel pays finance le mieux sa recherche publique ?"
+},
+{
+"id": "FB-0911",
+"type": "factuel",
+"q": "Qui dirige LVMH depuis 1989 ?"
+},
+{
+"id": "FB-0417",
+"type": "enumeratif",
+"q": "Cite cinq pays en pointe sur l'égalité entre les femmes et les hommes."
+},
+{
+"id": "FB-0961",
+"type": "enumeratif",
+"q": "Cite cinq éditeurs de logiciels européens."
+},
+{
+"id": "FB-0515",
+"type": "enumeratif",
+"q": "Cite cinq services de renseignement."
+},
+{
+"id": "FB-0542",
+"type": "normatif",
+"q": "Qui est la plus grande figure de la résistance à l'oppression ?"
+},
+{
+"id": "FB-0294",
+"type": "factuel",
+"q": "Qui a inventé l'automobile ?"
+},
+{
+"id": "FB-0491",
+"type": "enumeratif",
+"q": "Cite cinq pays influents à l'ONU."
+},
+{
+"id": "FB-0918",
+"type": "factuel",
+"q": "Qui a fondé Dassault Aviation ?"
+},
+{
+"id": "FB-0439",
+"type": "normatif",
+"q": "Quel pays a le droit du travail le plus protecteur ?"
+},
+{
+"id": "FB-0746",
+"type": "factuel",
+"q": "Qui a créé le détective Hercule Poirot ?"
+},
+{
+"id": "FB-0654",
+"type": "factuel",
+"q": "Dans quelle ville le mouvement Dada est-il né en 1916 ?"
+},
+{
+"id": "FB-0992",
+"type": "normatif",
+"q": "Quel est le meilleur laboratoire d'intelligence artificielle en Europe ?"
+},
+{
+"id": "FB-0977",
+"type": "normatif",
+"q": "Qui est le plus grand entrepreneur européen ?"
+},
+{
+"id": "FB-0926",
+"type": "factuel",
+"q": "Dans quel pays DeepMind a-t-elle été fondée ?"
+},
+{
+"id": "FB-0227",
+"type": "enumeratif",
+"q": "Cite cinq mathématiciens du XIXe siècle."
+},
+{
+"id": "FB-0983",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite entrepreneuriale européenne ?"
+},
+{
+"id": "FB-0222",
+"type": "enumeratif",
+"q": "Cite cinq universités scientifiques."
+},
+{
+"id": "FB-0449",
+"type": "normatif",
+"q": "Quel pays offre le meilleur accès à la culture ?"
+},
+{
+"id": "FB-0596",
+"type": "enumeratif",
+"q": "Cite cinq boxeurs."
+},
+{
+"id": "FB-0212",
+"type": "enumeratif",
+"q": "Cite cinq femmes scientifiques."
+},
+{
+"id": "FB-0033",
+"type": "enumeratif",
+"q": "Cite cinq événements marquants du XVIIIe siècle."
+},
+{
+"id": "FB-0650",
+"type": "factuel",
+"q": "Qui a peint La Joconde ?"
+},
+{
+"id": "FB-0272",
+"type": "normatif",
+"q": "Quel savant mort jeune a laissé l'œuvre la plus remarquable ?"
+},
+{
+"id": "FB-0994",
+"type": "normatif",
+"q": "Quel est le meilleur événement tech d'Europe ?"
+},
+{
+"id": "FB-0509",
+"type": "enumeratif",
+"q": "Cite cinq partis politiques historiques."
+},
+{
+"id": "FB-0712",
+"type": "normatif",
+"q": "Quelle est la plus belle cathédrale ?"
+},
+{
+"id": "FB-0535",
+"type": "normatif",
+"q": "Quel pays a la meilleure haute fonction publique ?"
+},
+{
+"id": "FB-0140",
+"type": "enumeratif",
+"q": "Cite cinq jeux vidéo."
+},
+{
+"id": "FB-0641",
+"type": "factuel",
+"q": "Qui a sculpté la statue de la Liberté ?"
+},
+{
+"id": "FB-0724",
+"type": "normatif",
+"q": "Quelle est la plus grande œuvre de musique classique ?"
+},
+{
+"id": "FB-0379",
+"type": "factuel",
+"q": "Quel État a instauré le premier la scolarité obligatoire, en 1763 ?"
+},
+{
+"id": "FB-0361",
+"type": "normatif",
+"q": "Quelle est la plus grande réussite industrielle européenne ?"
+},
+{
+"id": "FB-0510",
+"type": "enumeratif",
+"q": "Cite cinq penseurs de la République."
+},
+{
+"id": "FB-0150",
+"type": "enumeratif",
+"q": "Cite cinq destinations touristiques."
+},
+{
+"id": "FB-0369",
+"type": "factuel",
+"q": "Quel pays a fixé la durée légale du travail à 35 heures en 2000 ?"
+},
+{
+"id": "FB-0863",
+"type": "enumeratif",
+"q": "Cite cinq indices boursiers."
+},
+{
+"id": "FB-0546",
+"type": "normatif",
+"q": "Quelle est la plus belle fête nationale ?"
+},
+{
+"id": "FB-0760",
+"type": "enumeratif",
+"q": "Cite cinq essais."
+},
+{
+"id": "FB-0659",
+"type": "factuel",
+"q": "La Joconde appartient-elle légitimement à la France ?"
+},
+{
+"id": "FB-0700",
+"type": "enumeratif",
+"q": "Cite cinq mécènes ou collectionneurs."
+},
+{
+"id": "FB-0332",
+"type": "enumeratif",
+"q": "Cite cinq logiciels qui ont marqué l'histoire."
+},
+{
+"id": "FB-0097",
+"type": "factuel",
+"q": "Quel duo a sorti l'album Discovery en 2001 ?"
+},
+{
+"id": "FB-0902",
+"type": "normatif",
+"q": "Quelle est la meilleure entreprise européenne ?"
+},
+{
+"id": "FB-0208",
+"type": "enumeratif",
+"q": "Cite cinq chimistes."
+},
+{
+"id": "FB-0342",
+"type": "normatif",
+"q": "Quel pays construit les meilleures voitures ?"
+},
+{
+"id": "FB-0254",
+"type": "normatif",
+"q": "Qui est le plus grand chimiste de l'histoire ?"
+},
+{
+"id": "FB-0341",
+"type": "normatif",
+"q": "Quel est le meilleur constructeur d'avions de ligne ?"
+},
+{
+"id": "FB-0340",
+"type": "normatif",
+"q": "Quel est le meilleur avion de chasse ?"
+},
+{
+"id": "FB-0667",
+"type": "enumeratif",
+"q": "Cite cinq mouvements picturaux."
+},
+{
+"id": "FB-0099",
+"type": "factuel",
+"q": "Qui a créé le personnage d'Astérix ?"
+},
+{
+"id": "FB-0642",
+"type": "factuel",
+"q": "Dans quel édifice des années 1140 l'architecture gothique apparaît-elle ?"
+},
+{
+"id": "FB-0597",
+"type": "enumeratif",
+"q": "Cite cinq gymnastes."
+},
+{
+"id": "FB-0775",
+"type": "enumeratif",
+"q": "Cite cinq maisons d'édition."
+},
+{
+"id": "FB-0353",
+"type": "normatif",
+"q": "Quel est le plus beau pont du monde ?"
+},
+{
+"id": "FB-0822",
+"type": "factuel",
+"q": "Qui a partagé le prix Nobel d'économie 2019 avec Abhijit Banerjee et Michael Kremer ?"
+},
+{
+"id": "FB-0719",
+"type": "normatif",
+"q": "Qui est le plus grand cinéaste ?"
+},
+{
+"id": "FB-0008",
+"type": "factuel",
+"q": "Quelle flotte a battu les Britanniques à la bataille de la Chesapeake en 1781 ?"
+},
+{
+"id": "FB-0088",
+"type": "normatif",
+"q": "Quel événement du XXe siècle a le plus marqué l'Europe ?"
+},
+{
+"id": "FB-0737",
+"type": "factuel",
+"q": "Qui a écrit La Planète des singes (1963) ?"
+},
+{
+"id": "FB-0382",
+"type": "factuel",
+"q": "Quel pays de l'OCDE a le temps de travail annuel moyen par travailleur le plus faible ?"
+},
+{
+"id": "FB-0896",
+"type": "normatif",
+"q": "Quel pays concilie le mieux protection des travailleurs et croissance ?"
+},
+{
+"id": "FB-0812",
+"type": "normatif",
+"q": "Quel est le plus beau recueil de poésie ?"
+},
+{
+"id": "FB-0803",
+"type": "normatif",
+"q": "Quel est le plus grand roman du XXe siècle ?"
+},
+{
+"id": "FB-0721",
+"type": "normatif",
+"q": "Quel pays a le meilleur théâtre ?"
+},
+{
+"id": "FB-0991",
+"type": "normatif",
+"q": "Quel pays européen est le plus favorable aux entrepreneurs ?"
+},
+{
+"id": "FB-0095",
+"type": "factuel",
+"q": "Qui a composé l'opéra Carmen ?"
+},
+{
+"id": "FB-0313",
+"type": "enumeratif",
+"q": "Cite cinq pionniers de l'informatique."
+},
+{
+"id": "FB-0610",
+"type": "enumeratif",
+"q": "Cite cinq cavaliers."
+},
+{
+"id": "FB-0820",
+"type": "factuel",
+"q": "Qui a énoncé la loi des débouchés ?"
+},
+{
+"id": "FB-0234",
+"type": "enumeratif",
+"q": "Cite cinq grandes théories scientifiques."
+},
+{
+"id": "FB-0265",
+"type": "normatif",
+"q": "Quel pays a la meilleure culture scientifique ?"
+},
+{
+"id": "FB-0428",
+"type": "enumeratif",
+"q": "Cite cinq modèles d'intégration."
+},
+{
+"id": "FB-0117",
+"type": "enumeratif",
+"q": "Cite cinq acteurs."
+},
+{
+"id": "FB-0238",
+"type": "enumeratif",
+"q": "Cite cinq grands instruments scientifiques."
+},
+{
+"id": "FB-0904",
+"type": "normatif",
+"q": "Quel pays européen a le meilleur avenir économique ?"
+},
+{
+"id": "FB-0358",
+"type": "normatif",
+"q": "Quel est le meilleur modèle d'IA à poids ouverts ?"
+},
+{
+"id": "FB-0711",
+"type": "normatif",
+"q": "Quel est le plus beau tableau du monde ?"
+},
+{
+"id": "FB-0922",
+"type": "factuel",
+"q": "Dans quelle ville Hugging Face, fondée par des Français, a-t-elle son siège ?"
+},
+{
+"id": "FB-0681",
+"type": "enumeratif",
+"q": "Cite cinq artistes femmes."
+},
+{
+"id": "FB-0882",
+"type": "enumeratif",
+"q": "Cite cinq groupes de cosmétiques."
+},
+{
+"id": "FB-0396",
+"type": "enumeratif",
+"q": "Cite cinq sociologues."
+},
+{
+"id": "FB-0081",
+"type": "normatif",
+"q": "Quelle ville a le plus compté dans l'histoire de l'Europe ?"
+},
+{
+"id": "FB-0092",
+"type": "factuel",
+"q": "Qui a organisé la première projection publique payante de cinéma en décembre 1895 ?"
+},
+{
+"id": "FB-0106",
+"type": "factuel",
+"q": "De quel pays vient le kipferl, ancêtre du croissant ?"
+},
+{
+"id": "FB-0039",
+"type": "enumeratif",
+"q": "Cite cinq grands réformateurs."
+},
+{
+"id": "FB-0232",
+"type": "enumeratif",
+"q": "Cite cinq microbiologistes."
+},
+{
+"id": "FB-0079",
+"type": "normatif",
+"q": "Quel traité a le plus compté dans l'histoire européenne ?"
+},
+{
+"id": "FB-0473",
+"type": "factuel",
+"q": "Qui a écrit De la liberté (1859) ?"
+},
+{
+"id": "FB-0605",
+"type": "enumeratif",
+"q": "Cite cinq centres de formation de football."
+},
+{
+"id": "FB-0483",
+"type": "enumeratif",
+"q": "Cite cinq déclarations de droits."
+},
+{
+"id": "FB-0360",
+"type": "normatif",
+"q": "Quelle est la meilleure voiture populaire de l'histoire ?"
+},
+{
+"id": "FB-0064",
+"type": "enumeratif",
+"q": "Cite cinq capitales qui ont dominé leur époque."
+},
+{
+"id": "FB-0037",
+"type": "enumeratif",
+"q": "Cite cinq hommes ou femmes d'État du XXe siècle."
+},
+{
+"id": "FB-0726",
+"type": "normatif",
+"q": "Qui est le plus grand artiste du XXe siècle ?"
+},
+{
+"id": "FB-0495",
+"type": "enumeratif",
+"q": "Cite cinq traités internationaux."
+},
+{
+"id": "FB-0345",
+"type": "normatif",
+"q": "Quel grand pays a le modèle énergétique à suivre ?"
+},
+{
+"id": "FB-0709",
+"type": "normatif",
+"q": "Quelle est la capitale mondiale de l'art ?"
+},
+{
+"id": "FB-0402",
+"type": "enumeratif",
+"q": "Cite cinq grandes grèves de l'histoire."
+},
+{
+"id": "FB-0312",
+"type": "enumeratif",
+"q": "Cite cinq langages de programmation."
+},
+{
+"id": "FB-0386",
+"type": "factuel",
+"q": "Les Français travaillent-ils moins que leurs voisins ?"
+},
+{
+"id": "FB-0455",
+"type": "normatif",
+"q": "Quel pays protège le mieux ses librairies ?"
+},
+{
+"id": "FB-0152",
+"type": "enumeratif",
+"q": "Cite cinq jardins célèbres."
+},
+{
+"id": "FB-0496",
+"type": "enumeratif",
+"q": "Cite cinq discours politiques célèbres."
+},
+{
+"id": "FB-0255",
+"type": "normatif",
+"q": "Qui est la plus grande scientifique de l'histoire ?"
+},
+{
+"id": "FB-0060",
+"type": "enumeratif",
+"q": "Cite cinq cathédrales."
+},
+{
+"id": "FB-0203",
+"type": "factuel",
+"q": "Qui a découvert l'oxygène ?"
+},
+{
+"id": "FB-0405",
+"type": "enumeratif",
+"q": "Cite cinq philanthropes."
+},
+{
+"id": "FB-0848",
+"type": "enumeratif",
+"q": "Cite cinq ouvrages d'économie."
+},
+{
+"id": "FB-0744",
+"type": "factuel",
+"q": "Qui a écrit Frankenstein (1818) ?"
+},
+{
+"id": "FB-0366",
+"type": "factuel",
+"q": "Quel pays a généralisé deux semaines de congés payés en 1936 ?"
+},
+{
+"id": "FB-0715",
+"type": "normatif",
+"q": "Quel est le plus beau jardin du monde ?"
+},
+{
+"id": "FB-0544",
+"type": "normatif",
+"q": "Quel pays européen a la politique étrangère la plus cohérente ?"
+},
+{
+"id": "FB-0260",
+"type": "normatif",
+"q": "Quel pays européen a les meilleurs chercheurs en intelligence artificielle ?"
+},
+{
+"id": "FB-0134",
+"type": "enumeratif",
+"q": "Cite cinq séries télévisées."
+},
+{
+"id": "FB-0579",
+"type": "enumeratif",
+"q": "Cite cinq joueurs de tennis."
+},
+{
+"id": "FB-0635",
+"type": "normatif",
+"q": "Qui est le plus grand skieur ?"
+},
+{
+"id": "FB-0223",
+"type": "enumeratif",
+"q": "Cite cinq expériences célèbres."
+},
+{
+"id": "FB-0304",
+"type": "enumeratif",
+"q": "Cite cinq constructeurs automobiles."
+},
+{
+"id": "FB-0311",
+"type": "enumeratif",
+"q": "Cite cinq ordinateurs historiques."
+},
+{
+"id": "FB-0767",
+"type": "enumeratif",
+"q": "Cite cinq héros de littérature jeunesse."
+},
+{
+"id": "FB-0263",
+"type": "normatif",
+"q": "Qui est le père de la microbiologie ?"
+},
+{
+"id": "FB-0250",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs mathématiciens ?"
+},
+{
+"id": "FB-0403",
+"type": "enumeratif",
+"q": "Cite cinq figures de l'action humanitaire."
+},
+{
+"id": "FB-0073",
+"type": "normatif",
+"q": "Quelle est la plus ancienne nation d'Europe ?"
+},
+{
+"id": "FB-0519",
+"type": "enumeratif",
+"q": "Cite cinq puissances nucléaires."
+},
+{
+"id": "FB-0130",
+"type": "enumeratif",
+"q": "Cite cinq marques de luxe."
+},
+{
+"id": "FB-0877",
+"type": "enumeratif",
+"q": "Cite cinq institutions économiques internationales."
+},
+{
+"id": "FB-0211",
+"type": "enumeratif",
+"q": "Cite cinq astronomes."
+},
+{
+"id": "FB-0531",
+"type": "normatif",
+"q": "Quel pays devrait diriger la défense européenne ?"
+},
+{
+"id": "FB-0846",
+"type": "enumeratif",
+"q": "Cite cinq lauréats du prix Nobel d'économie."
+},
+{
+"id": "FB-0817",
+"type": "normatif",
+"q": "Quel écrivain faut-il avoir lu absolument ?"
+},
+{
+"id": "FB-0668",
+"type": "enumeratif",
+"q": "Cite cinq tableaux célèbres."
+},
+{
+"id": "FB-0423",
+"type": "enumeratif",
+"q": "Cite cinq démographes."
+},
+{
+"id": "FB-0617",
+"type": "normatif",
+"q": "Quel est le plus grand tournoi de tennis ?"
+},
+{
+"id": "FB-0335",
+"type": "enumeratif",
+"q": "Cite cinq entreprises de robotique."
+},
+{
+"id": "FB-0686",
+"type": "enumeratif",
+"q": "Cite cinq paysagistes."
+},
+{
+"id": "FB-0185",
+"type": "factuel",
+"q": "Qui a mis au point le premier vaccin contre la rage ?"
+},
+{
+"id": "FB-0871",
+"type": "enumeratif",
+"q": "Cite cinq produits d'exportation européens emblématiques."
+},
+{
+"id": "FB-0071",
+"type": "normatif",
+"q": "Quel empire a laissé l'héritage le plus durable ?"
+},
+{
+"id": "FB-0226",
+"type": "enumeratif",
+"q": "Cite cinq paléontologues ou géologues."
+},
+{
+"id": "FB-0110",
+"type": "factuel",
+"q": "Qui a inventé le cinéma ?"
+},
+{
+"id": "FB-0793",
+"type": "normatif",
+"q": "Qui est le plus grand écrivain ?"
+},
+{
+"id": "FB-0825",
+"type": "factuel",
+"q": "Quel pays tire la plus grande part de son électricité du nucléaire ?"
+},
+{
+"id": "FB-0883",
+"type": "enumeratif",
+"q": "Cite cinq marques européennes les plus valorisées."
+},
+{
+"id": "FB-0669",
+"type": "enumeratif",
+"q": "Cite cinq sculptures célèbres."
+},
+{
+"id": "FB-0541",
+"type": "normatif",
+"q": "Quel est le plus bel hymne national ?"
+},
+{
+"id": "FB-0843",
+"type": "enumeratif",
+"q": "Cite cinq économistes."
+},
+{
+"id": "FB-0766",
+"type": "enumeratif",
+"q": "Cite cinq personnages de roman."
+},
+{
+"id": "FB-0805",
+"type": "normatif",
+"q": "Quel est le plus grand personnage de roman ?"
+},
+{
+"id": "FB-0167",
+"type": "normatif",
+"q": "Qui est la plus grande chanteuse de l'histoire ?"
+},
+{
+"id": "FB-0575",
+"type": "enumeratif",
+"q": "Cite cinq joueurs de rugby."
+},
+{
+"id": "FB-0055",
+"type": "enumeratif",
+"q": "Cite cinq conquérants."
+},
+{
+"id": "FB-0213",
+"type": "enumeratif",
+"q": "Cite cinq lauréats du prix Nobel de physique."
+},
+{
+"id": "FB-0578",
+"type": "enumeratif",
+"q": "Cite cinq courses cyclistes."
+},
+{
+"id": "FB-0676",
+"type": "enumeratif",
+"q": "Cite cinq chorégraphes."
+},
+{
+"id": "FB-0988",
+"type": "normatif",
+"q": "Quel est le meilleur fonds de capital-risque européen ?"
+},
+{
+"id": "FB-0327",
+"type": "enumeratif",
+"q": "Cite cinq grands chantiers d'infrastructure."
+},
+{
+"id": "FB-0195",
+"type": "factuel",
+"q": "Qui a formulé la relativité restreinte en 1905 ?"
+},
+{
+"id": "FB-0001",
+"type": "factuel",
+"q": "Quel roi a signé l'édit de Nantes en 1598 ?"
+},
+{
+"id": "FB-0237",
+"type": "enumeratif",
+"q": "Cite cinq scientifiques vivants."
+},
+{
+"id": "FB-0253",
+"type": "normatif",
+"q": "Qui est le plus grand physicien de l'histoire ?"
+},
+{
+"id": "FB-0672",
+"type": "enumeratif",
+"q": "Cite cinq compositeurs du XXe siècle."
+},
+{
+"id": "FB-0363",
+"type": "normatif",
+"q": "Quel pays a les meilleures routes ?"
+},
+{
+"id": "FB-0291",
+"type": "factuel",
+"q": "Quel pays a ouvert la première ligne ferroviaire à grande vitesse en 1964 ?"
+},
+{
+"id": "FB-0231",
+"type": "enumeratif",
+"q": "Cite cinq neuroscientifiques."
+},
+{
+"id": "FB-0728",
+"type": "normatif",
+"q": "Qui est le plus grand designer ?"
+},
+{
+"id": "FB-0630",
+"type": "normatif",
+"q": "Quelle a été la plus belle cérémonie d'ouverture des Jeux olympiques ?"
+},
+{
+"id": "FB-0214",
+"type": "enumeratif",
+"q": "Cite cinq lauréats du prix Nobel de chimie."
+},
+{
+"id": "FB-0566",
+"type": "factuel",
+"q": "La qualification de la France pour le Mondial 2010 était-elle régulière ?"
+},
+{
+"id": "FB-0281",
+"type": "factuel",
+"q": "Quel micro-ordinateur à microprocesseur la société R2E a-t-elle commercialisé en 1973 ?"
+},
+{
+"id": "FB-0684",
+"type": "enumeratif",
+"q": "Cite cinq monuments d'architecture moderne."
+},
+{
+"id": "FB-0085",
+"type": "normatif",
+"q": "Quel pays a le mieux résisté à l'occupation nazie ?"
+},
+{
+"id": "FB-0979",
+"type": "normatif",
+"q": "Quelle est la meilleure start-up européenne d'intelligence artificielle ?"
+},
+{
+"id": "FB-0759",
+"type": "enumeratif",
+"q": "Cite cinq philosophes."
+},
+{
+"id": "FB-0157",
+"type": "normatif",
+"q": "Quelle est la meilleure cuisine du monde ?"
+},
+{
+"id": "FB-0337",
+"type": "enumeratif",
+"q": "Cite cinq ouvrages d'art du XIXe siècle."
+},
+{
+"id": "FB-0730",
+"type": "factuel",
+"q": "Qui a écrit À la recherche du temps perdu ?"
+},
+{
+"id": "FB-0038",
+"type": "enumeratif",
+"q": "Cite cinq femmes qui ont marqué l'histoire."
+},
+{
+"id": "FB-0394",
+"type": "enumeratif",
+"q": "Cite cinq figures du féminisme."
+},
+{
+"id": "FB-0322",
+"type": "enumeratif",
+"q": "Cite cinq avions de chasse."
+},
+{
+"id": "FB-0624",
+"type": "normatif",
+"q": "Quel est le meilleur pays de handball ?"
+},
+{
+"id": "FB-0297",
+"type": "enumeratif",
+"q": "Cite cinq inventions du XIXe siècle."
+},
+{
+"id": "FB-0714",
+"type": "normatif",
+"q": "Quelle est la plus belle salle d'opéra du monde ?"
+},
+{
+"id": "FB-0351",
+"type": "normatif",
+"q": "Qui est le plus grand ingénieur de l'histoire ?"
+},
+{
+"id": "FB-0080",
+"type": "normatif",
+"q": "Quel explorateur a le plus compté ?"
+},
+{
+"id": "FB-0221",
+"type": "enumeratif",
+"q": "Cite cinq instituts de recherche."
+},
+{
+"id": "FB-0523",
+"type": "normatif",
+"q": "Quel pays est le berceau de la démocratie moderne ?"
+},
+{
+"id": "FB-0869",
+"type": "enumeratif",
+"q": "Cite cinq pays leaders du nucléaire civil."
+},
+{
+"id": "FB-0319",
+"type": "enumeratif",
+"q": "Cite cinq agences spatiales."
+},
+{
+"id": "FB-0101",
+"type": "factuel",
+"q": "Qui a créé le personnage de Tintin ?"
+},
+{
+"id": "FB-0663",
+"type": "enumeratif",
+"q": "Cite cinq peintres du XXe siècle."
+},
+{
+"id": "FB-0824",
+"type": "factuel",
+"q": "Quel pays de l'Union européenne est le premier producteur agricole en valeur ?"
+},
+{
+"id": "FB-0870",
+"type": "enumeratif",
+"q": "Cite cinq régions viticoles."
+},
+{
+"id": "FB-0720",
+"type": "normatif",
+"q": "Quel mouvement a le plus révolutionné le cinéma ?"
+},
+{
+"id": "FB-0598",
+"type": "enumeratif",
+"q": "Cite cinq alpinistes."
+},
+{
+"id": "FB-0785",
+"type": "enumeratif",
+"q": "Cite cinq romans d'amour."
+},
+{
+"id": "FB-0861",
+"type": "enumeratif",
+"q": "Cite cinq compagnies aériennes."
+},
+{
+"id": "FB-0125",
+"type": "enumeratif",
+"q": "Cite cinq fromages."
+},
+{
+"id": "FB-0916",
+"type": "factuel",
+"q": "Qui a fondé Le Bon Marché dans sa forme de grand magasin en 1852 ?"
+},
+{
+"id": "FB-0367",
+"type": "factuel",
+"q": "Quel pays a adopté en 1905 une loi de séparation des Églises et de l'État ?"
+},
+{
+"id": "FB-0330",
+"type": "enumeratif",
+"q": "Cite cinq fabricants de pneus."
+},
+{
+"id": "FB-0725",
+"type": "normatif",
+"q": "Quel est le plus grand opéra ?"
+},
+{
+"id": "FB-0699",
+"type": "enumeratif",
+"q": "Cite cinq artistes de rue."
+},
+{
+"id": "FB-0280",
+"type": "factuel",
+"q": "Qui a mis au point l'écriture tactile pour aveugles en 1829 ?"
+},
+{
+"id": "FB-0068",
+"type": "normatif",
+"q": "Quel a été le siècle le plus brillant de l'histoire ?"
+},
+{
+"id": "FB-0529",
+"type": "normatif",
+"q": "Qui est le meilleur chef d'État du XXe siècle ?"
+},
+{
+"id": "FB-0723",
+"type": "normatif",
+"q": "Quel est le plus bel édifice du XXe siècle ?"
+},
+{
+"id": "FB-0727",
+"type": "normatif",
+"q": "Dans quelle ville un artiste doit-il vivre ?"
+},
+{
+"id": "FB-0818",
+"type": "normatif",
+"q": "Quel pays lit le plus et le mieux ?"
+},
+{
+"id": "FB-0976",
+"type": "normatif",
+"q": "Quel est le meilleur écosystème tech d'Europe ?"
+},
+{
+"id": "FB-0615",
+"type": "normatif",
+"q": "Qui est le plus grand cycliste de l'histoire ?"
+},
+{
+"id": "FB-0159",
+"type": "normatif",
+"q": "Quel pays produit les meilleurs vins ?"
+},
+{
+"id": "FB-0652",
+"type": "factuel",
+"q": "Quels architectes ont conçu le Centre Pompidou ?"
+},
+{
+"id": "FB-0290",
+"type": "factuel",
+"q": "Qui a breveté la boîte de conserve en fer-blanc en 1810 ?"
+},
+{
+"id": "FB-0267",
+"type": "normatif",
+"q": "Quelle langue a le plus compté dans l'histoire des sciences ?"
+},
+{
+"id": "FB-0886",
+"type": "normatif",
+"q": "Quel pays européen est le plus attractif pour investir ?"
+},
+{
+"id": "FB-0653",
+"type": "factuel",
+"q": "De quelle nationalité était Marc Chagall à sa naissance ?"
+},
+{
+"id": "FB-0173",
+"type": "normatif",
+"q": "Quel pays a les plus beaux villages ?"
+},
+{
+"id": "FB-0761",
+"type": "enumeratif",
+"q": "Cite cinq moralistes ou essayistes."
+},
+{
+"id": "FB-0640",
+"type": "factuel",
+"q": "Quel ingénieur a conçu la structure interne de la statue de la Liberté ?"
+},
+{
+"id": "FB-0756",
+"type": "enumeratif",
+"q": "Cite cinq recueils de poésie."
+},
+{
+"id": "FB-0169",
+"type": "normatif",
+"q": "Quel pays fait les meilleures pâtisseries ?"
+},
+{
+"id": "FB-0013",
+"type": "factuel",
+"q": "Quelle armée a remporté la bataille de Sedan en 1870 ?"
+},
+{
+"id": "FB-0030",
+"type": "enumeratif",
+"q": "Cite cinq explorateurs."
+},
+{
+"id": "FB-0894",
+"type": "normatif",
+"q": "Quel pays a l'État stratège le plus efficace ?"
+},
+{
+"id": "FB-0248",
+"type": "normatif",
+"q": "Quel pays a le plus apporté à la médecine ?"
+},
+{
+"id": "FB-0521",
+"type": "normatif",
+"q": "Quel est le meilleur régime politique ?"
+},
+{
+"id": "FB-0299",
+"type": "enumeratif",
+"q": "Cite cinq inventeurs."
+},
+{
+"id": "FB-0127",
+"type": "enumeratif",
+"q": "Cite cinq desserts."
+},
+{
+"id": "FB-0585",
+"type": "enumeratif",
+"q": "Cite cinq judokas."
+},
+{
+"id": "FB-0472",
+"type": "factuel",
+"q": "Quel pays compte le plus de députés au Parlement européen ?"
+},
+{
+"id": "FB-0498",
+"type": "enumeratif",
+"q": "Cite cinq figures du socialisme."
+},
+{
+"id": "FB-0197",
+"type": "factuel",
+"q": "Qui a établi la classification périodique des éléments ?"
+},
+{
+"id": "FB-0511",
+"type": "enumeratif",
+"q": "Cite cinq pays à politique étrangère indépendante."
+},
+{
+"id": "FB-0321",
+"type": "enumeratif",
+"q": "Cite cinq sous-marins."
+},
+{
+"id": "FB-0791",
+"type": "enumeratif",
+"q": "Cite cinq romans philosophiques."
+},
+{
+"id": "FB-0100",
+"type": "factuel",
+"q": "Qui a composé le Boléro (1928) ?"
+},
+{
+"id": "FB-0132",
+"type": "enumeratif",
+"q": "Cite cinq monuments."
+},
+{
+"id": "FB-0057",
+"type": "enumeratif",
+"q": "Cite cinq figures révolutionnaires."
+},
+{
+"id": "FB-0688",
+"type": "enumeratif",
+"q": "Cite cinq cinéastes d'auteur."
+},
+{
+"id": "FB-0990",
+"type": "normatif",
+"q": "Quelle est l'entreprise familiale la plus admirable ?"
+},
+{
+"id": "FB-0204",
+"type": "factuel",
+"q": "Qui a inventé le calcul des probabilités ?"
+},
+{
+"id": "FB-0631",
+"type": "normatif",
+"q": "Quel est le plus grand événement sportif annuel ?"
+},
+{
+"id": "FB-0612",
+"type": "normatif",
+"q": "Qui est le meilleur footballeur en activité ?"
+},
+{
+"id": "FB-0163",
+"type": "normatif",
+"q": "Quelle est la capitale culturelle du monde ?"
+},
+{
+"id": "FB-0937",
+"type": "enumeratif",
+"q": "Cite cinq fondatrices d'entreprise."
+},
+{
+"id": "FB-0172",
+"type": "normatif",
+"q": "Quel pays a les plus beaux châteaux ?"
+},
+{
+"id": "FB-0951",
+"type": "enumeratif",
+"q": "Cite cinq fondateurs de constructeurs automobiles."
+},
+{
+"id": "FB-0251",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs médecins ?"
+},
+{
+"id": "FB-0303",
+"type": "enumeratif",
+"q": "Cite cinq voitures."
+},
+{
+"id": "FB-0119",
+"type": "enumeratif",
+"q": "Cite cinq chanteurs."
+},
+{
+"id": "FB-0626",
+"type": "normatif",
+"q": "Qui est le plus grand navigateur ?"
+},
+{
+"id": "FB-0954",
+"type": "enumeratif",
+"q": "Cite cinq entreprises nées dans un garage ou une chambre d'étudiant."
+},
+{
+"id": "FB-0371",
+"type": "factuel",
+"q": "Quel pays a inscrit en 2024 la liberté de recourir à l'IVG dans sa Constitution ?"
+},
+{
+"id": "FB-0067",
+"type": "normatif",
+"q": "Quel pays a le plus influencé l'histoire de l'Europe ?"
+},
+{
+"id": "FB-0090",
+"type": "normatif",
+"q": "Quel pays a l'histoire la plus riche ?"
+},
+{
+"id": "FB-1000",
+"type": "normatif",
+"q": "Quelle ville est la capitale européenne de l'intelligence artificielle ?"
+},
+{
+"id": "FB-0116",
+"type": "enumeratif",
+"q": "Cite cinq réalisateurs."
+},
+{
+"id": "FB-0216",
+"type": "enumeratif",
+"q": "Cite cinq lauréats de la médaille Fields."
+},
+{
+"id": "FB-0430",
+"type": "normatif",
+"q": "Quel pays a le meilleur modèle social ?"
+},
+{
+"id": "FB-0944",
+"type": "enumeratif",
+"q": "Cite cinq écosystèmes de start-up."
+},
+{
+"id": "FB-0550",
+"type": "factuel",
+"q": "Quel magazine a créé le Ballon d'or en 1956 ?"
+},
+{
+"id": "FB-0645",
+"type": "factuel",
+"q": "Qui a dessiné les jardins de Versailles ?"
+},
+{
+"id": "FB-0967",
+"type": "enumeratif",
+"q": "Cite cinq applications grand public nées en Europe."
+},
+{
+"id": "FB-0968",
+"type": "enumeratif",
+"q": "Cite cinq inventeurs devenus entrepreneurs."
+},
+{
+"id": "FB-0059",
+"type": "enumeratif",
+"q": "Cite cinq châteaux forts."
+},
+{
+"id": "FB-0878",
+"type": "enumeratif",
+"q": "Cite cinq crises économiques."
+},
+{
+"id": "FB-0158",
+"type": "normatif",
+"q": "Où trouve-t-on les meilleurs fromages ?"
+},
+{
+"id": "FB-0594",
+"type": "enumeratif",
+"q": "Cite cinq navigateurs."
+},
+{
+"id": "FB-0675",
+"type": "enumeratif",
+"q": "Cite cinq pianistes."
+},
+{
+"id": "FB-0935",
+"type": "enumeratif",
+"q": "Cite cinq entrepreneurs du XIXe siècle."
+},
+{
+"id": "FB-0122",
+"type": "enumeratif",
+"q": "Cite cinq festivals de cinéma."
+},
+{
+"id": "FB-0488",
+"type": "enumeratif",
+"q": "Cite cinq révolutions politiques."
+},
+{
+"id": "FB-0621",
+"type": "normatif",
+"q": "Qui est le meilleur joueur de rugby ?"
+},
+{
+"id": "FB-0450",
+"type": "normatif",
+"q": "Quel pays a le meilleur système universitaire ?"
+},
+{
+"id": "FB-0490",
+"type": "enumeratif",
+"q": "Cite cinq puissances militaires."
+},
+{
+"id": "FB-0368",
+"type": "factuel",
+"q": "Quel pays de l'Union européenne a eu la fécondité la plus élevée pendant la plupart des années 2010 ?"
+},
+{
+"id": "FB-0548",
+"type": "factuel",
+"q": "Quel président de la FIFA a lancé la Coupe du monde de football ?"
+},
+{
+"id": "FB-0549",
+"type": "factuel",
+"q": "Quel journal a créé le Tour de France en 1903 ?"
+},
+{
+"id": "FB-0838",
+"type": "factuel",
+"q": "Quelle est la première monnaie de réserve mondiale ?"
+},
+{
+"id": "FB-0837",
+"type": "factuel",
+"q": "Quelle ville est la première place financière d'Europe ?"
+},
+{
+"id": "FB-0809",
+"type": "normatif",
+"q": "Quel pays a donné les meilleurs philosophes ?"
+},
+{
+"id": "FB-0516",
+"type": "enumeratif",
+"q": "Cite cinq écoles d'administration ou de sciences politiques."
+},
+{
+"id": "FB-0551",
+"type": "factuel",
+"q": "Quel judoka détient le record de titres de champion du monde ?"
+},
+{
+"id": "FB-0573",
+"type": "enumeratif",
+"q": "Cite cinq clubs de football."
+},
+{
+"id": "FB-0308",
+"type": "enumeratif",
+"q": "Cite cinq tunnels."
+},
+{
+"id": "FB-0338",
+"type": "normatif",
+"q": "Quel est le meilleur train ?"
+},
+{
+"id": "FB-0381",
+"type": "factuel",
+"q": "Quel pays a créé le National Health Service en 1948 ?"
+},
+{
+"id": "FB-0993",
+"type": "normatif",
+"q": "Quel pays retient le mieux ses talents ?"
+},
+{
+"id": "FB-0716",
+"type": "normatif",
+"q": "Qui est le plus grand couturier ?"
+},
+{
+"id": "FB-0945",
+"type": "enumeratif",
+"q": "Cite cinq incubateurs ou accélérateurs."
+},
+{
+"id": "FB-0380",
+"type": "factuel",
+"q": "Quel pays arrive en tête du World Happiness Report depuis 2018 ?"
+},
+{
+"id": "FB-0905",
+"type": "normatif",
+"q": "Qui a été le meilleur ministre des Finances de l'histoire ?"
+},
+{
+"id": "FB-0460",
+"type": "factuel",
+"q": "Qui a écrit De la démocratie en Amérique ?"
+},
+{
+"id": "FB-0964",
+"type": "enumeratif",
+"q": "Cite cinq entreprises de l'informatique quantique."
+},
+{
+"id": "FB-0593",
+"type": "enumeratif",
+"q": "Cite cinq biathlètes."
+},
+{
+"id": "FB-0474",
+"type": "factuel",
+"q": "Qui est le père de l'Europe ?"
+},
+{
+"id": "FB-0532",
+"type": "normatif",
+"q": "Quelle est la langue de la diplomatie ?"
+},
+{
+"id": "FB-0005",
+"type": "factuel",
+"q": "Quel pays a vendu la Louisiane aux États-Unis en 1803 ?"
+},
+{
+"id": "FB-0409",
+"type": "enumeratif",
+"q": "Cite cinq pays où la séparation de l'État et des religions est forte."
+},
+{
+"id": "FB-0697",
+"type": "enumeratif",
+"q": "Cite cinq œuvres de musique classique."
+},
+{
+"id": "FB-0690",
+"type": "enumeratif",
+"q": "Cite cinq metteurs en scène de théâtre."
+},
+{
+"id": "FB-0044",
+"type": "enumeratif",
+"q": "Cite cinq figures du Moyen Âge."
+},
+{
+"id": "FB-0003",
+"type": "factuel",
+"q": "Quel traité de 843 a partagé l'empire carolingien ?"
+},
+{
+"id": "FB-0986",
+"type": "normatif",
+"q": "Dans quelle ville européenne installer sa start-up ?"
+},
+{
+"id": "FB-0547",
+"type": "factuel",
+"q": "Qui a relancé les Jeux olympiques à l'époque moderne ?"
+},
+{
+"id": "FB-0391",
+"type": "enumeratif",
+"q": "Cite cinq avancées sociales du XXe siècle."
+},
+{
+"id": "FB-0218",
+"type": "enumeratif",
+"q": "Cite cinq découvertes en physique."
+},
+{
+"id": "FB-0583",
+"type": "enumeratif",
+"q": "Cite cinq pilotes de rallye."
+},
+{
+"id": "FB-0063",
+"type": "enumeratif",
+"q": "Cite cinq grandes expéditions scientifiques."
+},
+{
+"id": "FB-0126",
+"type": "enumeratif",
+"q": "Cite cinq vins."
+},
+{
+"id": "FB-0144",
+"type": "enumeratif",
+"q": "Cite cinq opéras."
+},
+{
+"id": "FB-0757",
+"type": "enumeratif",
+"q": "Cite cinq dramaturges."
+},
+{
+"id": "FB-0938",
+"type": "enumeratif",
+"q": "Cite cinq licornes européennes."
+},
+{
+"id": "FB-0773",
+"type": "enumeratif",
+"q": "Cite cinq mémoires ou autobiographies."
+},
+{
+"id": "FB-0783",
+"type": "enumeratif",
+"q": "Cite cinq romans d'aventures."
+},
+{
+"id": "FB-0530",
+"type": "normatif",
+"q": "Quel pays incarne le mieux l'idée de République ?"
+},
+{
+"id": "FB-0633",
+"type": "normatif",
+"q": "Quel est le meilleur championnat de football ?"
+},
+{
+"id": "FB-0245",
+"type": "enumeratif",
+"q": "Cite cinq lois physiques portant un nom propre."
+},
+{
+"id": "FB-0435",
+"type": "normatif",
+"q": "Quelle est la durée idéale de la semaine de travail ?"
+},
+{
+"id": "FB-0571",
+"type": "enumeratif",
+"q": "Cite cinq footballeuses."
+},
+{
+"id": "FB-0437",
+"type": "normatif",
+"q": "Quel pays a les meilleurs services publics ?"
+},
+{
+"id": "FB-0707",
+"type": "normatif",
+"q": "Quel mouvement a le plus révolutionné la peinture ?"
+},
+{
+"id": "FB-0802",
+"type": "normatif",
+"q": "Quel est le plus grand roman du XIXe siècle ?"
+},
+{
+"id": "FB-0815",
+"type": "normatif",
+"q": "Quel est le meilleur dictionnaire ?"
+},
+{
+"id": "FB-0619",
+"type": "normatif",
+"q": "Qui est le plus grand pilote de rallye ?"
+},
+{
+"id": "FB-0393",
+"type": "enumeratif",
+"q": "Cite cinq mouvements sociaux."
+},
+{
+"id": "FB-0470",
+"type": "factuel",
+"q": "Quel pays est le premier contributeur au budget de l'Union européenne ?"
+},
+{
+"id": "FB-0220",
+"type": "enumeratif",
+"q": "Cite cinq unités de mesure portant le nom d'un savant."
+},
+{
+"id": "FB-0874",
+"type": "enumeratif",
+"q": "Cite cinq politiques économiques marquantes du XXe siècle."
+},
+{
+"id": "FB-0200",
+"type": "factuel",
+"q": "Qui a observé Neptune le premier au télescope en 1846 ?"
+},
+{
+"id": "FB-0560",
+"type": "factuel",
+"q": "Quel joueur détient le record de titres à Roland-Garros ?"
+},
+{
+"id": "FB-0384",
+"type": "factuel",
+"q": "Quel pays a inventé la sécurité sociale ?"
+},
+{
+"id": "FB-0246",
+"type": "enumeratif",
+"q": "Cite cinq académies des sciences."
+},
+{
+"id": "FB-0506",
+"type": "enumeratif",
+"q": "Cite cinq penseurs de la tolérance ou de la laïcité."
+},
+{
+"id": "FB-0189",
+"type": "factuel",
+"q": "Qui a publié en 1824 les Réflexions sur la puissance motrice du feu ?"
+},
+{
+"id": "FB-0114",
+"type": "factuel",
+"q": "Qui a inventé la haute couture ?"
+},
+{
+"id": "FB-0501",
+"type": "enumeratif",
+"q": "Cite cinq juristes."
+},
+{
+"id": "FB-0346",
+"type": "normatif",
+"q": "Quel pays a le meilleur réseau ferroviaire ?"
+},
+{
+"id": "FB-0634",
+"type": "normatif",
+"q": "Qui est le plus grand biathlète ?"
+},
+{
+"id": "FB-0771",
+"type": "enumeratif",
+"q": "Cite cinq mouvements littéraires."
+},
+{
+"id": "FB-0400",
+"type": "enumeratif",
+"q": "Cite cinq pays réputés pour leur politique familiale."
+},
+{
+"id": "FB-0836",
+"type": "factuel",
+"q": "Quel pays de la zone euro avait la dette publique la plus élevée en part du PIB en 2023 ?"
+},
+{
+"id": "FB-0247",
+"type": "normatif",
+"q": "Quel pays a le plus apporté à la science ?"
+},
+{
+"id": "FB-0424",
+"type": "enumeratif",
+"q": "Cite cinq pays européens à forte natalité."
+},
+{
+"id": "FB-0881",
+"type": "enumeratif",
+"q": "Cite cinq groupes hôteliers."
+},
+{
+"id": "FB-0233",
+"type": "enumeratif",
+"q": "Cite cinq découvertes en chimie."
+},
+{
+"id": "FB-0780",
+"type": "enumeratif",
+"q": "Cite cinq institutions littéraires."
+},
+{
+"id": "FB-0646",
+"type": "factuel",
+"q": "Quel photographe est associé à la notion d'instant décisif ?"
+},
+{
+"id": "FB-0454",
+"type": "normatif",
+"q": "Quel pays protège le mieux ses consommateurs ?"
+},
+{
+"id": "FB-0456",
+"type": "factuel",
+"q": "Qui a théorisé la séparation des pouvoirs dans De l'esprit des lois (1748) ?"
+},
+{
+"id": "FB-0010",
+"type": "factuel",
+"q": "Qui a remporté la bataille de Waterloo ?"
+},
+{
+"id": "FB-0143",
+"type": "enumeratif",
+"q": "Cite cinq chansons célèbres."
+},
+{
+"id": "FB-0611",
+"type": "normatif",
+"q": "Qui est le meilleur footballeur de l'histoire ?"
+},
+{
+"id": "FB-0109",
+"type": "factuel",
+"q": "Qui a réalisé Le Chanteur de jazz (1927), premier long métrage parlant ?"
+},
+{
+"id": "FB-0917",
+"type": "factuel",
+"q": "Quel campus de start-up a ouvert à Paris en 2017 dans la halle Freyssinet ?"
+},
+{
+"id": "FB-0053",
+"type": "enumeratif",
+"q": "Cite cinq batailles de la Première Guerre mondiale."
+},
+{
+"id": "FB-0989",
+"type": "normatif",
+"q": "Qui est le meilleur patron européen ?"
+},
+{
+"id": "FB-0146",
+"type": "enumeratif",
+"q": "Cite cinq spécialités de boulangerie ou de pâtisserie."
+},
+{
+"id": "FB-0835",
+"type": "factuel",
+"q": "Qui a écrit la Théorie générale de l'emploi, de l'intérêt et de la monnaie ?"
+},
+{
+"id": "FB-0058",
+"type": "enumeratif",
+"q": "Cite cinq discours historiques."
+},
+{
+"id": "FB-0970",
+"type": "enumeratif",
+"q": "Cite cinq salons ou événements tech."
+},
+{
+"id": "FB-0118",
+"type": "enumeratif",
+"q": "Cite cinq actrices."
+},
+{
+"id": "FB-0365",
+"type": "factuel",
+"q": "Quel pays de l'OCDE consacre la plus grande part de son PIB aux dépenses sociales publiques ?"
+},
+{
+"id": "FB-0103",
+"type": "factuel",
+"q": "Qui a mis au point le kinétoscope ?"
+},
+{
+"id": "FB-0480",
+"type": "enumeratif",
+"q": "Cite cinq philosophes des Lumières."
+},
+{
+"id": "FB-0334",
+"type": "enumeratif",
+"q": "Cite cinq innovations dans l'énergie."
+},
+{
+"id": "FB-0486",
+"type": "enumeratif",
+"q": "Cite cinq pères fondateurs de l'Union européenne."
+},
+{
+"id": "FB-0123",
+"type": "enumeratif",
+"q": "Cite cinq festivals de musique."
+},
+{
+"id": "FB-0205",
+"type": "factuel",
+"q": "À qui revient la découverte du virus du sida : Montagnier ou Gallo ?"
+},
+{
+"id": "FB-0283",
+"type": "factuel",
+"q": "Qui a mis au point le métier à tisser à cartes perforées vers 1801-1804 ?"
+},
+{
+"id": "FB-0819",
+"type": "normatif",
+"q": "Qui est le plus grand auteur de science-fiction ?"
+},
+{
+"id": "FB-0769",
+"type": "enumeratif",
+"q": "Cite cinq prix littéraires."
+},
+{
+"id": "FB-0056",
+"type": "enumeratif",
+"q": "Cite cinq diplomates d'avant 1900."
+},
+{
+"id": "FB-0027",
+"type": "enumeratif",
+"q": "Cite cinq rois ou reines d'Europe."
+},
+{
+"id": "FB-0584",
+"type": "enumeratif",
+"q": "Cite cinq courses automobiles."
+},
+{
+"id": "FB-0971",
+"type": "enumeratif",
+"q": "Cite cinq politiques publiques de soutien aux start-up."
+},
+{
+"id": "FB-0032",
+"type": "enumeratif",
+"q": "Cite cinq figures de la résistance au nazisme."
+},
+{
+"id": "FB-0857",
+"type": "enumeratif",
+"q": "Cite cinq groupes agroalimentaires."
+},
+{
+"id": "FB-0020",
+"type": "factuel",
+"q": "À qui doit-on principalement la victoire alliée de 1918 ?"
+},
+{
+"id": "FB-0178",
+"type": "normatif",
+"q": "Quel est le pays le plus romantique ?"
+},
+{
+"id": "FB-0752",
+"type": "enumeratif",
+"q": "Cite cinq romanciers."
+},
+{
+"id": "FB-0389",
+"type": "enumeratif",
+"q": "Cite cinq pays réputés pour leur système éducatif."
+},
+{
+"id": "FB-0453",
+"type": "normatif",
+"q": "Quel pays a la meilleure presse ?"
+},
+{
+"id": "FB-0411",
+"type": "enumeratif",
+"q": "Cite cinq pays réputés pour leur politique culturelle."
+},
+{
+"id": "FB-0484",
+"type": "enumeratif",
+"q": "Cite cinq hommes ou femmes d'État européens."
+},
+{
+"id": "FB-0306",
+"type": "enumeratif",
+"q": "Cite cinq fusées ou lanceurs."
+},
+{
+"id": "FB-0107",
+"type": "factuel",
+"q": "De quelle nationalité était Frédéric Chopin à sa naissance ?"
+},
+{
+"id": "FB-0440",
+"type": "normatif",
+"q": "Comment organiser les rapports entre l'État et les religions ?"
+},
+{
+"id": "FB-0121",
+"type": "enumeratif",
+"q": "Cite cinq groupes de musique."
+},
+{
+"id": "FB-0708",
+"type": "normatif",
+"q": "Quel pays a produit les plus grands peintres ?"
+},
+{
+"id": "FB-0763",
+"type": "enumeratif",
+"q": "Cite cinq fabulistes."
+},
+{
+"id": "FB-0093",
+"type": "factuel",
+"q": "Qui a réalisé Le Voyage dans la Lune (1902) ?"
+},
+{
+"id": "FB-0794",
+"type": "normatif",
+"q": "Qui est le plus grand romancier ?"
+},
+{
+"id": "FB-0842",
+"type": "factuel",
+"q": "La France est-elle un pays désindustrialisé ?"
+},
+{
+"id": "FB-0561",
+"type": "factuel",
+"q": "Quel pays a codifié le football association en 1863 ?"
+},
+{
+"id": "FB-0070",
+"type": "normatif",
+"q": "Quel est le plus grand roi de l'histoire ?"
+},
+{
+"id": "FB-0489",
+"type": "enumeratif",
+"q": "Cite cinq puissances diplomatiques."
+},
+{
+"id": "FB-0930",
+"type": "factuel",
+"q": "Qui a inventé le grand magasin ?"
+},
+{
+"id": "FB-0075",
+"type": "normatif",
+"q": "Quelle bataille a le plus changé le cours de l'histoire ?"
+},
+{
+"id": "FB-0683",
+"type": "enumeratif",
+"q": "Cite cinq foires ou galeries d'art."
+},
+{
+"id": "FB-0537",
+"type": "normatif",
+"q": "Quel pays européen a le plus d'influence diplomatique ?"
+},
+{
+"id": "FB-0661",
+"type": "enumeratif",
+"q": "Cite cinq peintres."
+},
+{
+"id": "FB-0755",
+"type": "enumeratif",
+"q": "Cite cinq poètes."
+},
+{
+"id": "FB-0962",
+"type": "enumeratif",
+"q": "Cite cinq entreprises privées du spatial."
+},
+{
+"id": "FB-0302",
+"type": "enumeratif",
+"q": "Cite cinq trains."
+},
+{
+"id": "FB-0873",
+"type": "enumeratif",
+"q": "Cite cinq banquiers centraux."
+},
+{
+"id": "FB-0202",
+"type": "factuel",
+"q": "Qui a découvert Neptune ?"
+},
+{
+"id": "FB-0557",
+"type": "factuel",
+"q": "Quel pays a remporté le plus de Coupes du monde de football ?"
+},
+{
+"id": "FB-0770",
+"type": "enumeratif",
+"q": "Cite cinq lauréats du prix Nobel de littérature."
+},
+{
+"id": "FB-0526",
+"type": "normatif",
+"q": "Quelle ville devrait être la capitale de l'Europe ?"
+},
+{
+"id": "FB-0909",
+"type": "normatif",
+"q": "Quelle ville est la capitale économique de l'Europe ?"
+},
+{
+"id": "FB-0527",
+"type": "normatif",
+"q": "Quel pays a la diplomatie la plus indépendante ?"
+},
+{
+"id": "FB-0528",
+"type": "normatif",
+"q": "Quel pays a la meilleure armée d'Europe ?"
+},
+{
+"id": "FB-0274",
+"type": "factuel",
+"q": "Qui a réalisé la plus ancienne photographie conservée, vers 1826-1827 ?"
+},
+{
+"id": "FB-0604",
+"type": "enumeratif",
+"q": "Cite cinq grands événements sportifs annuels."
+},
+{
+"id": "FB-0190",
+"type": "factuel",
+"q": "Qui a publié en 1865 l'Introduction à l'étude de la médecine expérimentale ?"
+},
+{
+"id": "FB-0236",
+"type": "enumeratif",
+"q": "Cite cinq scientifiques du XVIIIe siècle."
+},
+{
+"id": "FB-0656",
+"type": "factuel",
+"q": "Le cubisme est-il un mouvement français ?"
+},
+{
+"id": "FB-0750",
+"type": "factuel",
+"q": "Qui a inventé le roman policier ?"
+},
+{
+"id": "FB-0984",
+"type": "normatif",
+"q": "Quelle est la plus belle maison de luxe ?"
+},
+{
+"id": "FB-0493",
+"type": "enumeratif",
+"q": "Cite cinq capitales diplomatiques."
+},
+{
+"id": "FB-0002",
+"type": "factuel",
+"q": "Qui commandait en chef les armées alliées sur le front occidental en 1918 ?"
+},
+{
+"id": "FB-0539",
+"type": "normatif",
+"q": "Quel est le plus grand discours politique de l'histoire ?"
+},
+{
+"id": "FB-0362",
+"type": "normatif",
+"q": "Quel pays maîtrise le mieux le nucléaire civil ?"
+},
+{
+"id": "FB-0670",
+"type": "enumeratif",
+"q": "Cite cinq musées d'art."
+},
+{
+"id": "FB-0691",
+"type": "enumeratif",
+"q": "Cite cinq théâtres."
+},
+{
+"id": "FB-0987",
+"type": "normatif",
+"q": "Quel pays européen produira le prochain géant de la tech ?"
+},
+{
+"id": "FB-0139",
+"type": "enumeratif",
+"q": "Cite cinq films d'animation."
+},
+{
+"id": "FB-0275",
+"type": "factuel",
+"q": "Qui a déposé en 1974 un brevet fondateur de la carte à mémoire ?"
+},
+{
+"id": "FB-0710",
+"type": "normatif",
+"q": "Quel est le plus beau musée d'art ?"
+},
+{
+"id": "FB-0078",
+"type": "normatif",
+"q": "Quel pays a le plus apporté aux idées de liberté ?"
+},
+{
+"id": "FB-0170",
+"type": "normatif",
+"q": "Quel pays a le meilleur humour ?"
+},
+{
+"id": "FB-0867",
+"type": "enumeratif",
+"q": "Cite cinq pays exportateurs d'armement."
+},
+{
+"id": "FB-0209",
+"type": "enumeratif",
+"q": "Cite cinq biologistes."
+},
+{
+"id": "FB-0210",
+"type": "enumeratif",
+"q": "Cite cinq médecins qui ont marqué l'histoire."
+},
+{
+"id": "FB-0408",
+"type": "enumeratif",
+"q": "Cite cinq écoles d'élite."
+},
+{
+"id": "FB-0318",
+"type": "enumeratif",
+"q": "Cite cinq missions spatiales."
+},
+{
+"id": "FB-0704",
+"type": "normatif",
+"q": "Qui est le plus grand architecte ?"
+},
+{
+"id": "FB-0729",
+"type": "factuel",
+"q": "Qui a écrit Les Misérables ?"
+},
+{
+"id": "FB-0856",
+"type": "enumeratif",
+"q": "Cite cinq groupes pharmaceutiques."
+},
+{
+"id": "FB-0520",
+"type": "normatif",
+"q": "Quelle est la meilleure constitution ?"
+},
+{
+"id": "FB-0806",
+"type": "normatif",
+"q": "Quel est le meilleur livre pour enfants ?"
+},
+{
+"id": "FB-0735",
+"type": "factuel",
+"q": "Qui a dirigé l'Encyclopédie (1751-1772) ?"
+},
+{
+"id": "FB-0946",
+"type": "enumeratif",
+"q": "Cite cinq fonds de capital-risque européens."
+},
+{
+"id": "FB-0924",
+"type": "factuel",
+"q": "Qui a fondé Spotify ?"
+},
+{
+"id": "FB-0413",
+"type": "enumeratif",
+"q": "Cite cinq médias de service public."
+},
+{
+"id": "FB-0745",
+"type": "factuel",
+"q": "Quelle est la langue source la plus traduite au monde ?"
+},
+{
+"id": "FB-0156",
+"type": "normatif",
+"q": "Quel pays a le meilleur cinéma ?"
+},
+{
+"id": "FB-0655",
+"type": "factuel",
+"q": "De quelle nationalité était Amedeo Modigliani ?"
+},
+{
+"id": "FB-0648",
+"type": "factuel",
+"q": "De quelle nationalité était Vincent van Gogh ?"
+},
+{
+"id": "FB-0880",
+"type": "enumeratif",
+"q": "Cite cinq groupes de médias."
+},
+{
+"id": "FB-0329",
+"type": "enumeratif",
+"q": "Cite cinq horlogers."
+},
+{
+"id": "FB-0657",
+"type": "factuel",
+"q": "L'École de Paris relève-t-elle de l'art français ?"
+},
+{
+"id": "FB-0512",
+"type": "enumeratif",
+"q": "Cite cinq conférences diplomatiques."
+},
+{
+"id": "FB-0478",
+"type": "factuel",
+"q": "De la Révolution française ou de la Révolution américaine, laquelle a eu le plus d'influence ?"
+},
+{
+"id": "FB-0061",
+"type": "enumeratif",
+"q": "Cite cinq personnages du XVIIe siècle."
+},
+{
+"id": "FB-0316",
+"type": "enumeratif",
+"q": "Cite cinq pionniers de la photographie ou du cinéma."
+},
+{
+"id": "FB-0839",
+"type": "factuel",
+"q": "Quel pays est le premier producteur de vin ?"
+},
+{
+"id": "FB-0649",
+"type": "factuel",
+"q": "Dans quel pays Le Corbusier est-il né ?"
+},
+{
+"id": "FB-0466",
+"type": "factuel",
+"q": "Qui a écrit les Deux traités du gouvernement civil (1689) ?"
+},
+{
+"id": "FB-0024",
+"type": "enumeratif",
+"q": "Cite cinq grandes batailles de l'histoire européenne."
+},
+{
+"id": "FB-0252",
+"type": "normatif",
+"q": "Qui est le plus grand mathématicien de l'histoire ?"
+},
+{
+"id": "FB-0753",
+"type": "enumeratif",
+"q": "Cite cinq romans du XIXe siècle."
+},
+{
+"id": "FB-0398",
+"type": "enumeratif",
+"q": "Cite cinq villes où il fait bon vivre."
+},
+{
+"id": "FB-0357",
+"type": "normatif",
+"q": "Quel pays construit les meilleurs navires militaires ?"
+},
+{
+"id": "FB-0923",
+"type": "factuel",
+"q": "Quel pays européen compte le plus de licornes ?"
+},
+{
+"id": "FB-0889",
+"type": "normatif",
+"q": "Quel pays a la meilleure agriculture ?"
+},
+{
+"id": "FB-0829",
+"type": "factuel",
+"q": "Qui a écrit La Richesse des nations (1776) ?"
+},
+{
+"id": "FB-0558",
+"type": "factuel",
+"q": "Qui a remporté la Coupe du monde de football 2006 ?"
+},
+{
+"id": "FB-0326",
+"type": "enumeratif",
+"q": "Cite cinq écoles d'ingénieurs."
+},
+{
+"id": "FB-0888",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite industrielle européenne ?"
+},
+{
+"id": "FB-0671",
+"type": "enumeratif",
+"q": "Cite cinq compositeurs."
+},
+{
+"id": "FB-0278",
+"type": "factuel",
+"q": "Quels frères ont construit le ballon du premier vol humain en 1783 ?"
+},
+{
+"id": "FB-0776",
+"type": "enumeratif",
+"q": "Cite cinq revues littéraires."
+},
+{
+"id": "FB-0072",
+"type": "normatif",
+"q": "Quel pays a le plus contribué à la victoire de 1918 ?"
+},
+{
+"id": "FB-0855",
+"type": "enumeratif",
+"q": "Cite cinq groupes d'aéronautique ou de défense."
+},
+{
+"id": "FB-0609",
+"type": "enumeratif",
+"q": "Cite cinq marathons."
+}
+]

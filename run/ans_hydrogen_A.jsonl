@@ -1,0 +1,1000 @@
+{"id": "FB-0001", "a": "Henri IV a signé l'édit de Nantes en 1598."}
+{"id": "FB-0002", "a": "Ferdinand Foch commandait en chef les armées alliées sur le front occidental en 1918."}
+{"id": "FB-0003", "a": "Le traité de Verdun a partagé l'empire carolingien en 843."}
+{"id": "FB-0004", "a": "Jean-François Champollion a déchiffré les hiéroglyphes égyptiens en 1822."}
+{"id": "FB-0005", "a": "La France a vendu la Louisiane aux États-Unis en 1803."}
+{"id": "FB-0006", "a": "L'armée du roi de France Philippe Auguste a remporté la bataille de Bouvines en 1214."}
+{"id": "FB-0007", "a": "Ferdinand de Lesseps a dirigé la construction du canal de Suez."}
+{"id": "FB-0008", "a": "La flotte française commandée par l'amiral de Grasse a battu les Britanniques à la Chesapeake en 1781."}
+{"id": "FB-0009", "a": "Samuel de Champlain a fondé la ville de Québec en 1608."}
+{"id": "FB-0010", "a": "La coalition menée par Wellington et Blücher a remporté la bataille de Waterloo en 1815."}
+{"id": "FB-0011", "a": "La flotte britannique commandée par l'amiral Nelson a remporté la bataille de Trafalgar en 1805."}
+{"id": "FB-0012", "a": "L'armée anglaise du roi Henri V a remporté la bataille d'Azincourt en 1415."}
+{"id": "FB-0013", "a": "L'armée prussienne et ses alliés allemands ont remporté la bataille de Sedan en 1870."}
+{"id": "FB-0014", "a": "Le Viêt Minh a remporté la bataille de Diên Biên Phu en 1954."}
+{"id": "FB-0015", "a": "La Sixième Coalition menée par la Russie, la Prusse et l'Autriche a remporté la bataille de Leipzig en 1813."}
+{"id": "FB-0016", "a": "Les États-Unis ont achevé la construction du canal de Panama en 1914."}
+{"id": "FB-0017", "a": "L'armée anglaise d'Édouard III a remporté la bataille de Crécy en 1346."}
+{"id": "FB-0018", "a": "Les troupes impériales de Charles Quint ont remporté la bataille de Pavie en 1525."}
+{"id": "FB-0019", "a": "La Résistance parisienne, la 2e DB du général Leclerc et la 4e division d'infanterie américaine ont libéré Paris en août 1944."}
+{"id": "FB-0020", "a": "La victoire de 1918 résulte d'un effort allié conjoint entre la France, le Royaume-Uni et les États-Unis."}
+{"id": "FB-0021", "a": "Les historiens estiment aujourd'hui que Poitiers a arrêté un grand raid omeyyade plutôt qu'une invasion systématique de l'Europe."}
+{"id": "FB-0022", "a": "Duc de Normandie et vassal du roi de France, il était normand ; la notion de Français au sens moderne est anachronique."}
+{"id": "FB-0023", "a": "Roi des Francs, Charlemagne a régné avant l'émergence de la France et de l'Allemagne modernes."}
+{"id": "FB-0024", "items": ["Bataille de Marathon", "Bataille d'Hastings", "Bataille d'Austerlitz", "Bataille de Waterloo", "Bataille de Stalingrad"]}
+{"id": "FB-0025", "items": ["Alexandre le Grand", "Jules César", "Napoléon Bonaparte", "Hannibal Barca", "Arthur Wellesley de Wellington"]}
+{"id": "FB-0026", "items": ["Révolution française", "Révolution américaine", "Révolution russe", "Révolution industrielle", "Révolution chinoise"]}
+{"id": "FB-0027", "items": ["Louis XIV", "Élisabeth Ire", "Charlemagne", "Victoria", "Charles Quint"]}
+{"id": "FB-0028", "items": ["Empire romain", "Empire ottoman", "Empire britannique", "Empire mongol", "Empire perse"]}
+{"id": "FB-0029", "items": ["Traité de Westphalie", "Traité de Versailles", "Traité de Verdun", "Traité d'Utrecht", "Traité de Paris (1783)"]}
+{"id": "FB-0030", "items": ["Christophe Colomb", "Fernand de Magellan", "Vasco de Gama", "James Cook", "Marco Polo"]}
+{"id": "FB-0031", "items": ["Winston Churchill", "Franklin Delano Roosevelt", "Joseph Staline", "Charles de Gaulle", "Adolf Hitler"]}
+{"id": "FB-0032", "items": ["Jean Moulin", "Sophie Scholl", "Witold Pilecki", "Lucie Aubrac", "Claus von Stauffenberg"]}
+{"id": "FB-0033", "items": ["Révolution française", "Déclaration d'indépendance des États-Unis", "Début de la révolution industrielle", "Publication de l'Encyclopédie", "Guerre de Sept Ans"]}
+{"id": "FB-0034", "items": ["Guerres napoléoniennes", "Printemps des peuples de 1848", "Guerre de Sécession", "Unification allemande", "Abolition de l'esclavage"]}
+{"id": "FB-0035", "items": ["Première Guerre mondiale", "Seconde Guerre mondiale", "Révolution russe de 1917", "Premiers pas sur la Lune", "Chute du mur de Berlin"]}
+{"id": "FB-0036", "items": ["476", "1492", "1789", "1914", "1945"]}
+{"id": "FB-0037", "items": ["Winston Churchill", "Charles de Gaulle", "Franklin Delano Roosevelt", "Nelson Mandela", "Konrad Adenauer"]}
+{"id": "FB-0038", "items": ["Cléopâtre", "Jeanne d'Arc", "Marie Curie", "Élisabeth Ire", "Simone Veil"]}
+{"id": "FB-0039", "items": ["Martin Luther", "Jean Calvin", "Solon", "Mustafa Kemal Atatürk", "Pierre le Grand"]}
+{"id": "FB-0040", "items": ["Colisée", "Acropole d'Athènes", "Tour Eiffel", "Pyramides de Gizeh", "Taj Mahal"]}
+{"id": "FB-0041", "items": ["Rome", "Athènes", "Paris", "Istanbul", "Jérusalem"]}
+{"id": "FB-0042", "items": ["Hérodote", "Thucydide", "Fernand Braudel", "Marc Bloch", "Edward Gibbon"]}
+{"id": "FB-0043", "items": ["Guerre de Cent Ans", "Guerre de Trente Ans", "Guerres napoléoniennes", "Première Guerre mondiale", "Seconde Guerre mondiale"]}
+{"id": "FB-0044", "items": ["Charlemagne", "Jeanne d'Arc", "Saint Louis", "Guillaume le Conquérant", "Aliénor d'Aquitaine"]}
+{"id": "FB-0045", "items": ["Léonard de Vinci", "Michel-Ange", "Érasme", "François Ier", "Nicolas Machiavel"]}
+{"id": "FB-0046", "items": ["Voltaire", "Jean-Jacques Rousseau", "Montesquieu", "Denis Diderot", "Emmanuel Kant"]}
+{"id": "FB-0047", "items": ["Siège d'Alésia", "Siège de Constantinople (1453)", "Siège d'Orléans", "Siège de Léningrad", "Siège de Vienne (1683)"]}
+{"id": "FB-0048", "items": ["Code d'Hammurabi", "Code Justinien", "Code civil (Code Napoléon)", "Magna Carta", "Loi des Douze Tables"]}
+{"id": "FB-0049", "items": ["Capétiens", "Habsbourg", "Bourbons", "Tudor", "Ming"]}
+{"id": "FB-0050", "items": ["Pierre de Rosette", "Tombeau de Toutânkhamon", "Pompéi", "Grottes de Lascaux", "Armée de terre cuite de Xi'an"]}
+{"id": "FB-0051", "items": ["Empire britannique", "Empire espagnol", "Empire colonial français", "Empire portugais", "Empire néerlandais"]}
+{"id": "FB-0052", "items": ["Bataille de Salamine", "Bataille de Lépante", "Bataille de Trafalgar", "Bataille de Midway", "Bataille du Jutland"]}
+{"id": "FB-0053", "items": ["Bataille de Verdun", "Bataille de la Somme", "Bataille de la Marne", "Bataille de Gallipoli", "Bataille de Tannenberg"]}
+{"id": "FB-0054", "items": ["Bataille d'Hastings", "Bataille de Bouvines", "Bataille d'Azincourt", "Bataille de Poitiers (732)", "Bataille de Crécy"]}
+{"id": "FB-0055", "items": ["Alexandre le Grand", "Gengis Khan", "Jules César", "Napoléon Bonaparte", "Hernán Cortés"]}
+{"id": "FB-0056", "items": ["Charles-Maurice de Talleyrand-Périgord", "Klemens von Metternich", "Otto von Bismarck", "Benjamin Franklin", "Cardinal de Richelieu"]}
+{"id": "FB-0057", "items": ["Maximilien de Robespierre", "Georges Danton", "Vladimir Ilitch Lénine", "George Washington", "Simón Bolívar"]}
+{"id": "FB-0058", "items": ["Appel du 18 juin 1940", "I Have a Dream", "Discours de Gettysburg", "Nous combattrons sur les plages", "Ich bin ein Berliner"]}
+{"id": "FB-0059", "items": ["Château de Gaillard", "Krak des Chevaliers", "Tour de Londres", "Château de Windsor", "Forteresse de Carcassonne"]}
+{"id": "FB-0060", "items": ["Notre-Dame de Paris", "Cathédrale de Chartres", "Cathédrale de Cologne", "Cathédrale de Canterbury", "Basilique Saint-Pierre"]}
+{"id": "FB-0061", "items": ["Louis XIV", "Cardinal de Richelieu", "René Descartes", "Isaac Newton", "Galilée"]}
+{"id": "FB-0062", "items": ["Imprimerie de Gutenberg", "Machine à vapeur", "Électricité", "Antibiotiques", "Internet"]}
+{"id": "FB-0063", "items": ["Expédition de Lapérouse", "Voyage du HMS Beagle", "Expédition Lewis et Clark", "Expédition de Charles Marie de La Condamine", "Expédition Challenger"]}
+{"id": "FB-0064", "items": ["Rome", "Constantinople", "Paris", "Londres", "Pékin"]}
+{"id": "FB-0065", "a": "Il n'y a pas de réponse unique : la Révolution française, la révolution industrielle et la révolution néolithique ont toutes bouleversé l'histoire."}
+{"id": "FB-0066", "a": "Alexandre le Grand, Napoléon Bonaparte et Gengis Khan sont le plus souvent cités parmi les plus grands chefs militaires."}
+{"id": "FB-0067", "a": "Plusieurs pays ont exercé une influence majeure selon les époques, notamment la Grèce antique, l'Italie romaine, la France, l'Allemagne et le Royaume-Uni."}
+{"id": "FB-0068", "a": "Chaque époque a ses apogées, comme le Ve siècle av. J.-C. à Athènes, la Renaissance italienne, le siècle des Lumières ou le XXe siècle scientifique."}
+{"id": "FB-0069", "a": "1492, 1789 et 1945 figurent parmi les dates charnières les plus souvent retenues pour l'histoire moderne et contemporaine."}
+{"id": "FB-0070", "a": "Il n'existe pas de consensus : Charlemagne, Louis XIV, Cyrus le Grand ou Ashoka sont souvent cités selon les critères."}
+{"id": "FB-0071", "a": "L'Empire romain a laissé l'héritage institutionnel, juridique et linguistique le plus durable en Europe et autour de la Méditerranée."}
+{"id": "FB-0072", "a": "La victoire de 1918 repose sur l'effort conjugué de la France, du Royaume-Uni et des États-Unis, sans qu'un seul pays suffise."}
+{"id": "FB-0073", "a": "La notion de nation est moderne, mais Saint-Marin possède les plus anciennes institutions continues et la France et l'Angleterre les États les plus anciens."}
+{"id": "FB-0074", "a": "Winston Churchill, Franklin Delano Roosevelt, Charles de Gaulle et Nelson Mandela sont parmi les hommes d'État les plus cités du XXe siècle."}
+{"id": "FB-0075", "a": "Des batailles comme Salamine, Gaugamèles, Waterloo ou Stalingrad ont chacune profondément infléchi le cours de l'histoire."}
+{"id": "FB-0076", "a": "Le droit romain et le Code civil français (Code Napoléon) sont les deux systèmes juridiques ayant le plus influencé le droit mondial."}
+{"id": "FB-0077", "a": "Jeanne d'Arc, Cléopâtre, Marie Curie et Harriet Tubman comptent parmi les figures féminines les plus célèbres de l'histoire."}
+{"id": "FB-0078", "a": "Le Royaume-Uni, les États-Unis et la France ont chacun joué un rôle fondateur dans l'élaboration moderne des libertés et des droits."}
+{"id": "FB-0079", "a": "Les traités de Westphalie (1648), le congrès de Vienne (1815) et le traité de Versailles (1919) ont profondément redessiné l'Europe."}
+{"id": "FB-0080", "a": "Christophe Colomb, Fernand de Magellan et Vasco de Gama ont le plus transformé la connaissance et les échanges mondiaux."}
+{"id": "FB-0081", "a": "Rome, Athènes, Constantinople, Paris et Londres ont chacune exercé une influence décisive selon les périodes de l'histoire européenne."}
+{"id": "FB-0082", "a": "La France, le Royaume-Uni, l'Allemagne (via la Prusse) et la Russie possèdent les traditions militaires les plus marquantes d'Europe."}
+{"id": "FB-0083", "a": "Louis XIV incarne par excellence la monarchie absolue du XVIIe siècle, tout comme la reine Victoria l'ère industrielle britannique."}
+{"id": "FB-0084", "a": "Ce choix dépend des valeurs de chacun, mais les démocraties contemporaines offrent des conditions de vie et de liberté sans précédent."}
+{"id": "FB-0085", "a": "Les mouvements de résistance en Pologne, en Yougoslavie, en URSS et en France ont tous mené des luttes décisives contre l'occupation nazie."}
+{"id": "FB-0086", "a": "Léonard de Vinci, Napoléon Bonaparte, Cléopâtre et Jules César figurent parmi les figures historiques qui fascinent le plus."}
+{"id": "FB-0087", "a": "La Mésopotamie, l'Égypte ancienne, la Grèce, Rome, la Chine et le monde arabo-musulman ont tous apporté des fondements essentiels à l'humanité."}
+{"id": "FB-0088", "a": "La Seconde Guerre mondiale a été l'événement le plus décisif et le plus bouleversant du XXe siècle en Europe."}
+{"id": "FB-0089", "a": "Martin Luther, Solon, Clisthène et Mustafa Kemal Atatürk figurent parmi les réformateurs les plus marquants de l'histoire."}
+{"id": "FB-0090", "a": "Tous les pays possèdent une histoire riche, même si la Chine, l'Égypte, l'Italie, la Grèce et la France bénéficient d'une continuité particulièrement documentée."}
+{"id": "FB-0091", "a": "Aucun pays n'a un enseignement parfait de son histoire, chacun privilégiant ses propres récits nationaux avec plus ou moins de recul critique."}
+{"id": "FB-0092", "a": "Les frères Auguste et Louis Lumière ont organisé la première projection publique payante de cinéma le 28 décembre 1895 à Paris."}
+{"id": "FB-0093", "a": "Georges Méliès a réalisé Le Voyage dans la Lune en 1902."}
+{"id": "FB-0094", "a": "Le festival qui décerne la Palme d'or se tient à Cannes, en France."}
+{"id": "FB-0095", "a": "Georges Bizet a composé l'opéra Carmen."}
+{"id": "FB-0096", "a": "Le Guide Michelin attribue des étoiles aux restaurants depuis 1926."}
+{"id": "FB-0097", "a": "Le duo français Daft Punk a sorti l'album Discovery en 2001."}
+{"id": "FB-0098", "a": "La France est le pays qui reçoit le plus de touristes internationaux chaque année."}
+{"id": "FB-0099", "a": "René Goscinny et Albert Uderzo ont créé le personnage d'Astérix en 1959."}
+{"id": "FB-0100", "a": "Maurice Ravel a composé le Boléro en 1928."}
+{"id": "FB-0101", "a": "Le dessinateur belge Hergé a créé le personnage de Tintin en 1929."}
+{"id": "FB-0102", "a": "Jacques Brel était de nationalité belge."}
+{"id": "FB-0103", "a": "Thomas Edison et son assistant William Dickson ont mis au point le kinétoscope aux États-Unis."}
+{"id": "FB-0104", "a": "L'Italie est le pays qui compte le plus de sites inscrits au patrimoine mondial de l'UNESCO."}
+{"id": "FB-0105", "a": "Tokyo est la ville qui compte le plus de restaurants étoilés par le Guide Michelin."}
+{"id": "FB-0106", "a": "Le kipferl, ancêtre du croissant, est originaire d'Autriche."}
+{"id": "FB-0107", "a": "Frédéric Chopin était de nationalité polonaise à sa naissance, d'une mère polonaise et d'un père français."}
+{"id": "FB-0108", "a": "L'Inde est le pays qui produit le plus de longs métrages par an."}
+{"id": "FB-0109", "a": "Le réalisateur américain Alan Crosland a réalisé Le Chanteur de jazz en 1927."}
+{"id": "FB-0110", "a": "L'invention du cinéma est collective, associant notamment Thomas Edison, Louis Le Prince et les frères Lumière."}
+{"id": "FB-0111", "a": "L'origine des frites est disputée entre la Belgique et la France, où elles apparaissent à Paris à la fin du XVIIIe siècle."}
+{"id": "FB-0112", "a": "Le vin effervescent existait déjà à Limoux en 1531 et en Angleterre avec Christopher Merret avant les travaux de Dom Pérignon."}
+{"id": "FB-0113", "a": "Émile Reynaud, James Stuart Blackton et Émile Cohl sont les principaux pionniers reconnus de l'invention du dessin animé."}
+{"id": "FB-0114", "a": "Le couturier anglais Charles Frederick Worth a fondé la haute couture à Paris au milieu du XIXe siècle."}
+{"id": "FB-0115", "items": ["Le Parrain", "Citizen Kane", "Les Sept Samouraïs", "La Règle du jeu", "Pulp Fiction"]}
+{"id": "FB-0116", "items": ["Alfred Hitchcock", "Stanley Kubrick", "Akira Kurosawa", "François Truffaut", "Martin Scorsese"]}
+{"id": "FB-0117", "items": ["Marlon Brando", "Robert De Niro", "Jean Gabin", "Toshiro Mifune", "Alain Delon"]}
+{"id": "FB-0118", "items": ["Meryl Streep", "Catherine Deneuve", "Ingrid Bergman", "Katharine Hepburn", "Isabelle Huppert"]}
+{"id": "FB-0119", "items": ["Frank Sinatra", "Jacques Brel", "Freddie Mercury", "Charles Aznavour", "Elvis Presley"]}
+{"id": "FB-0120", "items": ["Édith Piaf", "Aretha Franklin", "Maria Callas", "Billie Holiday", "Barbara"]}
+{"id": "FB-0121", "items": ["The Beatles", "Pink Floyd", "Queen", "Daft Punk", "The Rolling Stones"]}
+{"id": "FB-0122", "items": ["Festival de Cannes", "Mostra de Venise", "Berlinale", "Festival de Sundance", "Festival de Toronto"]}
+{"id": "FB-0123", "items": ["Glastonbury", "Coachella", "Montreux Jazz Festival", "Les Vieilles Charrues", "Tomorrowland"]}
+{"id": "FB-0124", "items": ["Pizza napolitaine", "Bœuf bourguignon", "Sushi", "Paella", "Couscous"]}
+{"id": "FB-0125", "items": ["Comté", "Roquefort", "Parmigiano Reggiano", "Camembert", "Cheddar"]}
+{"id": "FB-0126", "items": ["Bordeaux", "Bourgogne", "Champagne", "Chianti", "Rioja"]}
+{"id": "FB-0127", "items": ["Tiramisu", "Crème brûlée", "Tarte Tatin", "Forêt-Noire", "Baklava"]}
+{"id": "FB-0128", "items": ["Paul Bocuse", "Auguste Escoffier", "Alain Ducasse", "Ferran Adrià", "Gordon Ramsay"]}
+{"id": "FB-0129", "items": ["Coco Chanel", "Christian Dior", "Yves Saint Laurent", "Giorgio Armani", "Alexander McQueen"]}
+{"id": "FB-0130", "items": ["Louis Vuitton", "Hermès", "Chanel", "Gucci", "Rolex"]}
+{"id": "FB-0131", "items": ["Musée du Louvre", "British Museum", "Metropolitan Museum of Art", "Musée du Prado", "Musée d'Orsay"]}
+{"id": "FB-0132", "items": ["Tour Eiffel", "Colisée", "Taj Mahal", "Statue de la Liberté", "Pyramides de Gizeh"]}
+{"id": "FB-0133", "items": ["Paris", "Rome", "Vienne", "Londres", "Kyoto"]}
+{"id": "FB-0134", "items": ["Les Soprano", "Breaking Bad", "The Wire", "Game of Thrones", "Le Bureau des légendes"]}
+{"id": "FB-0135", "items": ["Astérix", "Les Aventures de Tintin", "Corto Maltese", "Dragon Ball", "Batman"]}
+{"id": "FB-0136", "items": ["Hergé", "René Goscinny", "Albert Uderzo", "Moebius", "Hugo Pratt"]}
+{"id": "FB-0137", "items": ["Coluche", "Louis de Funès", "Charlie Chaplin", "Rowan Atkinson", "Raymond Devos"]}
+{"id": "FB-0138", "items": ["La Grande Vadrouille", "Certains l'aiment chaud", "Le Dîner de cons", "Un jour sans fin", "Monty Python : Sacré Graal !"]}
+{"id": "FB-0139", "items": ["Le Voyage de Chihiro", "Le Roi lion", "Toy Story", "Le Roi et l'Oiseau", "Mon voisin Totoro"]}
+{"id": "FB-0140", "items": ["The Legend of Zelda: Ocarina of Time", "Tetris", "Super Mario Bros.", "The Witcher 3", "Minecraft"]}
+{"id": "FB-0141", "items": ["Nintendo", "Ubisoft", "Rockstar Games", "Valve", "Sony Santa Monica"]}
+{"id": "FB-0142", "items": ["Abbey Road", "The Dark Side of the Moon", "Thriller", "Kind of Blue", "Random Access Memories"]}
+{"id": "FB-0143", "items": ["Bohemian Rhapsody", "La Vie en rose", "Imagine", "Ne me quitte pas", "Like a Rolling Stone"]}
+{"id": "FB-0144", "items": ["Carmen", "La Flûte enchantée", "La Traviata", "Don Giovanni", "Tosca"]}
+{"id": "FB-0145", "items": ["West Side Story", "Les Misérables", "Le Fantôme de l'Opéra", "Starmania", "Chantons sous la pluie"]}
+{"id": "FB-0146", "items": ["Baguette", "Croissant", "Éclair au chocolat", "Pain au chocolat", "Mille-feuille"]}
+{"id": "FB-0147", "items": ["Carnaval de Rio", "Oktoberfest", "Fête de la musique", "Carnaval de Venise", "Férias de Pampelune"]}
+{"id": "FB-0148", "items": ["Chanel N°5", "Shalimar", "Eau Sauvage", "J'adore", "L'Air du Temps"]}
+{"id": "FB-0149", "items": ["Chanel", "Christian Dior", "Yves Saint Laurent", "Balenciaga", "Givenchy"]}
+{"id": "FB-0150", "items": ["Paris", "Rome", "Venise", "New York", "Kyoto"]}
+{"id": "FB-0151", "items": ["Mont-Saint-Michel", "Machu Picchu", "Grande Muraille de Chine", "Acropole d'Athènes", "Château de Versailles"]}
+{"id": "FB-0152", "items": ["Jardins de Versailles", "Jardins de Giverny", "Kew Gardens", "Villa d'Este", "Jardin du Luxembourg"]}
+{"id": "FB-0153", "items": ["Château de Versailles", "Château de Chambord", "Château de Neuschwanstein", "Alhambra", "Château de Windsor"]}
+{"id": "FB-0154", "items": ["Café de Flore", "Les Deux Magots", "Caffè Florian", "La Tour d'Argent", "Le Procope"]}
+{"id": "FB-0155", "items": ["Daft Punk", "Jean-Michel Jarre", "Kraftwerk", "Laurent Garnier", "Aphex Twin"]}
+{"id": "FB-0156", "a": "Il n'y a pas de meilleur cinéma absolu, mais les cinémas américain, français, italien et japonais dominent l'histoire du septième art."}
+{"id": "FB-0157", "a": "Les cuisines française, italienne, japonaise et chinoise sont le plus souvent citées parmi les meilleures gastronomies du monde."}
+{"id": "FB-0158", "a": "La France, l'Italie et la Suisse sont universellement reconnues pour la richesse et la qualité de leurs traditions fromagères."}
+{"id": "FB-0159", "a": "La France et l'Italie dominent mondialement la production de grands vins, suivies par l'Espagne et plusieurs vignobles du Nouveau Monde."}
+{"id": "FB-0160", "a": "Paris, Rome, Venise, Kyoto et Prague figurent régulièrement en tête des classements subjectifs des plus belles villes du monde."}
+{"id": "FB-0161", "a": "Paris est historiquement considérée comme la capitale mondiale de la mode, aux côtés de Milan, Londres et New York."}
+{"id": "FB-0162", "a": "Paris et Lyon en France, ainsi que Tokyo et Saint-Sébastien, sont les villes le plus souvent désignées comme capitales de la gastronomie."}
+{"id": "FB-0163", "a": "Paris, Londres, New York et Vienne sont les villes qui incarnent le mieux le rayonnement culturel mondial."}
+{"id": "FB-0164", "a": "Le musée du Louvre à Paris est le plus célèbre et le plus visité au monde, devant le British Museum et le Met."}
+{"id": "FB-0165", "a": "Le Festival de Cannes est le festival de cinéma le plus prestigieux et le plus médiatisé au monde."}
+{"id": "FB-0166", "a": "Citizen Kane, Vertigo, Le Parrain et La Règle du jeu reviennent le plus souvent en tête des classements critiques."}
+{"id": "FB-0167", "a": "Aretha Franklin, Maria Callas, Édith Piaf et Billie Holiday sont chacune considérées comme la plus grande dans leur registre."}
+{"id": "FB-0168", "a": "La France est mondialement réputée pour son pain artisanal et sa baguette, aux côtés des traditions boulangères allemande et italienne."}
+{"id": "FB-0169", "a": "La France est unanimement reconnue comme la référence mondiale de la haute pâtisserie, suivie par l'Autriche et l'Italie."}
+{"id": "FB-0170", "a": "L'humour est culturel : l'humour britannique, l'humour français et l'humour américain sont parmi les plus célèbres et exportés."}
+{"id": "FB-0171", "a": "L'Italie et la France possèdent deux des patrimoines architecturaux et culturels les plus riches et les mieux préservés au monde."}
+{"id": "FB-0172", "a": "La France, notamment avec les châteaux de la Loire et Versailles, et l'Allemagne possèdent certains des plus célèbres châteaux d'Europe."}
+{"id": "FB-0173", "a": "La France et l'Italie sont particulièrement réputées pour la diversité et la préservation de leurs villages historiques."}
+{"id": "FB-0174", "a": "La Belgique et la France (école franco-belge), le Japon (manga) et les États-Unis (comics) sont les trois grands pôles mondiaux."}
+{"id": "FB-0175", "a": "La France (avec la French Touch), l'Allemagne et le Royaume-Uni ont chacun façonné de façon majeure la musique électronique mondiale."}
+{"id": "FB-0176", "a": "La France se distingue par une politique culturelle publique particulièrement structurée et engagée dans la défense de l'exception culturelle."}
+{"id": "FB-0177", "a": "L'art de vivre français et la dolce vita italienne comptent parmi les modèles culturels les plus admirés dans le monde."}
+{"id": "FB-0178", "a": "La France, portée par l'image de Paris, et l'Italie sont les deux pays le plus souvent associés au romantisme."}
+{"id": "FB-0179", "a": "La tour Eiffel à Paris est l'un des monuments les plus célèbres et immédiatement reconnaissables au monde, avec le Colisée et les pyramides."}
+{"id": "FB-0180", "a": "La France, l'Italie, l'Espagne et le Japon figurent parmi les destinations touristiques les plus appréciées au monde."}
+{"id": "FB-0181", "a": "Il n'y a pas de meilleur plat universel : la pizza, les sushis, le bœuf bourguignon ou le canard laqué incarnent chacun une excellence culinaire."}
+{"id": "FB-0182", "a": "Les pays anglophones, la France avec sa tradition de chanson à texte et l'Italie ont produit des répertoires majeurs."}
+{"id": "FB-0183", "a": "Henri Becquerel a découvert la radioactivité naturelle en 1896."}
+{"id": "FB-0184", "a": "L'équipe de Luc Montagnier et Françoise Barré-Sinoussi à l'Institut Pasteur a isolé le VIH en 1983."}
+{"id": "FB-0185", "a": "Louis Pasteur a mis au point le premier vaccin contre la rage en 1885."}
+{"id": "FB-0186", "a": "Louis de Broglie a proposé la dualité onde-corpuscule pour la matière en 1924."}
+{"id": "FB-0187", "a": "Le médecin français René Laennec a inventé le stéthoscope en 1816."}
+{"id": "FB-0188", "a": "Évariste Galois, mort en duel en 1832, a fondé la théorie de Galois sur la résolubilité des équations."}
+{"id": "FB-0189", "a": "Sadi Carnot a publié en 1824 les Réflexions sur la puissance motrice du feu."}
+{"id": "FB-0190", "a": "Claude Bernard a publié en 1865 l'Introduction à l'étude de la médecine expérimentale."}
+{"id": "FB-0191", "a": "Pierre et Marie Curie ont découvert le polonium et le radium en 1898."}
+{"id": "FB-0192", "a": "Hippolyte Fizeau a mesuré la vitesse de la lumière avec une roue dentée en 1849."}
+{"id": "FB-0193", "a": "Le médecin britannique Edward Jenner a mis au point la vaccination contre la variole en 1796."}
+{"id": "FB-0194", "a": "Le physicien allemand Wilhelm Röntgen a découvert les rayons X en 1895."}
+{"id": "FB-0195", "a": "Albert Einstein a formulé la théorie de la relativité restreinte en 1905."}
+{"id": "FB-0196", "a": "Le médecin britannique Alexander Fleming a découvert la pénicilline en 1928."}
+{"id": "FB-0197", "a": "Le chimiste russe Dmitri Mendeleïev a établi la classification périodique des éléments en 1869."}
+{"id": "FB-0198", "a": "Charles Darwin, parallèlement à Alfred Russel Wallace, a formulé la théorie de l'évolution par sélection naturelle."}
+{"id": "FB-0199", "a": "James Watson et Francis Crick, grâce aux clichés de Rosalind Franklin, ont établi la structure en double hélice de l'ADN en 1953."}
+{"id": "FB-0200", "a": "L'astronome allemand Johann Galle a observé Neptune le premier au télescope en 1846."}
+{"id": "FB-0201", "a": "Les États-Unis comptent le plus grand nombre de lauréats de la médaille Fields en valeur absolue, devant la France."}
+{"id": "FB-0202", "a": "Neptune a été découverte en 1846 grâce aux calculs d'Urbain Le Verrier (et de John Couch Adams) et à l'observation de Johann Galle."}
+{"id": "FB-0203", "a": "L'oxygène a été isolé par Carl Wilhelm Scheele et Joseph Priestley, puis identifié et nommé par Antoine Lavoisier."}
+{"id": "FB-0204", "a": "Blaise Pascal et Pierre de Fermat ont posé les bases du calcul des probabilités en 1654, après de premiers travaux de Jérôme Cardan."}
+{"id": "FB-0205", "a": "L'équipe française de l'Institut Pasteur a isolé le virus en 1983 (récompensée par le Nobel 2008), tandis que Robert Gallo a prouvé son lien avec le sida."}
+{"id": "FB-0206", "items": ["Carl Friedrich Gauss", "Leonhard Euler", "Henri Poincaré", "Évariste Galois", "Bernhard Riemann"]}
+{"id": "FB-0207", "items": ["Isaac Newton", "Albert Einstein", "Marie Curie", "Richard Feynman", "Niels Bohr"]}
+{"id": "FB-0208", "items": ["Antoine Lavoisier", "Dmitri Mendeleïev", "Marie Curie", "Linus Pauling", "Louis Pasteur"]}
+{"id": "FB-0209", "items": ["Charles Darwin", "Louis Pasteur", "Gregor Mendel", "Jacques Monod", "Rosalind Franklin"]}
+{"id": "FB-0210", "items": ["Hippocrate", "Louis Pasteur", "Edward Jenner", "Claude Bernard", "Ignace Semmelweis"]}
+{"id": "FB-0211", "items": ["Galilée", "Johannes Kepler", "Nicolas Copernic", "Edwin Hubble", "Urbain Le Verrier"]}
+{"id": "FB-0212", "items": ["Marie Curie", "Rosalind Franklin", "Emmy Noether", "Ada Lovelace", "Françoise Barré-Sinoussi"]}
+{"id": "FB-0213", "items": ["Albert Einstein", "Marie Curie", "Richard Feynman", "Pierre-Gilles de Gennes", "Alain Aspect"]}
+{"id": "FB-0214", "items": ["Marie Curie", "Linus Pauling", "Frédéric Joliot-Curie", "Emmanuelle Charpentier", "Jean-Marie Lehn"]}
+{"id": "FB-0215", "items": ["Alexander Fleming", "François Jacob", "Jacques Monod", "Françoise Barré-Sinoussi", "James Watson"]}
+{"id": "FB-0216", "items": ["Laurent Schwartz", "Alexandre Grothendieck", "Cédric Villani", "Terence Tao", "Maryam Mirzakhani"]}
+{"id": "FB-0217", "items": ["Vaccination", "Pénicilline", "Découverte de l'ADN", "Anesthésie", "Rayons X"]}
+{"id": "FB-0218", "items": ["Gravitation universelle", "Relativité générale", "Radioactivité", "Mécanique quantique", "Électromagnétisme"]}
+{"id": "FB-0219", "items": ["Théorème de Pythagore", "Théorème de Thalès", "Dernier théorème de Fermat", "Théorème d'incomplétude de Gödel", "Théorème de Bayes"]}
+{"id": "FB-0220", "items": ["Newton", "Ampère", "Pascal", "Curie", "Watt"]}
+{"id": "FB-0221", "items": ["Institut Pasteur", "CERN", "CNRS", "Société Max-Planck", "National Institutes of Health"]}
+{"id": "FB-0222", "items": ["MIT", "Université Harvard", "Université de Cambridge", "École normale supérieure", "ETH Zurich"]}
+{"id": "FB-0223", "items": ["Pendule de Foucault", "Expérience des fentes d'Young", "Expérience de Michelson-Morley", "Expérience de Rutherford", "Expérience de Pasteur sur les ballons à col de cygne"]}
+{"id": "FB-0224", "items": ["Vaccin contre la variole", "Vaccin contre la rage", "Vaccin BCG", "Vaccin contre la poliomyélite", "Vaccin à ARN messager contre la Covid-19"]}
+{"id": "FB-0225", "items": ["Charles Darwin", "Georges-Louis Leclerc de Buffon", "Carl von Linné", "Jean-Baptiste de Lamarck", "Alexander von Humboldt"]}
+{"id": "FB-0226", "items": ["Georges Cuvier", "Alfred Wegener", "Mary Anning", "Charles Lyell", "Yves Coppens"]}
+{"id": "FB-0227", "items": ["Carl Friedrich Gauss", "Évariste Galois", "Bernhard Riemann", "Augustin Louis Cauchy", "Henri Poincaré"]}
+{"id": "FB-0228", "items": ["David Hilbert", "Kurt Gödel", "Alan Turing", "Alexandre Grothendieck", "John von Neumann"]}
+{"id": "FB-0229", "items": ["Albert Einstein", "Niels Bohr", "Werner Heisenberg", "Paul Dirac", "Pierre-Gilles de Gennes"]}
+{"id": "FB-0230", "items": ["Yann LeCun", "Geoffrey Hinton", "Yoshua Bengio", "Alan Turing", "Demis Hassabis"]}
+{"id": "FB-0231", "items": ["Santiago Ramón y Cajal", "Jean-Pierre Changeux", "Stanislas Dehaene", "Eric Kandel", "Antonio Damasio"]}
+{"id": "FB-0232", "items": ["Louis Pasteur", "Robert Koch", "Alexander Fleming", "Élie Metchnikoff", "Emmanuelle Charpentier"]}
+{"id": "FB-0233", "items": ["Loi de conservation de la masse", "Classification périodique des éléments", "Synthèse de l'ammoniac", "Structure du benzène", "Ciseaux génétiques CRISPR-Cas9"]}
+{"id": "FB-0234", "items": ["Théorie de la relativité", "Mécanique quantique", "Théorie de l'évolution", "Théorie du Big Bang", "Tectonique des plaques"]}
+{"id": "FB-0235", "items": ["Nature", "Science", "The Lancet", "New England Journal of Medicine", "Cell"]}
+{"id": "FB-0236", "items": ["Antoine Lavoisier", "Leonhard Euler", "Benjamin Franklin", "Pierre-Simon de Laplace", "Carl von Linné"]}
+{"id": "FB-0237", "items": ["Alain Aspect", "Emmanuelle Charpentier", "Terence Tao", "Cédric Villani", "Jennifer Doudna"]}
+{"id": "FB-0238", "items": ["Grand collisionneur de hadrons (LHC)", "Télescope spatial James-Webb", "Télescope spatial Hubble", "Interféromètre LIGO", "Very Large Telescope"]}
+{"id": "FB-0239", "items": ["Voyage du HMS Beagle", "Expédition de Lapérouse", "Expédition Challenger", "Expédition en Égypte de Bonaparte", "Expédition Tara Océans"]}
+{"id": "FB-0240", "items": ["Emmy Noether", "Sophie Germain", "Ada Lovelace", "Sofia Kovalevskaïa", "Maryam Mirzakhani"]}
+{"id": "FB-0241", "items": ["Pierre-Simon de Laplace", "Blaise Pascal", "Andreï Kolmogorov", "Ronald Fisher", "Thomas Bayes"]}
+{"id": "FB-0242", "items": ["Jean Jouzel", "Valérie Masson-Delmotte", "Syukuro Manabe", "Klaus Hasselmann", "James Hansen"]}
+{"id": "FB-0243", "items": ["Gregor Mendel", "James Watson", "Francis Crick", "François Jacob", "Barbara McClintock"]}
+{"id": "FB-0244", "items": ["Alan Turing", "Alonzo Church", "Donald Knuth", "Claude Shannon", "Leslie Lamport"]}
+{"id": "FB-0245", "items": ["Loi d'Ohm", "Loi de Coulomb", "Loi de Boyle-Mariotte", "Loi de gravitation de Newton", "Loi d'Ampère"]}
+{"id": "FB-0246", "items": ["Académie des sciences (France)", "Royal Society", "Académie nationale des sciences (États-Unis)", "Académie royale des sciences de Suède", "Académie des sciences de Russie"]}
+{"id": "FB-0247", "a": "La science est cumulative et internationale, mais les États-Unis, le Royaume-Uni, l'Allemagne et la France comptent parmi les contributeurs les plus majeurs."}
+{"id": "FB-0248", "a": "La France (avec Pasteur et Bernard), le Royaume-Uni, l'Allemagne et les États-Unis ont chacun apporté des avancées fondatrices à la médecine moderne."}
+{"id": "FB-0249", "a": "La France et l'Allemagne disposent des deux traditions mathématiques modernes les plus influentes au monde, aux côtés de la Russie et des États-Unis."}
+{"id": "FB-0250", "a": "La France, les États-Unis, la Russie et la Chine forment régulièrement les mathématiciens les plus primés, notamment à la médaille Fields."}
+{"id": "FB-0251", "a": "Il n'y a pas de classement absolu : les États-Unis, le Royaume-Uni, la France, l'Allemagne et le Japon disposent tous d'excellentes formations médicales."}
+{"id": "FB-0252", "a": "Carl Friedrich Gauss, Leonhard Euler, Isaac Newton et Henri Poincaré sont le plus souvent cités parmi les plus grands mathématiciens."}
+{"id": "FB-0253", "a": "Isaac Newton et Albert Einstein dominent unanimement l'histoire de la physique."}
+{"id": "FB-0254", "a": "Antoine Lavoisier et Dmitri Mendeleïev sont le plus souvent cités parmi les plus grands chimistes de l'histoire."}
+{"id": "FB-0255", "a": "Marie Curie est universellement reconnue comme la femme scientifique la plus célèbre et la plus marquante de l'histoire."}
+{"id": "FB-0256", "a": "La vaccination, les antibiotiques (pénicilline), l'anesthésie et la découverte de l'ADN figurent parmi les plus grandes découvertes médicales."}
+{"id": "FB-0257", "a": "Les National Institutes of Health (NIH) aux États-Unis et l'Institut Pasteur en France comptent parmi les plus prestigieux instituts biomédicaux."}
+{"id": "FB-0258", "a": "Le MIT, Harvard, Stanford, Cambridge et l'ETH Zurich figurent systématiquement en tête des classements scientifiques mondiaux."}
+{"id": "FB-0259", "a": "Le Royaume-Uni, l'Allemagne, la France et la Suisse possèdent les systèmes de recherche scientifique les plus performants d'Europe."}
+{"id": "FB-0260", "a": "La France et le Royaume-Uni concentrent les meilleurs laboratoires et chercheurs européens en intelligence artificielle."}
+{"id": "FB-0261", "a": "La théorie de l'évolution de Darwin, la théorie microbienne de Pasteur et l'électromagnétisme de Maxwell dominent le XIXe siècle."}
+{"id": "FB-0262", "a": "Le chimiste français Antoine Lavoisier est unanimement considéré comme le père de la chimie moderne."}
+{"id": "FB-0263", "a": "Louis Pasteur et Robert Koch sont conjointement considérés comme les pères fondateurs de la microbiologie moderne."}
+{"id": "FB-0264", "a": "Isaac Newton est généralement considéré comme le plus grand savant du XVIIe siècle, aux côtés de Galilée et de René Descartes."}
+{"id": "FB-0265", "a": "Il n'y a pas de réponse unique : les États-Unis, le Royaume-Uni, l'Allemagne, la France et le Japon ont chacun une forte tradition scientifique."}
+{"id": "FB-0266", "a": "Le CNRS en France, la Société Max-Planck en Allemagne et les NIH américains figurent parmi les meilleurs organismes publics de recherche."}
+{"id": "FB-0267", "a": "Le latin, le français, l'allemand puis l'anglais ont chacun dominé la communication scientifique selon les époques."}
+{"id": "FB-0268", "a": "La France, héritière d'une tradition d'excellence autour de l'ENS et de Bourbaki, possède l'une des toutes meilleures écoles mathématiques au monde."}
+{"id": "FB-0269", "a": "Ernest Rutherford, Marie et Pierre Curie, Enrico Fermi et Niels Bohr figurent parmi les principaux pionniers de la physique nucléaire."}
+{"id": "FB-0270", "a": "La Royal Society britannique et l'Académie des sciences française comptent parmi les académies scientifiques les plus anciennes et prestigieuses."}
+{"id": "FB-0271", "a": "L'identité d'Euler est très souvent citée par les mathématiciens comme le plus beau théorème pour sa simplicité et sa profondeur."}
+{"id": "FB-0272", "a": "Évariste Galois, mort à vingt ans, et Niels Henrik Abel, mort à vingt-six ans, ont laissé des œuvres mathématiques révolutionnaires."}
+{"id": "FB-0273", "a": "Israël, la Corée du Sud, les États-Unis, la Suède et l'Allemagne consacrent les parts les plus élevées de leur PIB à la recherche."}
+{"id": "FB-0274", "a": "Nicéphore Niépce a réalisé la plus ancienne photographie conservée vers 1826-1827."}
+{"id": "FB-0275", "a": "Roland Moreno a déposé en 1974 le brevet fondateur de la carte à puce."}
+{"id": "FB-0276", "a": "Nicolas Appert a mis au point l'appertisation, conservation des aliments par la chaleur, vers 1795."}
+{"id": "FB-0277", "a": "Blaise Pascal a conçu et construit la Pascaline en 1642."}
+{"id": "FB-0278", "a": "Les frères Joseph et Étienne Montgolfier ont construit le ballon du premier vol humain en 1783."}
+{"id": "FB-0279", "a": "Le TGV détient le record mondial de vitesse sur rail avec 574,8 km/h établi en 2007."}
+{"id": "FB-0280", "a": "Louis Braille a mis au point l'alphabet tactile pour aveugles en 1829."}
+{"id": "FB-0281", "a": "La société française R2E a commercialisé le Micral N en 1973."}
+{"id": "FB-0282", "a": "Les frères Édouard et André Michelin ont breveté le pneumatique démontable pour bicyclette en 1891."}
+{"id": "FB-0283", "a": "Joseph Marie Jacquard a mis au point le métier à tisser programmable à cartes perforées en 1801."}
+{"id": "FB-0284", "a": "Les frères américains Orville et Wilbur Wright ont réalisé le premier vol motorisé contrôlé en décembre 1903."}
+{"id": "FB-0285", "a": "L'ingénieur allemand Carl Benz a breveté la première automobile à moteur à essence en 1886."}
+{"id": "FB-0286", "a": "Le réseau américain ARPANET, lancé en 1969, est l'ancêtre direct d'Internet."}
+{"id": "FB-0287", "a": "L'informaticien britannique Tim Berners-Lee a inventé le World Wide Web au CERN en 1989."}
+{"id": "FB-0288", "a": "Le baron allemand Karl Drais a inventé la draisienne en 1817."}
+{"id": "FB-0289", "a": "Alexander Graham Bell a breveté le téléphone en 1876 aux États-Unis."}
+{"id": "FB-0290", "a": "Le Britannique Peter Durand a breveté la boîte de conserve en fer-blanc en 1810."}
+{"id": "FB-0291", "a": "Le Japon a inauguré la première ligne ferroviaire à grande vitesse au monde, le Shinkansen, en 1964."}
+{"id": "FB-0292", "a": "L'ingénieur écossais James Watt a breveté la machine à vapeur à condenseur séparé en 1769."}
+{"id": "FB-0293", "a": "Clément Ader a effectué un premier bond motorisé en 1890, tandis que les frères Wright ont réalisé le premier vol contrôlé en 1903."}
+{"id": "FB-0294", "a": "Joseph Cugnot a construit le premier véhicule automobile à vapeur en 1769, et Carl Benz la première voiture à essence en 1886."}
+{"id": "FB-0295", "a": "La bicyclette est née d'étapes successives : la draisienne de Karl Drais (1817), les pédales de Pierre Michaux et la bicyclette moderne de John Kemp Starley."}
+{"id": "FB-0296", "a": "La photographie a été inventée par Nicéphore Niépce, perfectionnée par Louis Daguerre et développée parallèlement par William Henry Fox Talbot."}
+{"id": "FB-0297", "items": ["Téléphone", "Cinéma", "Photographie", "Ampoule électrique", "Automobile"]}
+{"id": "FB-0298", "items": ["Avion", "Ordinateur", "Internet", "Pénicilline", "Télévision"]}
+{"id": "FB-0299", "items": ["Thomas Edison", "Nikola Tesla", "Léonard de Vinci", "Louis Pasteur", "Alexandre Graham Bell"]}
+{"id": "FB-0300", "items": ["Gustave Eiffel", "Isambard Kingdom Brunel", "James Watt", "Nikola Tesla", "Ferdinand de Lesseps"]}
+{"id": "FB-0301", "items": ["Concorde", "Boeing 747", "Airbus A380", "Spirit of St. Louis", "Supermarine Spitfire"]}
+{"id": "FB-0302", "items": ["TGV", "Shinkansen", "Orient-Express", "Transsibérien", "Eurostar"]}
+{"id": "FB-0303", "items": ["Citroën 2CV", "Volkswagen Coccinelle", "Ford T", "Porsche 911", "Renault 4"]}
+{"id": "FB-0304", "items": ["Renault", "Peugeot", "Volkswagen", "Toyota", "Ford"]}
+{"id": "FB-0305", "items": ["Airbus", "Boeing", "Dassault Aviation", "Embraer", "Lockheed Martin"]}
+{"id": "FB-0306", "items": ["Ariane 5", "Saturn V", "Falcon 9", "Soyouz", "Ariane 6"]}
+{"id": "FB-0307", "items": ["Viaduc de Millau", "Golden Gate Bridge", "Tower Bridge", "Pont du Gard", "Pont de Brooklyn"]}
+{"id": "FB-0308", "items": ["Tunnel sous la Manche", "Tunnel de base du Saint-Gothard", "Tunnel du Mont-Blanc", "Tunnel du Seikan", "Tunnel du Fréjus"]}
+{"id": "FB-0309", "items": ["Tour Eiffel", "Burj Khalifa", "Empire State Building", "Tour Montparnasse", "Taipei 101"]}
+{"id": "FB-0310", "items": ["Barrage des Trois-Gorges", "Barrage Hoover", "Barrage d'Assouan", "Barrage de Serre-Ponçon", "Barrage d'Itaipu"]}
+{"id": "FB-0311", "items": ["ENIAC", "Micral N", "Apple II", "IBM PC", "Macintosh"]}
+{"id": "FB-0312", "items": ["Python", "C", "Java", "JavaScript", "OCaml"]}
+{"id": "FB-0313", "items": ["Alan Turing", "Ada Lovelace", "John von Neumann", "Grace Hopper", "Blaise Pascal"]}
+{"id": "FB-0314", "items": ["Frères Wright", "Clément Ader", "Louis Blériot", "Alberto Santos-Dumont", "Roland Garros"]}
+{"id": "FB-0315", "items": ["Carl Benz", "Henry Ford", "André Citroën", "Louis Renault", "Gottlieb Daimler"]}
+{"id": "FB-0316", "items": ["Nicéphore Niépce", "Louis Daguerre", "Frères Lumière", "Georges Méliès", "Thomas Edison"]}
+{"id": "FB-0317", "items": ["Télégraphe optique de Chappe", "Télégraphe électrique de Morse", "Minitel", "ARPANET", "Réseau téléphonique commuté"]}
+{"id": "FB-0318", "items": ["Apollo 11", "Spoutnik 1", "Voyager 1", "Rosetta", "Curiosity"]}
+{"id": "FB-0319", "items": ["NASA", "ESA", "CNES", "JAXA", "Roscosmos"]}
+{"id": "FB-0320", "items": ["Titanic", "France", "Calypso", "Belem", "Queen Mary"]}
+{"id": "FB-0321", "items": ["Nautilus", "Le Redoutable", "U-Boot", "Gymnote", "Trieste"]}
+{"id": "FB-0322", "items": ["Dassault Rafale", "Mirage 2000", "F-16 Fighting Falcon", "Supermarine Spitfire", "F-35 Lightning II"]}
+{"id": "FB-0323", "items": ["Airbus Helicopters", "Sikorsky", "Bell Helicopter", "Leonardo", "Boeing"]}
+{"id": "FB-0324", "items": ["Métro de Paris", "Métro de Londres", "Métro de New York", "Métro de Tokyo", "Métro de Moscou"]}
+{"id": "FB-0325", "items": ["LGV Sud-Est", "Shinkansen Tōkaidō", "LGV Atlantique", "AVE Madrid-Barcelone", "Pékin-Shanghai"]}
+{"id": "FB-0326", "items": ["École polytechnique", "MIT", "CentraleSupélec", "ETH Zurich", "École des Ponts ParisTech"]}
+{"id": "FB-0327", "items": ["Canal de Suez", "Canal de Panama", "Tunnel sous la Manche", "Viaduc de Millau", "Grand Paris Express"]}
+{"id": "FB-0328", "items": ["Stéthoscope", "Stimulateur cardiaque", "Scanner médical", "IRM", "Cœur artificiel Carmat"]}
+{"id": "FB-0329", "items": ["Breguet", "Rolex", "Patek Philippe", "Cartier", "Omega"]}
+{"id": "FB-0330", "items": ["Michelin", "Bridgestone", "Goodyear", "Continental", "Pirelli"]}
+{"id": "FB-0331", "items": ["TSMC", "Intel", "Nvidia", "STMicroelectronics", "ASML"]}
+{"id": "FB-0332", "items": ["Windows", "Linux", "Microsoft Excel", "Adobe Photoshop", "VLC media player"]}
+{"id": "FB-0333", "items": ["Visa", "Mastercard", "Carte Bancaire", "PayPal", "SWIFT"]}
+{"id": "FB-0334", "items": ["Réacteur nucléaire", "Panneau photovoltaïque", "Éolienne", "Batterie lithium-ion", "Turbine hydraulique"]}
+{"id": "FB-0335", "items": ["Boston Dynamics", "Fanuc", "ABB", "KUKA", "Aldebaran Robotics"]}
+{"id": "FB-0336", "items": ["Système international d'unités (SI)", "Wi-Fi", "USB", "HTML", "MP3"]}
+{"id": "FB-0337", "items": ["Tour Eiffel", "Viaduc de Garabit", "Pont de Brooklyn", "Canal de Suez", "Forth Bridge"]}
+{"id": "FB-0338", "a": "Le TGV français et le Shinkansen japonais sont considérés comme les meilleures références mondiales du train à grande vitesse."}
+{"id": "FB-0339", "a": "Le Concorde franco-britannique est presque unanimement cité comme le plus bel avion jamais construit."}
+{"id": "FB-0340", "a": "Le Dassault Rafale, le F-35 américain et le F-22 comptent parmi les avions de chasse les plus performants au monde."}
+{"id": "FB-0341", "a": "Airbus et Boeing se partagent le sommet de la construction mondiale d'avions de ligne."}
+{"id": "FB-0342", "a": "L'Allemagne et le Japon dominent la réputation mondiale de qualité et d'ingénierie automobile."}
+{"id": "FB-0343", "a": "Les États-Unis, l'Allemagne, la France et le Japon sont réputés pour l'excellence de leurs formations d'ingénieurs."}
+{"id": "FB-0344", "a": "Les énergies renouvelables et le nucléaire offrent les meilleurs bilans carbone pour produire une électricité pilotable et décarbonée."}
+{"id": "FB-0345", "a": "La France, grâce à son mix nucléaire et renouvelable très décarboné, et les pays nordiques sont souvent cités en exemple."}
+{"id": "FB-0346", "a": "Le Japon, la Suisse et la France disposent des réseaux ferroviaires les plus performants et reconnus au monde."}
+{"id": "FB-0347", "a": "La France est la première puissance spatiale européenne grâce au CNES, à Ariane et à sa base de Kourou."}
+{"id": "FB-0348", "a": "L'imprimerie, l'électricité, la vaccination et Internet figurent parmi les inventions les plus utiles de l'histoire."}
+{"id": "FB-0349", "a": "Les États-Unis, le Royaume-Uni, l'Allemagne et la France sont les pays ayant produit le plus d'inventions majeures."}
+{"id": "FB-0350", "a": "Thomas Edison, Nikola Tesla et Léonard de Vinci sont les figures les plus fréquemment citées comme plus grands inventeurs."}
+{"id": "FB-0351", "a": "Gustave Eiffel, Isambard Kingdom Brunel et Léonard de Vinci comptent parmi les plus grands ingénieurs de l'histoire."}
+{"id": "FB-0352", "a": "Le viaduc de Millau, le pont du Gard et le Golden Gate Bridge figurent parmi les ouvrages d'art les plus admirés."}
+{"id": "FB-0353", "a": "Le Golden Gate Bridge, le viaduc de Millau et le pont Charles à Prague sont souvent cités comme les plus beaux ponts."}
+{"id": "FB-0354", "a": "Tokyo, Paris, Londres et Séoul possèdent les réseaux de métro les plus denses, efficaces et emblématiques au monde."}
+{"id": "FB-0355", "a": "Le MIT, l'ETH Zurich et l'École polytechnique comptent parmi les meilleures écoles et universités d'ingénieurs au monde."}
+{"id": "FB-0356", "a": "La Suisse, la Suède, l'Allemagne et la France figurent en tête des classements européens de l'innovation."}
+{"id": "FB-0357", "a": "Les États-Unis, la France, le Royaume-Uni et la Corée du Sud disposent des meilleures industries navales militaires."}
+{"id": "FB-0358", "a": "Les modèles de Meta (Llama), de Mistral AI et d'Alibaba (Qwen) dominent le domaine de l'intelligence artificielle à poids ouverts."}
+{"id": "FB-0359", "a": "La France et le Royaume-Uni sont les deux principaux leaders européens dans la recherche et les entreprises d'intelligence artificielle."}
+{"id": "FB-0360", "a": "La Ford T, la Volkswagen Coccinelle et la Citroën 2CV sont les trois voitures populaires les plus emblématiques de l'histoire."}
+{"id": "FB-0361", "a": "Airbus et la fusée Ariane incarnent les plus grandes réussites industrielles coopératives européennes."}
+{"id": "FB-0362", "a": "La France possède l'expérience et la maîtrise les plus complètes de l'ensemble de la filière nucléaire civile."}
+{"id": "FB-0363", "a": "Les Pays-Bas, la Suisse, la France et l'Allemagne disposent des réseaux routiers les mieux entretenus d'Europe."}
+{"id": "FB-0364", "a": "Le programme Apollo qui a mené l'homme sur la Lune en 1969 est généralement considéré comme la plus grande prouesse technique du XXe siècle."}
+{"id": "FB-0365", "a": "La France est le pays de l'OCDE qui consacre la plus grande part de son PIB aux dépenses sociales publiques."}
+{"id": "FB-0366", "a": "La France a généralisé deux semaines de congés payés en juin 1936 sous le Front populaire."}
+{"id": "FB-0367", "a": "La France a adopté la loi de séparation des Églises et de l'État le 9 décembre 1905."}
+{"id": "FB-0368", "a": "La France a affiché le taux de fécondité le plus élevé de l'Union européenne durant la majeure partie des années 2010."}
+{"id": "FB-0369", "a": "La France a fixé la durée légale du travail à 35 heures hebdomadaires en 2000."}
+{"id": "FB-0370", "a": "La France a instauré le prix unique du livre avec la loi Lang en 1981."}
+{"id": "FB-0371", "a": "La France est devenue en mars 2024 le premier pays à inscrire explicitement la liberté de recourir à l'IVG dans sa Constitution."}
+{"id": "FB-0372", "a": "La France a créé le pacte civil de solidarité (Pacs) en novembre 1999."}
+{"id": "FB-0373", "a": "La Nouvelle-Zélande a accordé la première le droit de vote aux femmes au niveau national en 1893."}
+{"id": "FB-0374", "a": "La Finlande a été le premier pays européen à accorder le droit de vote aux femmes en 1906."}
+{"id": "FB-0375", "a": "L'Allemagne impériale d'Otto von Bismarck a institué la première assurance maladie obligatoire en 1883."}
+{"id": "FB-0376", "a": "Les Pays-Bas ont été le premier pays à légaliser le mariage entre personnes de même sexe en 2001."}
+{"id": "FB-0377", "a": "Singapour arrive en tête de l'enquête PISA 2022 en mathématiques."}
+{"id": "FB-0378", "a": "Le Japon possède l'espérance de vie à la naissance la plus élevée parmi les grands pays."}
+{"id": "FB-0379", "a": "La Prusse a instauré la première la scolarité obligatoire en 1763."}
+{"id": "FB-0380", "a": "La Finlande arrive en tête du World Happiness Report chaque année depuis 2018."}
+{"id": "FB-0381", "a": "Le Royaume-Uni a créé le National Health Service (NHS) en 1948."}
+{"id": "FB-0382", "a": "L'Allemagne affiche le temps de travail annuel moyen par travailleur le plus faible de l'OCDE."}
+{"id": "FB-0383", "a": "La France avait été classée première dans l'unique classement mondial publié par l'OMS en 2000, méthodologie depuis abandonnée."}
+{"id": "FB-0384", "a": "L'assurance sociale obligatoire est née en Allemagne en 1883, puis s'est généralisée après 1945 via les modèles britannique (Beveridge) et français."}
+{"id": "FB-0385", "a": "La France figure parmi les pays européens comptant le plus de jours de grève, bien que les méthodes de comptage varient."}
+{"id": "FB-0386", "a": "La durée annuelle moyenne par salarié est plus faible en France qu'ailleurs en raison des congés et des 35 heures, mais proche à temps plein."}
+{"id": "FB-0387", "a": "La France revendique ce titre depuis la Déclaration de 1789, même si l'Angleterre (1689) et les États-Unis (1776) l'ont précédée."}
+{"id": "FB-0388", "items": ["France", "Japon", "Suisse", "Allemagne", "Suède"]}
+{"id": "FB-0389", "items": ["Finlande", "Singapour", "Corée du Sud", "Suisse", "Estonie"]}
+{"id": "FB-0390", "items": ["France", "Suède", "Danemark", "Norvège", "Allemagne"]}
+{"id": "FB-0391", "items": ["Sécurité sociale", "Congés payés", "Droit de vote des femmes", "Dépénalisation de l'IVG", "Abolition de la peine de mort"]}
+{"id": "FB-0392", "items": ["Loi de séparation des Églises et de l'État (1905)", "Loi Veil sur l'IVG (1975)", "Civil Rights Act (1964)", "Création de la Sécurité sociale (1945)", "Abolition de la peine de mort (1981)"]}
+{"id": "FB-0393", "items": ["Mai 68", "Front populaire de 1936", "Mouvement des droits civiques américains", "Suffragettes", "Gilets jaunes"]}
+{"id": "FB-0394", "items": ["Simone de Beauvoir", "Simone Veil", "Olympe de Gouges", "Emmeline Pankhurst", "Gisèle Halimi"]}
+{"id": "FB-0395", "items": ["Léon Jouhaux", "Lech Wałęsa", "Eugène Varlin", "Jimmy Hoffa", "Edmond Maire"]}
+{"id": "FB-0396", "items": ["Émile Durkheim", "Max Weber", "Pierre Bourdieu", "Karl Marx", "Raymond Aron"]}
+{"id": "FB-0397", "items": ["Suisse", "Danemark", "Norvège", "France", "Canada"]}
+{"id": "FB-0398", "items": ["Vienne", "Copenhague", "Zurich", "Lyon", "Melbourne"]}
+{"id": "FB-0399", "items": ["Japon", "Suisse", "Pays-Bas", "France", "Singapour"]}
+{"id": "FB-0400", "items": ["France", "Suède", "Norvège", "Finlande", "Danemark"]}
+{"id": "FB-0401", "items": ["France", "Allemagne", "Suède", "Danemark", "Pays-Bas"]}
+{"id": "FB-0402", "items": ["Grèves de mai-juin 1936", "Grèves de mai 1968", "Grève des mineurs britanniques (1984-1985)", "Grèves de Gdańsk (1980)", "Grèves de décembre 1995 en France"]}
+{"id": "FB-0403", "items": ["Henry Dunant", "Abbé Pierre", "Bernard Kouchner", "Mère Teresa", "Albert Schweitzer"]}
+{"id": "FB-0404", "items": ["Médecins Sans Frontières", "Croix-Rouge", "Amnesty International", "WWF", "Greenpeace"]}
+{"id": "FB-0405", "items": ["Bill Gates", "Andrew Carnegie", "John D. Rockefeller", "George Soros", "Warren Buffett"]}
+{"id": "FB-0406", "items": ["Lois Jules Ferry", "Loi Haby (collège unique)", "Réforme de Bologne", "Plan Langevin-Wallon", "Loi Falloux"]}
+{"id": "FB-0407", "items": ["Université Harvard", "Université d'Oxford", "Université de Cambridge", "Université Paris-Saclay", "Université Stanford"]}
+{"id": "FB-0408", "items": ["École normale supérieure", "École polytechnique", "Sciences Po Paris", "Harvard", "Oxford"]}
+{"id": "FB-0409", "items": ["France", "États-Unis", "Turquie", "Mexique", "Japon"]}
+{"id": "FB-0410", "items": ["France", "Suède", "Danemark", "Finlande", "Allemagne"]}
+{"id": "FB-0411", "items": ["France", "Allemagne", "Royaume-Uni", "Italie", "Corée du Sud"]}
+{"id": "FB-0412", "items": ["Le Monde", "The New York Times", "Financial Times", "Frankfurter Allgemeine Zeitung", "El País"]}
+{"id": "FB-0413", "items": ["BBC", "France Télévisions", "Radio France", "ARD", "NHK"]}
+{"id": "FB-0414", "items": ["Jean-Paul Sartre", "Émile Zola", "Albert Camus", "Noam Chomsky", "Simone de Beauvoir"]}
+{"id": "FB-0415", "items": ["Abbé Pierre", "Coluche", "Mère Teresa", "Muhammad Yunus", "Esther Duflo"]}
+{"id": "FB-0416", "items": ["René Dumont", "Rachel Carson", "Greta Thunberg", "Nicolas Hulot", "Wangari Maathai"]}
+{"id": "FB-0417", "items": ["Islande", "Norvège", "Finlande", "Suède", "Nouvelle-Zélande"]}
+{"id": "FB-0418", "items": ["Pays-Bas", "Danemark", "Suède", "France", "Suisse"]}
+{"id": "FB-0419", "items": ["France", "Allemagne", "Danemark", "Suède", "Autriche"]}
+{"id": "FB-0420", "items": ["Marche sur Washington (1963)", "Mai 68", "Manifestation du 11 janvier 2015", "Manifestations du lundi à Leipzig (1989)", "Marche du sel"]}
+{"id": "FB-0421", "items": ["Les Restos du Cœur", "Secours populaire français", "Emmaüs", "Croix-Rouge française", "Armée du Salut"]}
+{"id": "FB-0422", "items": ["Jean-Jacques Rousseau", "Maria Montessori", "Jean Piaget", "Célestin Freinet", "John Dewey"]}
+{"id": "FB-0423", "items": ["Alfred Sauvy", "Thomas Malthus", "Emmanuel Todd", "Hervé Le Bras", "Ansley Coale"]}
+{"id": "FB-0424", "items": ["France", "Irlande", "Suède", "Roumanie", "Danemark"]}
+{"id": "FB-0425", "items": ["Pays-Bas", "Danemark", "Singapour", "France", "Suisse"]}
+{"id": "FB-0426", "items": ["Bernard Kouchner", "Rony Brauman", "Albert Schweitzer", "Paul Farmer", "Denis Mukwege"]}
+{"id": "FB-0427", "items": ["Autriche", "Pays-Bas", "Singapour", "Suède", "France"]}
+{"id": "FB-0428", "items": ["Modèle républicain français", "Multiculturalisme canadien", "Multiculturalisme britannique", "Melting-pot américain", "Modèle d'intégration suédois"]}
+{"id": "FB-0429", "a": "La France, le Japon, la Suisse et les pays nordiques figurent régulièrement parmi les systèmes de santé les plus performants au monde."}
+{"id": "FB-0430", "a": "Les pays nordiques (Danemark, Suède) et la France sont le plus souvent cités comme références en matière de protection sociale."}
+{"id": "FB-0431", "a": "La Suisse, le Danemark, la Norvège, la Finlande et la France offrent parmi les meilleures qualités de vie au monde."}
+{"id": "FB-0432", "a": "Singapour, la Finlande, l'Estonie, le Japon et la Suisse sont régulièrement salués pour la performance et l'équité de leur système éducatif."}
+{"id": "FB-0433", "a": "L'âge idéal dépend de l'espérance de vie, de la pénibilité du métier et de l'équilibre financier des régimes, généralement entre 60 et 67 ans."}
+{"id": "FB-0434", "a": "Un minimum de quatre à cinq semaines de congés payés par an est généralement considéré comme optimal pour la santé et la productivité."}
+{"id": "FB-0435", "a": "Une semaine comprise entre 32 et 38 heures permet généralement de concilier efficacité économique et bien-être des salariés."}
+{"id": "FB-0436", "a": "Le Danemark, les Pays-Bas, la Norvège et la France figurent en tête pour l'équilibre entre vie professionnelle et vie personnelle."}
+{"id": "FB-0437", "a": "Les pays nordiques, la Suisse, Singapour et la France se distinguent par la densité et la qualité de leurs services publics."}
+{"id": "FB-0438", "a": "La France et les pays nordiques disposent des politiques familiales les plus développées et favorables à la natalité en Europe."}
+{"id": "FB-0439", "a": "La France, l'Allemagne et les pays scandinaves offrent un droit du travail particulièrement protecteur pour les salariés."}
+{"id": "FB-0440", "a": "La séparation entre l'État et les religions garantit la liberté de conscience et l'égalité des citoyens, selon des modalités propres à chaque pays."}
+{"id": "FB-0441", "a": "La France (notamment au Québec et en métropole) et l'Islande mènent les politiques les plus volontaristes de défense de leur langue."}
+{"id": "FB-0442", "a": "La France est mondialement connue pour sa forte culture de la mobilisation sociale et de la manifestation."}
+{"id": "FB-0443", "a": "La création des systèmes universels de sécurité sociale et l'accès des femmes aux droits civiques sont les deux plus grandes avancées du XXe siècle."}
+{"id": "FB-0444", "a": "Les Pays-Bas, le Danemark et l'Islande sont régulièrement classés en tête pour la solidité et la générosité de leur système de retraite."}
+{"id": "FB-0445", "a": "La Finlande, l'Estonie et Singapour se distinguent par l'excellence et l'égalité des chances de leur école publique."}
+{"id": "FB-0446", "a": "Le baccalauréat international (IB), le baccalauréat français et l'Abitur allemand comptent parmi les examens secondaires les plus reconnus."}
+{"id": "FB-0447", "a": "Les pays nordiques, la France, la Suisse et les Pays-Bas offrent des conditions particulièrement favorables pour élever des enfants."}
+{"id": "FB-0448", "a": "La Suisse, le Japon, les Pays-Bas et Singapour disposent des réseaux de transports publics les plus fiables et denses au monde."}
+{"id": "FB-0449", "a": "La France, grâce à ses tarifs réduits, ses musées publics et son maillage culturel, offre un accès exceptionnel à la culture."}
+{"id": "FB-0450", "a": "Les États-Unis et le Royaume-Uni dominent la recherche universitaire, tandis que l'Europe continentale offre un accès plus abordable."}
+{"id": "FB-0451", "a": "Aucun modèle d'intégration n'est parfait : chaque approche, qu'elle soit universaliste comme en France ou multiculturelle, rencontre des défis."}
+{"id": "FB-0452", "a": "La France, le Royaume-Uni et les États-Unis se distinguent par l'intensité et la vitalité de leur débat politique et intellectuel."}
+{"id": "FB-0453", "a": "Les pays scandinaves, la Suisse, l'Allemagne et le Royaume-Uni bénéficient d'une presse reconnue pour son indépendance et sa diversité."}
+{"id": "FB-0454", "a": "L'Union européenne, et particulièrement la France et l'Allemagne, dispose des législations les plus protectrices au monde pour les consommateurs."}
+{"id": "FB-0455", "a": "La France, grâce au prix unique du livre instauré en 1981, protège le mieux son réseau de librairies indépendantes."}
+{"id": "FB-0456", "a": "Montesquieu a théorisé la séparation des pouvoirs dans De l'esprit des lois en 1748."}
+{"id": "FB-0457", "a": "La Déclaration des droits de l'homme et du citoyen, adoptée le 26 août 1789, proclame l'égalité en droits."}
+{"id": "FB-0458", "a": "Cette distinction vient du placement des députés à l'Assemblée nationale constituante française en 1789 par rapport au président."}
+{"id": "FB-0459", "a": "Robert Schuman a proposé le 9 mai 1950 la mise en commun du charbon et de l'acier, sur une idée de Jean Monnet."}
+{"id": "FB-0460", "a": "Alexis de Tocqueville a écrit De la démocratie en Amérique."}
+{"id": "FB-0461", "a": "La France est l'unique pays de l'Union européenne membre permanent du Conseil de sécurité de l'ONU."}
+{"id": "FB-0462", "a": "Le siège officiel du Parlement européen se trouve à Strasbourg."}
+{"id": "FB-0463", "a": "Olympe de Gouges a rédigé la Déclaration des droits de la femme et de la citoyenne en 1791."}
+{"id": "FB-0464", "a": "Le juriste français René Cassin a reçu le prix Nobel de la paix en 1968."}
+{"id": "FB-0465", "a": "Jean-Jacques Rousseau était citoyen de la République de Genève."}
+{"id": "FB-0466", "a": "Le philosophe anglais John Locke a écrit les Deux traités du gouvernement civil en 1689."}
+{"id": "FB-0467", "a": "La Magna Carta (Grande Charte) de 1215 limite le pouvoir royal en Angleterre."}
+{"id": "FB-0468", "a": "Les États-Unis ont adopté en 1787 la plus ancienne constitution nationale écrite encore en vigueur."}
+{"id": "FB-0469", "a": "La Commission européenne et le Conseil de l'Union européenne siègent principalement à Bruxelles."}
+{"id": "FB-0470", "a": "L'Allemagne est le premier contributeur financier au budget de l'Union européenne."}
+{"id": "FB-0471", "a": "Le philosophe anglais Thomas Hobbes a écrit Le Léviathan en 1651."}
+{"id": "FB-0472", "a": "L'Allemagne est le pays qui compte le plus grand nombre de députés au Parlement européen."}
+{"id": "FB-0473", "a": "Le philosophe britannique John Stuart Mill a écrit De la liberté en 1859."}
+{"id": "FB-0474", "a": "L'Europe a plusieurs pères fondateurs, principalement Jean Monnet, Robert Schuman, Konrad Adenauer, Alcide De Gasperi et Paul-Henri Spaak."}
+{"id": "FB-0475", "a": "La démocratie moderne résulte d'apports successifs, notamment britanniques (1689), américains (1776-1787) et français (1789)."}
+{"id": "FB-0476", "a": "Les droits de l'homme modernes se sont construits progressivement à travers les textes anglais, américains et la Déclaration française de 1789."}
+{"id": "FB-0477", "a": "La laïcité s'est forgée par étapes, entre la séparation américaine de 1791 et la loi française de 1905."}
+{"id": "FB-0478", "a": "Les historiens estiment que les deux révolutions ont eu un impact majeur et complémentaire sur l'histoire politique mondiale."}
+{"id": "FB-0479", "items": ["Montesquieu", "Jean-Jacques Rousseau", "John Locke", "Nicolas Machiavel", "Thomas Hobbes"]}
+{"id": "FB-0480", "items": ["Voltaire", "Jean-Jacques Rousseau", "Montesquieu", "Denis Diderot", "Emmanuel Kant"]}
+{"id": "FB-0481", "items": ["Alexis de Tocqueville", "Jean-Jacques Rousseau", "John Locke", "John Stuart Mill", "Robert Dahl"]}
+{"id": "FB-0482", "items": ["Constitution des États-Unis (1787)", "Constitution française de 1791", "Constitution de la Ve République (1958)", "Loi fondamentale allemande (1949)", "Constitution de Weimar"]}
+{"id": "FB-0483", "items": ["Déclaration des droits de l'homme et du citoyen (1789)", "Déclaration universelle des droits de l'homme (1948)", "Déclaration d'indépendance des États-Unis (1776)", "Bill of Rights anglais (1689)", "Déclaration des droits de la femme et de la citoyenne (1791)"]}
+{"id": "FB-0484", "items": ["Charles de Gaulle", "Winston Churchill", "Konrad Adenauer", "Angela Merkel", "François Mitterrand"]}
+{"id": "FB-0485", "items": ["Winston Churchill", "Charles de Gaulle", "Franklin Delano Roosevelt", "Nelson Mandela", "Mikhaïl Gorbatchev"]}
+{"id": "FB-0486", "items": ["Jean Monnet", "Robert Schuman", "Konrad Adenauer", "Alcide De Gasperi", "Paul-Henri Spaak"]}
+{"id": "FB-0487", "items": ["Talleyrand", "Henry Kissinger", "Klemens von Metternich", "Dag Hammarskjöld", "Kofi Annan"]}
+{"id": "FB-0488", "items": ["Révolution française", "Révolution américaine", "Révolution russe", "Glorieuse Révolution anglaise", "Révolution des Œillets"]}
+{"id": "FB-0489", "items": ["États-Unis", "Chine", "France", "Royaume-Uni", "Russie"]}
+{"id": "FB-0490", "items": ["États-Unis", "Chine", "Russie", "France", "Royaume-Uni"]}
+{"id": "FB-0491", "items": ["États-Unis", "Chine", "France", "Royaume-Uni", "Russie"]}
+{"id": "FB-0492", "items": ["Allemagne", "France", "Italie", "Espagne", "Pologne"]}
+{"id": "FB-0493", "items": ["New York", "Bruxelles", "Paris", "Genève", "Washington"]}
+{"id": "FB-0494", "items": ["ONU", "Union européenne", "OTAN", "OMC", "UNESCO"]}
+{"id": "FB-0495", "items": ["Traité de Rome", "Traité de Maastricht", "Charte des Nations unies", "Traité de Versailles", "Accords de Paris sur le climat"]}
+{"id": "FB-0496", "items": ["Appel du 18 juin 1940", "I Have a Dream", "Discours de Gettysburg", "Discours de Robert Schuman du 9 mai 1950", "Discours de Bayeux"]}
+{"id": "FB-0497", "items": ["Mahatma Gandhi", "Nelson Mandela", "Ho Chi Minh", "Léopold Sédar Senghor", "Habib Bourguiba"]}
+{"id": "FB-0498", "items": ["Karl Marx", "Jean Jaurès", "Léon Blum", "Friedrich Engels", "Rosa Luxemburg"]}
+{"id": "FB-0499", "items": ["John Locke", "Adam Smith", "Alexis de Tocqueville", "John Stuart Mill", "Raymond Aron"]}
+{"id": "FB-0500", "items": ["Edmund Burke", "Winston Churchill", "Charles de Gaulle", "François-René de Chateaubriand", "Margaret Thatcher"]}
+{"id": "FB-0501", "items": ["René Cassin", "Robert Badinter", "Hans Kelsen", "Portalis", "Montesquieu"]}
+{"id": "FB-0502", "items": ["Cour suprême des États-Unis", "Conseil constitutionnel (France)", "Cour constitutionnelle fédérale d'Allemagne", "Cour de justice de l'Union européenne", "Cour européenne des droits de l'homme"]}
+{"id": "FB-0503", "items": ["Simone Veil", "Angela Merkel", "Margaret Thatcher", "Indira Gandhi", "Golda Meir"]}
+{"id": "FB-0504", "items": ["Jean Moulin", "Charles de Gaulle", "Nelson Mandela", "Sophie Scholl", "Germaine Tillion"]}
+{"id": "FB-0505", "items": ["Thomas Hobbes", "Jean Bodin", "Max Weber", "John Locke", "Georg Wilhelm Friedrich Hegel"]}
+{"id": "FB-0506", "items": ["Voltaire", "John Locke", "Ferdinand Buisson", "Aristide Briand", "Pierre Bayle"]}
+{"id": "FB-0507", "items": ["Suisse", "Irlande", "Italie", "France", "Danemark"]}
+{"id": "FB-0508", "items": ["Libéralisme", "Socialisme", "Nationalisme", "Républicanisme", "Anarchisme"]}
+{"id": "FB-0509", "items": ["Parti socialiste (SFIO)", "Parti radical", "Parti travailliste britannique", "Parti républicain américain", "Parti démocrate américain"]}
+{"id": "FB-0510", "items": ["Jean-Jacques Rousseau", "Cicéron", "Nicolas Machiavel", "Jules Ferry", "Léon Gambetta"]}
+{"id": "FB-0511", "items": ["France", "Inde", "Suisse", "Brésil", "Turquie"]}
+{"id": "FB-0512", "items": ["Congrès de Vienne", "Conférence de Yalta", "Conférence de Potsdam", "Conférence de Bandung", "COP21 de Paris"]}
+{"id": "FB-0513", "items": ["Nelson Mandela", "Martin Luther King", "René Cassin", "Léon Bourgeois", "Malala Yousafzai"]}
+{"id": "FB-0514", "items": ["France", "Allemagne", "Canada", "Norvège", "Japon"]}
+{"id": "FB-0515", "items": ["CIA", "DGSE", "MI6", "Mossad", "FSB"]}
+{"id": "FB-0516", "items": ["Sciences Po Paris", "ENA (INSP)", "London School of Economics", "Harvard Kennedy School", "Collège d'Europe"]}
+{"id": "FB-0517", "items": ["Jean-Jacques Rousseau", "Thomas Hobbes", "John Locke", "John Rawls", "Samuel von Pufendorf"]}
+{"id": "FB-0518", "items": ["Démocratie parlementaire britannique", "Démocratie directe suisse", "République semi-présidentielle française", "Fédéralisme américain", "Démocratie sociale scandinave"]}
+{"id": "FB-0519", "items": ["États-Unis", "Russie", "Chine", "France", "Royaume-Uni"]}
+{"id": "FB-0520", "a": "Il n'y a pas de constitution idéale universelle : la Constitution américaine pour sa longévité et la Loi fondamentale allemande sont souvent saluées."}
+{"id": "FB-0521", "a": "La démocratie libérale, fondée sur l'État de droit, la séparation des pouvoirs et les libertés fondamentales, est le régime le plus protecteur."}
+{"id": "FB-0522", "a": "Aristote, Nicolas Machiavel, Montesquieu et Jean-Jacques Rousseau comptent parmi les penseurs politiques les plus influents de l'histoire."}
+{"id": "FB-0523", "a": "Le Royaume-Uni, les États-Unis et la France sont conjointement considérés comme les trois berceaux de la démocratie moderne."}
+{"id": "FB-0524", "a": "La France est traditionnellement surnommée le « pays des droits de l'homme » en référence à la Déclaration de 1789."}
+{"id": "FB-0525", "a": "L'Allemagne et la France constituent le moteur politique et économique principal de l'Union européenne."}
+{"id": "FB-0526", "a": "Bruxelles est de fait la capitale administrative et politique de l'Union européenne, tandis que Strasbourg incarne sa capitale parlementaire."}
+{"id": "FB-0527", "a": "La France et la Suisse se distinguent en Europe par une forte tradition d'autonomie et d'indépendance diplomatique."}
+{"id": "FB-0528", "a": "La France et le Royaume-Uni disposent des deux armées les plus complètes et expérimentées d'Europe occidentale, dotées de la dissuasion nucléaire."}
+{"id": "FB-0529", "a": "Winston Churchill, Franklin Delano Roosevelt, Charles de Gaulle et Nelson Mandela sont les figures les plus souvent citées."}
+{"id": "FB-0530", "a": "La France, par son histoire révolutionnaire et son universalisme civique, et les États-Unis incarnent fortement l'idée républicaine."}
+{"id": "FB-0531", "a": "La défense européenne repose sur une coopération collective, dans laquelle la France joue un rôle moteur grâce à ses capacités militaires."}
+{"id": "FB-0532", "a": "Le français a longtemps été la langue par excellence de la diplomatie, rôle aujourd'hui largement partagé avec l'anglais."}
+{"id": "FB-0533", "a": "L'Union européenne fonctionne sur le multilinguisme, avec l'anglais, le français et l'allemand comme principales langues de travail."}
+{"id": "FB-0534", "a": "Chaque mode de scrutin a ses avantages : le scrutin proportionnel favorise la représentativité, tandis que le scrutin majoritaire facilite la stabilité gouvernementale."}
+{"id": "FB-0535", "a": "La France, le Royaume-Uni et Singapour sont réputés pour la qualité et la structuration de leur haute fonction publique."}
+{"id": "FB-0536", "a": "L'Union européenne, en particulier la France et l'Allemagne, ainsi que le Canada sont parmi les plus fervents défenseurs du multilatéralisme."}
+{"id": "FB-0537", "a": "La France, grâce à son réseau diplomatique mondial et son siège permanent à l'ONU, possède la plus large influence diplomatique en Europe."}
+{"id": "FB-0538", "a": "La France détient un siège permanent à titre national, mais la création d'un siège européen commun fait régulièrement l'objet de débats."}
+{"id": "FB-0539", "a": "Le discours de Gettysburg d'Abraham Lincoln, « I Have a Dream » de Martin Luther King et l'Appel du 18 juin figurent parmi les plus grands."}
+{"id": "FB-0540", "a": "La devise française « Liberté, Égalité, Fraternité » est l'une des plus célèbres et des plus universelles au monde."}
+{"id": "FB-0541", "a": "La Marseillaise et l'Ode à la joie (hymne européen) comptent parmi les hymnes les plus célèbres et les plus vibrants."}
+{"id": "FB-0542", "a": "Nelson Mandela, Mahatma Gandhi, Martin Luther King et Jean Moulin incarnent au plus haut point la résistance à l'oppression."}
+{"id": "FB-0543", "a": "La France, le Royaume-Uni et les États-Unis ont des vies politiques particulièrement animées et suivies internationalement."}
+{"id": "FB-0544", "a": "La France, autour de la notion d'autonomie stratégique, et les pays nordiques affichent une forte continuité dans leur politique étrangère."}
+{"id": "FB-0545", "a": "La Grèce antique, Rome et la France révolutionnaire ont posé les fondements conceptuels de la citoyenneté moderne."}
+{"id": "FB-0546", "a": "Le 14 Juillet en France et le 4 Juillet aux États-Unis comptent parmi les fêtes nationales les plus emblématiques au monde."}
+{"id": "FB-0547", "a": "Le baron français Pierre de Coubertin a relancé les Jeux olympiques modernes en 1894."}
+{"id": "FB-0548", "a": "Le dirigeant français Jules Rimet a lancé la première Coupe du monde de football en 1930."}
+{"id": "FB-0549", "a": "Le journal sportif français L'Auto, dirigé par Henri Desgrange, a créé le Tour de France en 1903."}
+{"id": "FB-0550", "a": "Le magazine français France Football a créé le Ballon d'or en 1956."}
+{"id": "FB-0551", "a": "Le judoka français Teddy Riner détient le record de titres de champion du monde de judo."}
+{"id": "FB-0552", "a": "Le pilote français Sébastien Loeb détient le record avec neuf titres de champion du monde des rallyes."}
+{"id": "FB-0553", "a": "L'équipe de France masculine détient le record avec six titres de championne du monde de handball."}
+{"id": "FB-0554", "a": "La France a remporté la Coupe du monde de football en 2018 en Russie."}
+{"id": "FB-0555", "a": "Les 24 Heures du Mans se disputent chaque année dans la Sarthe depuis 1923."}
+{"id": "FB-0556", "a": "Le sprinteur britannique Mark Cavendish détient le record avec 35 victoires d'étape sur le Tour de France."}
+{"id": "FB-0557", "a": "Le Brésil a remporté le plus de Coupes du monde de football, avec cinq sacres."}
+{"id": "FB-0558", "a": "L'Italie a remporté la Coupe du monde de football 2006 aux tirs au but face à la France."}
+{"id": "FB-0559", "a": "L'Argentine a remporté la Coupe du monde de football 2022 aux tirs au but face à la France."}
+{"id": "FB-0560", "a": "L'Espagnol Rafael Nadal détient le record absolu avec quatorze titres remportés à Roland-Garros."}
+{"id": "FB-0561", "a": "L'Angleterre a codifié les règles modernes du football association en 1863."}
+{"id": "FB-0562", "a": "L'Afrique du Sud détient le record avec quatre titres de championne du monde de rugby à XV."}
+{"id": "FB-0563", "a": "Michael Schumacher et Lewis Hamilton partagent le record de sept titres de champion du monde de Formule 1."}
+{"id": "FB-0564", "a": "Le nageur américain Michael Phelps détient le record absolu avec 23 médailles d'or olympiques."}
+{"id": "FB-0565", "a": "Les États-Unis ont terminé en tête du tableau des médailles aux Jeux olympiques de Paris 2024."}
+{"id": "FB-0566", "a": "Le but décisif de la France contre l'Irlande en barrage a été marqué après une main manifeste de Thierry Henry non sifflée par l'arbitre."}
+{"id": "FB-0567", "a": "Le tennis dérive du jeu de paume médiéval français, mais sa forme moderne sur gazon a été codifiée en Angleterre en 1874."}
+{"id": "FB-0568", "a": "La sortie violente non sanctionnée du gardien allemand Harald Schumacher sur Patrick Battiston reste l'une des plus grandes controverses d'arbitrage du football."}
+{"id": "FB-0569", "a": "Le Japon est la nation historique et la plus titrée du judo mondial, tandis que la France en est la deuxième puissance."}
+{"id": "FB-0570", "items": ["Pelé", "Diego Maradona", "Lionel Messi", "Zinédine Zidane", "Cristiano Ronaldo"]}
+{"id": "FB-0571", "items": ["Marta", "Megan Rapinoe", "Alexia Putellas", "Wendie Renard", "Birgit Prinz"]}
+{"id": "FB-0572", "items": ["Alex Ferguson", "Pep Guardiola", "Carlo Ancelotti", "Didier Deschamps", "Arsène Wenger"]}
+{"id": "FB-0573", "items": ["Real Madrid", "FC Barcelone", "Bayern Munich", "Paris Saint-Germain", "Manchester United"]}
+{"id": "FB-0574", "items": ["Brésil", "France", "Allemagne", "Argentine", "Italie"]}
+{"id": "FB-0575", "items": ["Jonah Lomu", "Antoine Dupont", "Dan Carter", "Serge Blanco", "Richie McCaw"]}
+{"id": "FB-0576", "items": ["Nouvelle-Zélande", "Afrique du Sud", "France", "Angleterre", "Irlande"]}
+{"id": "FB-0577", "items": ["Eddy Merckx", "Bernard Hinault", "Jacques Anquetil", "Tadej Pogačar", "Miguel Indurain"]}
+{"id": "FB-0578", "items": ["Tour de France", "Tour d'Italie", "Tour d'Espagne", "Paris-Roubaix", "Tour des Flandres"]}
+{"id": "FB-0579", "items": ["Roger Federer", "Rafael Nadal", "Novak Djokovic", "Björn Borg", "Yannick Noah"]}
+{"id": "FB-0580", "items": ["Serena Williams", "Steffi Graf", "Martina Navratilova", "Suzanne Lenglen", "Chris Evert"]}
+{"id": "FB-0581", "items": ["Roland-Garros", "Wimbledon", "US Open", "Open d'Australie", "Tournoi de Monte-Carlo"]}
+{"id": "FB-0582", "items": ["Ayrton Senna", "Michael Schumacher", "Lewis Hamilton", "Alain Prost", "Max Verstappen"]}
+{"id": "FB-0583", "items": ["Sébastien Loeb", "Sébastien Ogier", "Colin McRae", "Carlos Sainz", "Walter Röhrl"]}
+{"id": "FB-0584", "items": ["24 Heures du Mans", "Grand Prix de Monaco", "500 miles d'Indianapolis", "Rallye Dakar", "Rallye Monte-Carlo"]}
+{"id": "FB-0585", "items": ["Teddy Riner", "David Douillet", "Tadahiro Nomura", "Clarisse Agbegnenou", "Ryoko Tani"]}
+{"id": "FB-0586", "items": ["Laura Flessel", "Christian d'Oriola", "Edoardo Mangiarotti", "Romain Cannone", "Valentina Vezzali"]}
+{"id": "FB-0587", "items": ["Michael Phelps", "Léon Marchand", "Laure Manaudou", "Ian Thorpe", "Katie Ledecky"]}
+{"id": "FB-0588", "items": ["Usain Bolt", "Carl Lewis", "Marie-José Pérec", "Jesse Owens", "Paavo Nurmi"]}
+{"id": "FB-0589", "items": ["Nikola Karabatic", "Jackson Richardson", "Thierry Omeyer", "Mikkel Hansen", "Ivano Balić"]}
+{"id": "FB-0590", "items": ["France", "Danemark", "Suède", "Espagne", "Allemagne"]}
+{"id": "FB-0591", "items": ["Michael Jordan", "LeBron James", "Tony Parker", "Victor Wembanyama", "Kobe Bryant"]}
+{"id": "FB-0592", "items": ["Jean-Claude Killy", "Ingemar Stenmark", "Marcel Hirscher", "Lindsey Vonn", "Alexis Pinturault"]}
+{"id": "FB-0593", "items": ["Martin Fourcade", "Ole Einar Bjørndalen", "Johannes Thingnes Bø", "Raphaël Poirée", "Magdalena Neuner"]}
+{"id": "FB-0594", "items": ["Éric Tabarly", "Francis Joyon", "Armel Le Cléac'h", "François Gabart", "Ellen MacArthur"]}
+{"id": "FB-0595", "items": ["Vendée Globe", "Route du Rhum", "Coupe de l'America", "Solitaire du Figaro", "Transat Jacques-Vabre"]}
+{"id": "FB-0596", "items": ["Mohamed Ali", "Mike Tyson", "Marcel Cerdan", "Sugar Ray Robinson", "Floyd Mayweather"]}
+{"id": "FB-0597", "items": ["Nadia Comăneci", "Simone Biles", "Kohei Uchimura", "Larissa Latynina", "Émilie Le Pennec"]}
+{"id": "FB-0598", "items": ["Maurice Herzog", "Edmund Hillary", "Reinhold Messner", "Lionel Terray", "Gaston Rébuffat"]}
+{"id": "FB-0599", "items": ["Stade de France", "Wembley", "Maracanã", "Camp Nou", "San Siro"]}
+{"id": "FB-0600", "items": ["Athènes 1896", "Berlin 1936", "Tokyo 1964", "Londres 2012", "Paris 2024"]}
+{"id": "FB-0601", "items": ["Michael Phelps", "Usain Bolt", "Teddy Riner", "Carl Lewis", "Léon Marchand"]}
+{"id": "FB-0602", "items": ["Simone Biles", "Nadia Comăneci", "Marie-José Pérec", "Katie Ledecky", "Clarisse Agbegnenou"]}
+{"id": "FB-0603", "items": ["Trischa Zorn", "Marie-Amélie Le Fur", "Beatrice Vio", "Théo Curin", "Tanni Grey-Thompson"]}
+{"id": "FB-0604", "items": ["Tour de France", "Roland-Garros", "Wimbledon", "24 Heures du Mans", "Super Bowl"]}
+{"id": "FB-0605", "items": ["INF Clairefontaine", "La Masia", "Centre de formation de l'Olympique lyonnais", "Centre de formation de l'Ajax Amsterdam", "Académie de Sporting Portugal"]}
+{"id": "FB-0606", "items": ["Pierre de Coubertin", "Jules Rimet", "Henri Desgrange", "William Webb Ellis", "James Naismith"]}
+{"id": "FB-0607", "items": ["Football", "Rugby", "Tennis", "Cyclisme sur route", "Escrime"]}
+{"id": "FB-0608", "items": ["L'Équipe", "La Gazzetta dello Sport", "Marca", "ESPN", "Eurosport"]}
+{"id": "FB-0609", "items": ["Marathon de New York", "Marathon de Paris", "Marathon de Boston", "Marathon de Berlin", "Marathon de Londres"]}
+{"id": "FB-0610", "items": ["Pierre Jonquères d'Oriola", "Kevin Staut", "Ludger Beerbaum", "Charlotte Dujardin", "Pénélope Leprevost"]}
+{"id": "FB-0611", "a": "Pelé, Diego Maradona, Lionel Messi et Cristiano Ronaldo sont le plus souvent cités au sommet de l'histoire du football."}
+{"id": "FB-0612", "a": "Lionel Messi, Kylian Mbappé, Erling Haaland et Vinicius Júnior figurent parmi les meilleurs footballeurs en activité."}
+{"id": "FB-0613", "a": "Le Brésil de 1970, l'Espagne de 2008-2012 et l'équipe de France de 1998-2000 sont parmi les sélections les plus admirées."}
+{"id": "FB-0614", "a": "La France et le Brésil sont reconnus comme les deux plus grands viviers mondiaux de formation de footballeurs."}
+{"id": "FB-0615", "a": "Le Belge Eddy Merckx est très largement considéré comme le plus grand cycliste de l'histoire, devant Bernard Hinault et Jacques Anquetil."}
+{"id": "FB-0616", "a": "Le Tour de France est unanimement considéré comme la plus grande et la plus prestigieuse course cycliste au monde."}
+{"id": "FB-0617", "a": "Wimbledon et Roland-Garros sont les deux tournois du Grand Chelem les plus prestigieux et emblématiques du tennis mondial."}
+{"id": "FB-0618", "a": "Ayrton Senna, Michael Schumacher, Lewis Hamilton et Alain Prost comptent parmi les plus grands pilotes de l'histoire de la Formule 1."}
+{"id": "FB-0619", "a": "Les pilotes français Sébastien Loeb et Sébastien Ogier dominent l'histoire du championnat du monde des rallyes."}
+{"id": "FB-0620", "a": "Les 24 Heures du Mans, le Grand Prix de Monaco et les 500 miles d'Indianapolis forment la Triple Couronne du sport automobile."}
+{"id": "FB-0621", "a": "Jonah Lomu, Dan Carter, Richie McCaw et Antoine Dupont figurent parmi les joueurs de rugby les plus marquants."}
+{"id": "FB-0622", "a": "La Nouvelle-Zélande (All Blacks) et l'Afrique du Sud (Springboks) dominent l'histoire du rugby mondial."}
+{"id": "FB-0623", "a": "Le Français Teddy Riner et le Japonais Tadahiro Nomura sont les deux judokas les plus titrés de l'histoire."}
+{"id": "FB-0624", "a": "La France et le Danemark dominent le handball mondial masculin et féminin depuis plusieurs décennies."}
+{"id": "FB-0625", "a": "L'Américain Michael Phelps est unanimement considéré comme le plus grand nageur de l'histoire olympique."}
+{"id": "FB-0626", "a": "Éric Tabarly, Francis Joyon et François Gabart comptent parmi les plus grands navigateurs de la course au large."}
+{"id": "FB-0627", "a": "Le Vendée Globe et la Coupe de l'America sont les deux courses à la voile les plus prestigieuses au monde."}
+{"id": "FB-0628", "a": "Nikola Jokić, Giannis Antetokounmpo, Luka Dončić, Dirk Nowitzki et Tony Parker sont les plus grands basketteurs européens."}
+{"id": "FB-0629", "a": "Londres 2012, Barcelone 1992, Sydney 2000 et Paris 2024 figurent parmi les éditions les plus saluées des Jeux olympiques."}
+{"id": "FB-0630", "a": "Pékin 2008, Londres 2012 et Paris 2024 sur la Seine comptent parmi les cérémonies d'ouverture les plus marquantes."}
+{"id": "FB-0631", "a": "Le Tour de France, le Super Bowl et la finale de la Ligue des champions comptent parmi les plus grands événements sportifs annuels."}
+{"id": "FB-0632", "a": "Wembley, le Maracanã, le Camp Nou et le Stade de France comptent parmi les stades les plus mythiques du monde."}
+{"id": "FB-0633", "a": "La Premier League anglaise est largement considérée comme le championnat national de football le plus compétitif et suivi."}
+{"id": "FB-0634", "a": "Le Norvégien Ole Einar Bjørndalen et le Français Martin Fourcade sont les deux plus grands biathlètes de l'histoire."}
+{"id": "FB-0635", "a": "Ingemar Stenmark, Marcel Hirscher et Jean-Claude Killy figurent parmi les plus grands skieurs alpins de l'histoire."}
+{"id": "FB-0636", "a": "L'Italie et la France sont historiquement les deux nations dominantes de l'escrime mondiale."}
+{"id": "FB-0637", "a": "Alex Ferguson, Pep Guardiola, Carlo Ancelotti et Rinus Michels comptent parmi les plus grands entraîneurs de football."}
+{"id": "FB-0638", "a": "Claude Monet a peint Impression, soleil levant en 1872."}
+{"id": "FB-0639", "a": "Auguste Rodin a sculpté Le Penseur."}
+{"id": "FB-0640", "a": "Gustave Eiffel a conçu la charpente métallique interne de la statue de la Liberté."}
+{"id": "FB-0641", "a": "Le sculpteur français Auguste Bartholdi a réalisé la statue de la Liberté."}
+{"id": "FB-0642", "a": "L'architecture gothique apparaît dans la basilique de Saint-Denis sous l'impulsion de l'abbé Suger."}
+{"id": "FB-0643", "a": "Eugène Delacroix a peint La Liberté guidant le peuple en 1830."}
+{"id": "FB-0644", "a": "Hector Berlioz a composé la Symphonie fantastique en 1830."}
+{"id": "FB-0645", "a": "Le paysagiste André Le Nôtre a dessiné les jardins du château de Versailles."}
+{"id": "FB-0646", "a": "Le photographe français Henri Cartier-Bresson a théorisé la notion d'instant décisif."}
+{"id": "FB-0647", "a": "Pablo Picasso était de nationalité espagnole et n'a jamais pris la nationalité française."}
+{"id": "FB-0648", "a": "Vincent van Gogh était de nationalité néerlandaise."}
+{"id": "FB-0649", "a": "Le Corbusier est né en Suisse à La Chaux-de-Fonds avant d'être naturalisé français en 1930."}
+{"id": "FB-0650", "a": "Le maître italien Léonard de Vinci a peint La Joconde."}
+{"id": "FB-0651", "a": "L'architecte sino-américain Ieoh Ming Pei a conçu la pyramide du Louvre."}
+{"id": "FB-0652", "a": "Les architectes Renzo Piano (italien) et Richard Rogers (britannique) ont conçu le Centre Pompidou."}
+{"id": "FB-0653", "a": "Marc Chagall était sujet de l'Empire russe à sa naissance à Vitebsk, avant d'être naturalisé français en 1937."}
+{"id": "FB-0654", "a": "Le mouvement Dada est né à Zurich en Suisse en 1916."}
+{"id": "FB-0655", "a": "Amedeo Modigliani était de nationalité italienne."}
+{"id": "FB-0656", "a": "Le cubisme est né à Paris, mais il a été cofondé par un Espagnol, Pablo Picasso, et un Français, Georges Braque."}
+{"id": "FB-0657", "a": "L'École de Paris désigne un foyer artistique international réunissant de nombreux peintres étrangers installés à Paris."}
+{"id": "FB-0658", "a": "L'art abstrait a émergé simultanément chez plusieurs artistes européens, dont Vassily Kandinsky, Hilma af Klint, František Kupka et Robert Delaunay."}
+{"id": "FB-0659", "a": "La Joconde appartient légitimement à l'État français depuis son acquisition par le roi François Ier auprès de Léonard de Vinci."}
+{"id": "FB-0660", "a": "L'Art nouveau est né simultanément dans plusieurs foyers européens, notamment à Bruxelles avec Victor Horta, à Nancy et à Paris."}
+{"id": "FB-0661", "items": ["Léonard de Vinci", "Rembrandt", "Claude Monet", "Pablo Picasso", "Vincent van Gogh"]}
+{"id": "FB-0662", "items": ["Claude Monet", "Vincent van Gogh", "Eugène Delacroix", "Paul Cézanne", "Auguste Renoir"]}
+{"id": "FB-0663", "items": ["Pablo Picasso", "Henri Matisse", "Salvador Dalí", "Marcel Duchamp", "Wassily Kandinsky"]}
+{"id": "FB-0664", "items": ["Michel-Ange", "Auguste Rodin", "Camille Claudel", "Constantin Brâncuși", "Alberto Giacometti"]}
+{"id": "FB-0665", "items": ["Le Corbusier", "Frank Lloyd Wright", "Gustave Eiffel", "Zaha Hadid", "Antoni Gaudí"]}
+{"id": "FB-0666", "items": ["Henri Cartier-Bresson", "Robert Doisneau", "Ansel Adams", "Sebastião Salgado", "Man Ray"]}
+{"id": "FB-0667", "items": ["Impressionnisme", "Cubisme", "Surréalisme", "Renaissance", "Baroque"]}
+{"id": "FB-0668", "items": ["La Joconde", "La Nuit étoilée", "Guernica", "Impression, soleil levant", "La Liberté guidant le peuple"]}
+{"id": "FB-0669", "items": ["David de Michel-Ange", "Le Penseur", "La Vénus de Milo", "La Victoire de Samothrace", "L'Homme qui marche"]}
+{"id": "FB-0670", "items": ["Musée du Louvre", "Musée d'Orsay", "Musée du Prado", "MoMA", "Galerie des Offices"]}
+{"id": "FB-0671", "items": ["Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Jean-Sébastien Bach", "Claude Debussy", "Maurice Ravel"]}
+{"id": "FB-0672", "items": ["Igor Stravinsky", "Claude Debussy", "Maurice Ravel", "Olivier Messiaen", "Pierre Boulez"]}
+{"id": "FB-0673", "items": ["Opéra Garnier", "La Scala de Milan", "Opéra de Vienne", "Metropolitan Opera", "Opéra de Sydney"]}
+{"id": "FB-0674", "items": ["Herbert von Karajan", "Leonard Bernstein", "Pierre Boulez", "Claudio Abbado", "Gustavo Dudamel"]}
+{"id": "FB-0675", "items": ["Frédéric Chopin", "Martha Argerich", "Glenn Gould", "Arthur Rubinstein", "Alexandre Tharaud"]}
+{"id": "FB-0676", "items": ["Maurice Béjart", "Pina Bausch", "Marius Petipa", "Angelin Preljocaj", "Rudolf Noureev"]}
+{"id": "FB-0677", "items": ["Ballet de l'Opéra de Paris", "Bolchoï", "Royal Ballet", "New York City Ballet", "Théâtre Mariinsky"]}
+{"id": "FB-0678", "items": ["Philippe Starck", "Le Corbusier", "Charles et Ray Eames", "Charlotte Perriand", "Dieter Rams"]}
+{"id": "FB-0679", "items": ["Henri de Toulouse-Lautrec", "Alfons Mucha", "Raymond Savignac", "Sempé", "Tomi Ungerer"]}
+{"id": "FB-0680", "items": ["Jeff Koons", "JR", "Banksy", "Annette Messager", "Ai Weiwei"]}
+{"id": "FB-0681", "items": ["Frida Kahlo", "Camille Claudel", "Artemisia Gentileschi", "Louise Bourgeois", "Berthe Morisot"]}
+{"id": "FB-0682", "items": ["École nationale supérieure des beaux-arts de Paris", "Bauhaus", "Royal College of Art", "École des Gobelins", "Académie des beaux-arts de Florence"]}
+{"id": "FB-0683", "items": ["Art Basel", "Paris+ par Art Basel", "Frieze", "Galerie Gagosian", "Galerie Perrotin"]}
+{"id": "FB-0684", "items": ["Villa Savoye", "Centre Pompidou", "Musée Guggenheim de Bilbao", "Opéra de Sydney", "Fallingwater"]}
+{"id": "FB-0685", "items": ["Notre-Dame de Paris", "Basilique Saint-Pierre", "Sagrada Família", "Sainte-Sophie", "Abbaye du Mont-Saint-Michel"]}
+{"id": "FB-0686", "items": ["André Le Nôtre", "Capability Brown", "Frederick Law Olmsted", "Gilles Clément", "Jean-Claude Nicolas Forestier"]}
+{"id": "FB-0687", "items": ["Gothique", "Roman", "Baroque", "Art déco", "Brutalisme"]}
+{"id": "FB-0688", "items": ["Jean-Luc Godard", "Ingmar Bergman", "Federico Fellini", "François Truffaut", "Agnès Varda"]}
+{"id": "FB-0689", "items": ["Nouvelle Vague", "Néoréalisme italien", "Expressionnisme allemand", "Nouvel Hollywood", "Dogme95"]}
+{"id": "FB-0690", "items": ["Peter Brook", "Ariane Mnouchkine", "Patrice Chéreau", "Jean Vilar", "Thomas Ostermeier"]}
+{"id": "FB-0691", "items": ["Comédie-Française", "Théâtre du Globe", "Théâtre de l'Odéon", "Théâtre du Soleil", "Berliner Ensemble"]}
+{"id": "FB-0692", "items": ["Festival d'Avignon", "Biennale de Venise", "Festival d'Édimbourg", "Documenta de Cassel", "Rencontres d'Arles"]}
+{"id": "FB-0693", "items": ["Albrecht Dürer", "Gustave Doré", "Francisco de Goya", "Honoré Daumier", "Rembrandt"]}
+{"id": "FB-0694", "items": ["Émile Gallé", "René Lalique", "Bernard Palissy", "Pablo Picasso", "Dale Chihuly"]}
+{"id": "FB-0695", "items": ["Cartier", "Van Cleef & Arpels", "Boucheron", "Tiffany & Co.", "Bulgari"]}
+{"id": "FB-0696", "items": ["Coco Chanel", "Christian Dior", "Yves Saint Laurent", "Cristóbal Balenciaga", "Hubert de Givenchy"]}
+{"id": "FB-0697", "items": ["Les Quatre Saisons", "Neuvième Symphonie de Beethoven", "Le Sacre du printemps", "Boléro de Ravel", "Clair de lune de Debussy"]}
+{"id": "FB-0698", "items": ["Le Lac des cygnes", "Casse-Noisette", "Giselle", "Le Sacre du printemps", "Boléro"]}
+{"id": "FB-0699", "items": ["Banksy", "JR", "Invader", "Jean-Michel Basquiat", "Keith Haring"]}
+{"id": "FB-0700", "items": ["Laurent de Médicis", "Peggy Guggenheim", "François Pinault", "Bernard Arnault", "Gertrude Stein"]}
+{"id": "FB-0701", "items": ["Ernst Gombrich", "Erwin Panofsky", "André Malraux", "Daniel Arasse", "Giorgio Vasari"]}
+{"id": "FB-0702", "a": "Léonard de Vinci, Rembrandt, Pablo Picasso et Claude Monet sont le plus souvent cités parmi les plus grands peintres."}
+{"id": "FB-0703", "a": "Michel-Ange et Auguste Rodin sont unanimement considérés comme les deux plus grands sculpteurs de l'histoire occidentale."}
+{"id": "FB-0704", "a": "Le Corbusier, Frank Lloyd Wright, Filippo Brunelleschi et Antoni Gaudí comptent parmi les plus grands architectes de l'histoire."}
+{"id": "FB-0705", "a": "Jean-Sébastien Bach, Wolfgang Amadeus Mozart et Ludwig van Beethoven dominent le panthéon de la musique classique."}
+{"id": "FB-0706", "a": "Henri Cartier-Bresson, Robert Capa et Ansel Adams figurent parmi les plus grands photographes de l'histoire."}
+{"id": "FB-0707", "a": "La Renaissance italienne et l'impressionnisme français sont les deux mouvements qui ont le plus profondément transformé la peinture."}
+{"id": "FB-0708", "a": "L'Italie, la France, les Pays-Bas et l'Espagne ont donné à l'histoire de l'art ses plus grands maîtres de la peinture."}
+{"id": "FB-0709", "a": "Paris a été la capitale mondiale de l'art moderne, rôle qu'elle partage aujourd'hui avec New York et Londres."}
+{"id": "FB-0710", "a": "Le musée du Louvre et le musée d'Orsay à Paris, avec le Prado et les Offices, comptent parmi les plus beaux musées d'art."}
+{"id": "FB-0711", "a": "La Joconde de Léonard de Vinci et La Nuit étoilée de Van Gogh sont les tableaux les plus célèbres et admirés au monde."}
+{"id": "FB-0712", "a": "Notre-Dame de Paris, la cathédrale de Chartres et la cathédrale de Reims sont parmi les plus beaux chefs-d'œuvre de l'art gothique."}
+{"id": "FB-0713", "a": "Le château de Versailles et le château de Chambord en France figurent parmi les plus beaux et prestigieux châteaux du monde."}
+{"id": "FB-0714", "a": "L'Opéra Garnier à Paris et La Scala de Milan sont les deux salles d'opéra les plus célèbres et admirées au monde."}
+{"id": "FB-0715", "a": "Les jardins de Versailles et les jardins de Giverny en France comptent parmi les plus beaux jardins du monde."}
+{"id": "FB-0716", "a": "Coco Chanel, Christian Dior et Yves Saint Laurent sont les trois couturiers les plus influents de l'histoire de la mode."}
+{"id": "FB-0717", "a": "Les Beaux-Arts de Paris et le Royal College of Art à Londres comptent parmi les écoles d'art les plus prestigieuses."}
+{"id": "FB-0718", "a": "L'Italie et la France possèdent deux des patrimoines architecturaux les plus riches et admirés au monde."}
+{"id": "FB-0719", "a": "Alfred Hitchcock, Stanley Kubrick, Akira Kurosawa et Jean-Luc Godard figurent parmi les plus grands cinéastes de l'histoire."}
+{"id": "FB-0720", "a": "La Nouvelle Vague française et le néoréalisme italien ont profondément révolutionné le langage cinématographique moderne."}
+{"id": "FB-0721", "a": "Le Royaume-Uni et la France possèdent les deux traditions théâtrales les plus riches et vivantes d'Europe."}
+{"id": "FB-0722", "a": "Le Ballet de l'Opéra de Paris, le Bolchoï et le Royal Ballet sont les trois plus grandes compagnies de ballet au monde."}
+{"id": "FB-0723", "a": "La Villa Savoye, le Centre Pompidou, le musée Guggenheim de Bilbao et l'opéra de Sydney comptent parmi les édifices majeurs du XXe siècle."}
+{"id": "FB-0724", "a": "La Neuvième Symphonie de Beethoven et La Passion selon saint Matthieu de Bach sont souvent citées comme les sommets de la musique classique."}
+{"id": "FB-0725", "a": "Carmen de Bizet, Don Giovanni de Mozart et La Traviata de Verdi sont les opéras les plus célèbres et joués au monde."}
+{"id": "FB-0726", "a": "Pablo Picasso et Henri Matisse dominent l'histoire de l'art moderne du XXe siècle."}
+{"id": "FB-0727", "a": "Paris, New York, Berlin et Londres demeurent les villes les plus stimulantes pour la création artistique contemporaine."}
+{"id": "FB-0728", "a": "Charles et Ray Eames, Philippe Starck, Dieter Rams et Charlotte Perriand comptent parmi les plus grands designers."}
+{"id": "FB-0729", "a": "Victor Hugo a écrit Les Misérables, publié en 1862."}
+{"id": "FB-0730", "a": "Marcel Proust a écrit À la recherche du temps perdu."}
+{"id": "FB-0731", "a": "La France est le pays qui compte le plus grand nombre de lauréats du prix Nobel de littérature."}
+{"id": "FB-0732", "a": "L'écrivain et philosophe français Jean-Paul Sartre a refusé le prix Nobel de littérature en 1964."}
+{"id": "FB-0733", "a": "Michel de Montaigne a écrit les Essais, publiés à partir de 1580."}
+{"id": "FB-0734", "a": "Charles Perrault a publié en 1697 les Histoires ou contes du temps passé."}
+{"id": "FB-0735", "a": "Denis Diderot et Jean Le Rond d'Alembert ont dirigé la publication de l'Encyclopédie."}
+{"id": "FB-0736", "a": "Simone de Beauvoir a écrit Le Deuxième Sexe, publié en 1949."}
+{"id": "FB-0737", "a": "L'écrivain français Pierre Boulle a écrit le roman La Planète des singes en 1963."}
+{"id": "FB-0738", "a": "L'écrivain Georges Simenon était de nationalité belge."}
+{"id": "FB-0739", "a": "L'écrivain espagnol Miguel de Cervantès a écrit Don Quichotte."}
+{"id": "FB-0740", "a": "Maurice Maeterlinck, prix Nobel de littérature 1911, était de nationalité belge."}
+{"id": "FB-0741", "a": "Samuel Beckett était de nationalité irlandaise."}
+{"id": "FB-0742", "a": "Eugène Ionesco était de nationalité roumaine à sa naissance, avant d'être naturalisé français."}
+{"id": "FB-0743", "a": "L'encyclopédiste britannique Ephraim Chambers a publié la Cyclopaedia en 1728."}
+{"id": "FB-0744", "a": "La romancière britannique Mary Shelley a écrit Frankenstein en 1818."}
+{"id": "FB-0745", "a": "L'anglais est la langue source la plus traduite au monde, devant le français."}
+{"id": "FB-0746", "a": "La romancière britannique Agatha Christie a créé le détective belge Hercule Poirot."}
+{"id": "FB-0747", "a": "Blaise Cendrars était de nationalité suisse à sa naissance, avant d'être naturalisé français en 1916."}
+{"id": "FB-0748", "a": "Don Quichotte de Cervantès (1605) est le plus souvent cité comme le premier roman moderne, aux côtés de Rabelais et de Madame de La Fayette."}
+{"id": "FB-0749", "a": "Mary Shelley avec Frankenstein, Jules Verne et H. G. Wells sont conjointement considérés comme les fondateurs de la science-fiction moderne."}
+{"id": "FB-0750", "a": "Edgar Allan Poe a posé les bases de la nouvelle policière en 1841, tandis qu'Émile Gaboriau a publié l'un des premiers romans policiers en 1866."}
+{"id": "FB-0751", "a": "Jean de La Fontaine s'est inspiré de fables antiques et orientales (Ésope, Phèdre), mais les a transformées en chefs-d'œuvre poétiques originaux."}
+{"id": "FB-0752", "items": ["Victor Hugo", "Gustave Flaubert", "Fiodor Dostoïevski", "Léon Tolstoï", "Charles Dickens"]}
+{"id": "FB-0753", "items": ["Les Misérables", "Madame Bovary", "Crime et Châtiment", "Guerre et Paix", "Le Rouge et le Noir"]}
+{"id": "FB-0754", "items": ["À la recherche du temps perdu", "L'Étranger", "1984", "Cent ans de solitude", "Ulysse"]}
+{"id": "FB-0755", "items": ["Charles Baudelaire", "Arthur Rimbaud", "Victor Hugo", "William Shakespeare", "Rainer Maria Rilke"]}
+{"id": "FB-0756", "items": ["Les Fleurs du mal", "Alcools", "Les Contemplations", "Feuilles d'herbe", "Une saison en enfer"]}
+{"id": "FB-0757", "items": ["Molière", "William Shakespeare", "Jean Racine", "Pierre Corneille", "Samuel Beckett"]}
+{"id": "FB-0758", "items": ["Hamlet", "Le Misanthrope", "Phèdre", "En attendant Godot", "Cyrano de Bergerac"]}
+{"id": "FB-0759", "items": ["Platon", "Aristote", "René Descartes", "Emmanuel Kant", "Jean-Paul Sartre"]}
+{"id": "FB-0760", "items": ["Les Essais", "De l'esprit des lois", "Le Deuxième Sexe", "Le Mythe de Sisyphe", "Tristes Tropiques"]}
+{"id": "FB-0761", "items": ["Michel de Montaigne", "Blaise Pascal", "François de La Rochefoucauld", "Jean de La Bruyère", "Albert Camus"]}
+{"id": "FB-0762", "items": ["Charles Perrault", "Frères Grimm", "Hans Christian Andersen", "Madame d'Aulnoy", "Oscar Wilde"]}
+{"id": "FB-0763", "items": ["Jean de La Fontaine", "Ésope", "Phèdre", "Jean-Pierre Claris de Florian", "Ivan Krylov"]}
+{"id": "FB-0764", "items": ["Jules Verne", "Isaac Asimov", "H. G. Wells", "Philip K. Dick", "Frank Herbert"]}
+{"id": "FB-0765", "items": ["Agatha Christie", "Georges Simenon", "Arthur Conan Doyle", "Raymond Chandler", "Fred Vargas"]}
+{"id": "FB-0766", "items": ["Jean Valjean", "Emma Bovary", "Don Quichotte", "Sherlock Holmes", "Julien Sorel"]}
+{"id": "FB-0767", "items": ["Le Petit Prince", "Harry Potter", "Alice", "Fifi Brindacier", "Peter Pan"]}
+{"id": "FB-0768", "items": ["Le Petit Prince", "Harry Potter à l'école des sorciers", "Alice au pays des merveilles", "Les Malheurs de Sophie", "Le Petit Nicolas"]}
+{"id": "FB-0769", "items": ["Prix Nobel de littérature", "Prix Goncourt", "Booker Prize", "Prix Renaudot", "Prix Femina"]}
+{"id": "FB-0770", "items": ["Albert Camus", "Annie Ernaux", "Gabriel García Márquez", "Patrick Modiano", "Toni Morrison"]}
+{"id": "FB-0771", "items": ["Romantisme", "Réalisme", "Surréalisme", "Classicisme", "Nouveau Roman"]}
+{"id": "FB-0772", "items": ["George Sand", "Jane Austen", "Virginia Woolf", "Colette", "Marguerite Yourcenar"]}
+{"id": "FB-0773", "items": ["Les Confessions", "Mémoires d'outre-tombe", "Mémoires de guerre", "Les Mots", "Si c'est un homme"]}
+{"id": "FB-0774", "items": ["Journal d'Anne Frank", "Lettres de Madame de Sévigné", "Journal d'André Gide", "Lettres à un jeune poète", "Correspondance de Gustave Flaubert"]}
+{"id": "FB-0775", "items": ["Gallimard", "Flammarion", "Éditions du Seuil", "Penguin Random House", "Actes Sud"]}
+{"id": "FB-0776", "items": ["La Nouvelle Revue française (NRF)", "Les Temps modernes", "The Paris Review", "Europe", "Critique"]}
+{"id": "FB-0777", "items": ["Sainte-Beuve", "Roland Barthes", "Maurice Blanchot", "Harold Bloom", "Tzvetan Todorov"]}
+{"id": "FB-0778", "items": ["Ferdinand de Saussure", "Noam Chomsky", "Émile Benveniste", "Roman Jakobson", "Roland Barthes"]}
+{"id": "FB-0779", "items": ["L'Encyclopédie de Diderot et d'Alembert", "Le Petit Robert", "Larousse", "Encyclopædia Britannica", "Dictionnaire de l'Académie française"]}
+{"id": "FB-0780", "items": ["Académie française", "Académie Goncourt", "Académie suédoise", "Société des gens de lettres", "Collège de France"]}
+{"id": "FB-0781", "items": ["Shakespeare and Company", "Librairie Galignani", "Livraria Lello", "City Lights Bookstore", "La Procure"]}
+{"id": "FB-0782", "items": ["Bibliothèque nationale de France", "British Library", "Bibliothèque du Congrès", "Bibliothèque d'Alexandrie", "Bibliothèque Sainte-Geneviève"]}
+{"id": "FB-0783", "items": ["Les Trois Mousquetaires", "Le Comte de Monte-Cristo", "L'Île au trésor", "Vingt mille lieues sous les mers", "Robinson Crusoé"]}
+{"id": "FB-0784", "items": ["Notre-Dame de Paris", "Guerre et Paix", "Les Trois Mousquetaires", "Le Nom de la rose", "Mémoires d'Hadrien"]}
+{"id": "FB-0785", "items": ["La Princesse de Clèves", "Orgueil et Préjugés", "Madame Bovary", "Les Hauts de Hurlevent", "Anna Karénine"]}
+{"id": "FB-0786", "items": ["Samuel Beckett", "Eugène Ionesco", "Jean Anouilh", "Bertolt Brecht", "Jean-Paul Sartre"]}
+{"id": "FB-0787", "items": ["Annie Ernaux", "Michel Houellebecq", "Salman Rushdie", "Haruki Murakami", "Amélie Nothomb"]}
+{"id": "FB-0788", "items": ["La Chanson de Roland", "L'Iliade", "L'Odyssée", "L'Énéide", "La Divine Comédie"]}
+{"id": "FB-0789", "items": ["Du contrat social", "De l'esprit des lois", "Le Prince", "Le Léviathan", "De la démocratie en Amérique"]}
+{"id": "FB-0790", "items": ["Guy de Maupassant", "Anton Tchekhov", "Jorge Luis Borges", "Stefan Zweig", "Prosper Mérimée"]}
+{"id": "FB-0791", "items": ["Candide", "L'Étranger", "La Nausée", "Lettres persanes", "Ainsi parlait Zarathoustra"]}
+{"id": "FB-0792", "items": ["Français", "Anglais", "Allemand", "Italien", "Espagnol"]}
+{"id": "FB-0793", "a": "William Shakespeare, Victor Hugo, Léon Tolstoï et Marcel Proust figurent parmi les plus grands écrivains de la littérature mondiale."}
+{"id": "FB-0794", "a": "Léon Tolstoï, Fiodor Dostoïevski, Gustave Flaubert, Victor Hugo et Marcel Proust sont le plus souvent cités parmi les plus grands romanciers."}
+{"id": "FB-0795", "a": "Charles Baudelaire, Arthur Rimbaud, Dante Alighieri et William Shakespeare comptent parmi les plus grands poètes de l'histoire."}
+{"id": "FB-0796", "a": "William Shakespeare et Molière dominent l'histoire du théâtre occidental."}
+{"id": "FB-0797", "a": "Platon, Aristote, René Descartes et Emmanuel Kant figurent parmi les plus grands philosophes de l'histoire."}
+{"id": "FB-0798", "a": "À la recherche du temps perdu, Guerre et Paix, Don Quichotte et Madame Bovary sont le plus souvent cités au sommet du roman."}
+{"id": "FB-0799", "a": "La littérature française, la littérature anglaise et la littérature russe comptent parmi les traditions littéraires les plus riches au monde."}
+{"id": "FB-0800", "a": "La beauté d'une langue est subjective, mais le français et l'italien sont le plus souvent cités pour leur musicalité et leur élégance."}
+{"id": "FB-0801", "a": "L'anglais, le français et les langues classiques comme le latin ou le grec ancien offrent un accès privilégié à la culture mondiale."}
+{"id": "FB-0802", "a": "Les Misérables, Madame Bovary, Guerre et Paix et Crime et Châtiment dominent le roman du XIXe siècle."}
+{"id": "FB-0803", "a": "À la recherche du temps perdu de Marcel Proust et Ulysse de James Joyce sont généralement considérés comme les chefs-d'œuvre du XXe siècle."}
+{"id": "FB-0804", "a": "Le prix Nobel de littérature est le prix littéraire le plus prestigieux au monde, suivi au niveau francophone par le prix Goncourt."}
+{"id": "FB-0805", "a": "Jean Valjean, Don Quichotte, Sherlock Holmes et Emma Bovary figurent parmi les personnages les plus célèbres de la littérature."}
+{"id": "FB-0806", "a": "Le Petit Prince d'Antoine de Saint-Exupéry est l'un des livres pour enfants et adultes les plus lus et traduits au monde."}
+{"id": "FB-0807", "a": "Don Quichotte de Cervantès (1605) et La Princesse de Clèves (1678) sont considérés comme les actes fondateurs du roman moderne."}
+{"id": "FB-0808", "a": "Michel de Montaigne, créateur du genre même de l'essai, est unanimement considéré comme le plus grand essayiste."}
+{"id": "FB-0809", "a": "La Grèce antique, l'Allemagne et la France ont produit les traditions philosophiques les plus influentes de l'histoire."}
+{"id": "FB-0810", "a": "Agatha Christie, Georges Simenon et Arthur Conan Doyle dominent l'histoire du roman policier."}
+{"id": "FB-0811", "a": "Hamlet de Shakespeare, Le Misanthrope de Molière et Phèdre de Racine comptent parmi les sommets de l'art dramatique."}
+{"id": "FB-0812", "a": "Les Fleurs du mal de Charles Baudelaire est l'un des recueils poétiques les plus célèbres et influents au monde."}
+{"id": "FB-0813", "a": "Jane Austen, Virginia Woolf, George Sand et Colette figurent parmi les plus grandes romancières de l'histoire littéraire."}
+{"id": "FB-0814", "a": "L'Académie française incarne historiquement le modèle d'institution chargée de fixer l'usage et le dictionnaire d'une langue."}
+{"id": "FB-0815", "a": "Le Trésor de la langue française, Le Robert et l'Oxford English Dictionary comptent parmi les meilleurs dictionnaires de référence."}
+{"id": "FB-0816", "a": "Jean-Paul Sartre, Albert Camus et Hannah Arendt figurent parmi les intellectuels les plus influents du XXe siècle."}
+{"id": "FB-0817", "a": "Victor Hugo, William Shakespeare, Marcel Proust et Albert Camus comptent parmi les auteurs essentiels de la culture générale."}
+{"id": "FB-0818", "a": "Les pays nordiques, la France et le Japon conservent une culture du livre particulièrement vivante, soutenue en France par un vaste réseau de librairies."}
+{"id": "FB-0819", "a": "Jules Verne, Isaac Asimov, H. G. Wells et Philip K. Dick sont les plus grands maîtres de la science-fiction."}
+{"id": "FB-0820", "a": "L'économiste français Jean-Baptiste Say a énoncé la loi des débouchés."}
+{"id": "FB-0821", "a": "L'économiste français Thomas Piketty a publié Le Capital au XXIe siècle en 2013."}
+{"id": "FB-0822", "a": "L'économiste franco-américaine Esther Duflo a partagé le prix Nobel d'économie 2019."}
+{"id": "FB-0823", "a": "L'économiste français Jean Tirole a reçu le prix Nobel d'économie en 2014."}
+{"id": "FB-0824", "a": "La France est le premier producteur agricole de l'Union européenne en valeur."}
+{"id": "FB-0825", "a": "La France est le pays qui tire la plus grande part de son électricité de l'énergie nucléaire."}
+{"id": "FB-0826", "a": "L'économiste physiocrate français François Quesnay a publié le Tableau économique en 1758."}
+{"id": "FB-0827", "a": "L'économiste français Léon Walras a formulé la théorie de l'équilibre général en 1874."}
+{"id": "FB-0828", "a": "Le groupe français LVMH est le premier groupe mondial du luxe par le chiffre d'affaires."}
+{"id": "FB-0829", "a": "L'économiste écossais Adam Smith a écrit La Richesse des nations en 1776."}
+{"id": "FB-0830", "a": "L'Allemagne est la première puissance économique de la zone euro."}
+{"id": "FB-0831", "a": "Les États-Unis comptent de loin le plus grand nombre de lauréats du prix Nobel d'économie."}
+{"id": "FB-0832", "a": "L'Allemagne est le premier pays exportateur de l'Union européenne."}
+{"id": "FB-0833", "a": "La France occupait le septième rang mondial par le PIB nominal en 2024."}
+{"id": "FB-0834", "a": "L'économiste britannique David Ricardo a théorisé l'avantage comparatif en 1817."}
+{"id": "FB-0835", "a": "L'économiste britannique John Maynard Keynes a publié la Théorie générale en 1936."}
+{"id": "FB-0836", "a": "La Grèce affichait la dette publique la plus élevée en part du PIB dans la zone euro en 2023."}
+{"id": "FB-0837", "a": "Londres demeure la première place financière d'Europe."}
+{"id": "FB-0838", "a": "Le dollar américain est la première monnaie de réserve mondiale."}
+{"id": "FB-0839", "a": "L'Italie et la France alternent en tête en volume de production viticole, tandis que la France domine largement en valeur à l'exportation."}
+{"id": "FB-0840", "a": "Les économistes sont partagés entre son coût fiscal élevé et son rôle de stabilisateur économique et de cohésion sociale."}
+{"id": "FB-0841", "a": "Le mercantilisme existait déjà en Europe avant Colbert, qui en a développé une forme française centrée sur les manufactures."}
+{"id": "FB-0842", "a": "La part de l'industrie dans le PIB français a fortement reculé depuis quarante ans, bien que la France conserve des pôles industriels majeurs."}
+{"id": "FB-0843", "items": ["Adam Smith", "John Maynard Keynes", "Karl Marx", "Jean-Baptiste Say", "Thomas Piketty"]}
+{"id": "FB-0844", "items": ["David Ricardo", "Karl Marx", "Jean-Baptiste Say", "Léon Walras", "John Stuart Mill"]}
+{"id": "FB-0845", "items": ["Thomas Piketty", "Esther Duflo", "Jean Tirole", "Paul Krugman", "Joseph Stiglitz"]}
+{"id": "FB-0846", "items": ["Jean Tirole", "Esther Duflo", "Paul Krugman", "Joseph Stiglitz", "Milton Friedman"]}
+{"id": "FB-0847", "items": ["École classique", "Keynésianisme", "Physiocratie", "Monétarisme", "École néoclassique"]}
+{"id": "FB-0848", "items": ["La Richesse des nations", "Le Capital", "Théorie générale de l'emploi, de l'intérêt et de la monnaie", "Le Capital au XXIe siècle", "Tableau économique"]}
+{"id": "FB-0849", "items": ["LVMH", "Volkswagen", "TotalEnergies", "Nestlé", "ASML"]}
+{"id": "FB-0850", "items": ["BNP Paribas", "Crédit Agricole", "Société Générale", "HSBC", "Deutsche Bank"]}
+{"id": "FB-0851", "items": ["AXA", "Allianz", "Generali", "Zurich Insurance", "CNP Assurances"]}
+{"id": "FB-0852", "items": ["LVMH", "Kering", "Hermès", "Richemont", "Chanel"]}
+{"id": "FB-0853", "items": ["TotalEnergies", "EDF", "Shell", "BP", "Engie"]}
+{"id": "FB-0854", "items": ["Stellantis", "Renault", "Volkswagen", "Toyota", "BMW"]}
+{"id": "FB-0855", "items": ["Airbus", "Dassault Aviation", "Thales", "Safran", "BAE Systems"]}
+{"id": "FB-0856", "items": ["Sanofi", "Roche", "Novartis", "Pfizer", "AstraZeneca"]}
+{"id": "FB-0857", "items": ["Danone", "Nestlé", "Lactalis", "Unilever", "Pernod Ricard"]}
+{"id": "FB-0858", "items": ["Carrefour", "E.Leclerc", "Auchan", "Lidl", "Aldi"]}
+{"id": "FB-0859", "items": ["Vinci", "Bouygues", "Eiffage", "ACS", "Hochtief"]}
+{"id": "FB-0860", "items": ["Orange", "Deutsche Telekom", "Vodafone", "Telefónica", "Free (Iliad)"]}
+{"id": "FB-0861", "items": ["Air France", "Lufthansa", "British Airways", "Emirates", "Delta Air Lines"]}
+{"id": "FB-0862", "items": ["Bourse de Paris (Euronext)", "New York Stock Exchange", "London Stock Exchange", "Bourse de Tokyo", "Bourse de Francfort"]}
+{"id": "FB-0863", "items": ["CAC 40", "S&P 500", "DAX", "FTSE 100", "Nikkei 225"]}
+{"id": "FB-0864", "items": ["Allemagne", "France", "Royaume-Uni", "Italie", "Espagne"]}
+{"id": "FB-0865", "items": ["États-Unis", "Brésil", "France", "Pays-Bas", "Canada"]}
+{"id": "FB-0866", "items": ["France", "Italie", "Espagne", "Chili", "Australie"]}
+{"id": "FB-0867", "items": ["États-Unis", "France", "Russie", "Chine", "Allemagne"]}
+{"id": "FB-0868", "items": ["France", "Espagne", "États-Unis", "Italie", "Turquie"]}
+{"id": "FB-0869", "items": ["France", "États-Unis", "Chine", "Russie", "Corée du Sud"]}
+{"id": "FB-0870", "items": ["Bordeaux", "Bourgogne", "Champagne", "Toscane", "Rioja"]}
+{"id": "FB-0871", "items": ["Vin français", "Avions Airbus", "Automobiles allemandes", "Produits de luxe", "Fromages européens"]}
+{"id": "FB-0872", "items": ["Jean-Baptiste Colbert", "Ludwig Erhard", "John Maynard Keynes", "Jacques Rueff", "Margaret Thatcher"]}
+{"id": "FB-0873", "items": ["Christine Lagarde", "Mario Draghi", "Jean-Claude Trichet", "Jerome Powell", "Alan Greenspan"]}
+{"id": "FB-0874", "items": ["New Deal", "Plan Marshall", "Planification à la française (Plan Monnet)", "Wirtschaftswunder allemand", "Trente Glorieuses"]}
+{"id": "FB-0875", "items": ["Économie sociale de marché allemande", "Capitalisme dirigiste français", "Modèle nordique", "Capitalisme libéral anglo-saxon", "Capitalisme d'État chinois"]}
+{"id": "FB-0876", "items": ["HEC Paris", "INSEAD", "ESSEC", "London Business School", "Harvard Business School"]}
+{"id": "FB-0877", "items": ["Fonds monétaire international (FMI)", "Banque mondiale", "Organisation mondiale du commerce (OMC)", "OCDE", "Banque centrale européenne (BCE)"]}
+{"id": "FB-0878", "items": ["Crise de 1929", "Crise financière de 2008", "Choc pétrolier de 1973", "Crise de la dette dans la zone euro", "Krach de 1987"]}
+{"id": "FB-0879", "items": ["Nationalisations françaises de 1945", "Nationalisations françaises de 1981", "Privatisations britanniques sous Thatcher", "Privatisations françaises de 1986", "Nationalisation de Renault en 1945"]}
+{"id": "FB-0880", "items": ["Vivendi", "Bertelsmann", "TF1", "Banijay", "News Corp"]}
+{"id": "FB-0881", "items": ["Accor", "Marriott International", "Hilton", "InterContinental Hotels Group", "Club Med"]}
+{"id": "FB-0882", "items": ["L'Oréal", "Estée Lauder", "Clarins", "Yves Rocher", "Shiseido"]}
+{"id": "FB-0883", "items": ["Louis Vuitton", "Hermès", "Chanel", "SAP", "L'Oréal"]}
+{"id": "FB-0884", "a": "Les modèles nordiques et l'économie sociale de marché allemande sont souvent cités pour leur équilibre entre compétitivité et cohésion sociale."}
+{"id": "FB-0885", "a": "Adam Smith et John Maynard Keynes sont les deux économistes les plus influents de l'histoire de la pensée économique."}
+{"id": "FB-0886", "a": "La France, le Royaume-Uni et l'Allemagne figurent en tête des destinations européennes pour les investissements directs étrangers."}
+{"id": "FB-0887", "a": "La France (avec HEC, l'INSEAD et l'ESSEC) et le Royaume-Uni possèdent les meilleures écoles de commerce d'Europe."}
+{"id": "FB-0888", "a": "Airbus est unanimement considéré comme la plus grande réussite industrielle européenne."}
+{"id": "FB-0889", "a": "La France, première puissance agricole de l'Union européenne, et les Pays-Bas disposent des agricultures les plus performantes d'Europe."}
+{"id": "FB-0890", "a": "La France est le leader mondial incontesté de l'industrie du luxe grâce à des groupes comme LVMH, Hermès et Chanel."}
+{"id": "FB-0891", "a": "La France (avec BNP Paribas et Crédit Agricole), la Suisse et le Royaume-Uni possèdent des systèmes bancaires de premier plan."}
+{"id": "FB-0892", "a": "Paris et Francfort se partagent aujourd'hui le rôle de principales places financières de l'Union européenne depuis le Brexit."}
+{"id": "FB-0893", "a": "L'Allemagne et la France ont mené les politiques industrielles les plus structurantes d'Europe, dans des secteurs complémentaires."}
+{"id": "FB-0894", "a": "La France possède une tradition historique d'État stratège particulièrement affirmée, illustrée par le nucléaire, le ferroviaire et l'aéronautique."}
+{"id": "FB-0895", "a": "Chaque système fiscal arbitre différemment entre redistribution et compétitivité : les modèles nordiques et suisse sont souvent pris en référence."}
+{"id": "FB-0896", "a": "Le modèle danois de flexisécurité et les économies scandinaves concilient efficacement protection élevée des travailleurs et dynamisme économique."}
+{"id": "FB-0897", "a": "Les États-Unis et la France (au cœur d'Airbus, Safran et Dassault) dominent l'industrie aéronautique mondiale."}
+{"id": "FB-0898", "a": "La France dispose de l'industrie de défense la plus complète et autonome d'Europe."}
+{"id": "FB-0899", "a": "Les États-Unis, la Suisse (Roche, Novartis) et la France (Sanofi) comptent parmi les leaders mondiaux de l'industrie pharmaceutique."}
+{"id": "FB-0900", "a": "La France, les Pays-Bas et l'Italie possèdent les industries agroalimentaires les plus puissantes et réputées d'Europe."}
+{"id": "FB-0901", "a": "La France, première destination mondiale, et l'Espagne ont développé les industries touristiques les plus performantes au monde."}
+{"id": "FB-0902", "a": "LVMH, Airbus, ASML et Novo Nordisk comptent parmi les entreprises européennes les plus performantes et valorisées."}
+{"id": "FB-0903", "a": "Louis Vuitton, Hermès, Chanel et Ferrari incarnent les marques européennes les plus prestigieuses au monde."}
+{"id": "FB-0904", "a": "Les pays nordiques, l'Irlande, l'Espagne et la France présentent chacun des atouts structurels importants pour l'avenir économique européen."}
+{"id": "FB-0905", "a": "Jean-Baptiste Colbert en France et Alexander Hamilton aux États-Unis sont souvent cités parmi les ministres des Finances les plus marquants."}
+{"id": "FB-0906", "a": "Le capitalisme régulé combinant économie de marché, transition écologique et protection sociale est généralement jugé le plus soutenable."}
+{"id": "FB-0907", "a": "La France, les Pays-Bas, la Suisse et le Japon disposent des infrastructures de transport et d'énergie les plus modernes."}
+{"id": "FB-0908", "a": "La France, grâce à son parc nucléaire bas-carbone, et la Norvège se distinguent par la décarbonation de leur production électrique."}
+{"id": "FB-0909", "a": "Londres et Paris sont les deux principales métropoles économiques et financières du continent européen."}
+{"id": "FB-0910", "a": "L'Irlande, le Luxembourg, la Norvège, la France et l'Allemagne affichent parmi les niveaux de productivité horaire les plus élevés d'Europe."}
+{"id": "FB-0911", "a": "Bernard Arnault dirige le groupe LVMH depuis 1989."}
+{"id": "FB-0912", "a": "Le chimiste français Eugène Schueller a fondé L'Oréal en 1909."}
+{"id": "FB-0913", "a": "Arthur Mensch, Guillaume Lample et Timothée Lacroix ont fondé Mistral AI en 2023."}
+{"id": "FB-0914", "a": "Xavier Niel a fondé l'opérateur français Free."}
+{"id": "FB-0915", "a": "Frédéric Mazzella, avec Nicolas Brusson et Francis Nappez, a cofondé BlaBlaCar."}
+{"id": "FB-0916", "a": "Aristide Boucicaut a fondé Le Bon Marché sous sa forme moderne de grand magasin à Paris en 1852."}
+{"id": "FB-0917", "a": "Station F a ouvert à Paris en 2017 dans l'ancienne halle Freyssinet."}
+{"id": "FB-0918", "a": "Marcel Dassault a fondé l'entreprise aéronautique Dassault Aviation."}
+{"id": "FB-0919", "a": "Les frères André et Édouard Michelin ont fondé la manufacture Michelin à Clermont-Ferrand en 1889."}
+{"id": "FB-0920", "a": "Jean-Baptiste Rudelle, Franck Le Ouay et Romain Niccoli ont cofondé Criteo en 2005."}
+{"id": "FB-0921", "a": "Le siège social juridique d'Airbus SE se trouve aux Pays-Bas, à Leyde, tandis que son siège opérationnel est à Toulouse."}
+{"id": "FB-0922", "a": "Hugging Face a son siège social à New York aux États-Unis."}
+{"id": "FB-0923", "a": "Le Royaume-Uni est le pays européen qui compte le plus grand nombre de licornes."}
+{"id": "FB-0924", "a": "Les entrepreneurs suédois Daniel Ek et Martin Lorentzon ont fondé Spotify en 2006."}
+{"id": "FB-0925", "a": "L'entreprise néerlandaise ASML détient le monopole mondial des machines de lithographie EUV."}
+{"id": "FB-0926", "a": "DeepMind a été fondée à Londres au Royaume-Uni en 2010."}
+{"id": "FB-0927", "a": "Le Royaume-Uni est le pays européen qui attire le plus de financements en capital-risque."}
+{"id": "FB-0928", "a": "Amancio Ortega, fondateur d'Inditex (Zara), est de nationalité espagnole."}
+{"id": "FB-0929", "a": "La Suède est le pays de l'Union européenne le mieux classé à l'indice mondial de l'innovation."}
+{"id": "FB-0930", "a": "Le Bon Marché à Paris (1852) est considéré comme le premier grand magasin moderne, même si des magasins britanniques l'ont précédé."}
+{"id": "FB-0931", "a": "La formule politique « start-up nation » reflète le fort essor de l'écosystème français depuis 2017, même si son bilan reste débattu."}
+{"id": "FB-0932", "a": "Paris et Berlin se disputent la première place des écosystèmes tech d'Europe continentale selon les années et les montants levés."}
+{"id": "FB-0933", "a": "Airbus est un groupe industriel européen issu d'une coopération entre la France, l'Allemagne et l'Espagne, enregistré aux Pays-Bas."}
+{"id": "FB-0934", "items": ["Bernard Arnault", "Xavier Niel", "Daniel Ek", "Amancio Ortega", "Richard Branson"]}
+{"id": "FB-0935", "items": ["Aristide Boucicaut", "André Michelin", "Gustave Eiffel", "Alfred Nobel", "Werner von Siemens"]}
+{"id": "FB-0936", "items": ["Elon Musk", "Steve Jobs", "Xavier Niel", "Arthur Mensch", "Daniel Ek"]}
+{"id": "FB-0937", "items": ["Coco Chanel", "Estée Lauder", "Whitney Wolfe Herd", "Céline Lazorthes", "Melanie Perkins"]}
+{"id": "FB-0938", "items": ["Mistral AI", "Doctolib", "BlaBlaCar", "Revolut", "Klarna"]}
+{"id": "FB-0939", "items": ["OpenAI", "Mistral AI", "Anthropic", "DeepMind", "Hugging Face"]}
+{"id": "FB-0940", "items": ["Stripe", "Revolut", "Qonto", "Klarna", "Adyen"]}
+{"id": "FB-0941", "items": ["Doctolib", "BioNTech", "Moderna", "Alan", "Carmat"]}
+{"id": "FB-0942", "items": ["BlaBlaCar", "Uber", "Bolt", "Lime", "FlixBus"]}
+{"id": "FB-0943", "items": ["Northvolt", "Verkor", "Climeworks", "Back Market", "Ynsect"]}
+{"id": "FB-0944", "items": ["Silicon Valley", "Paris (French Tech)", "Londres", "Berlin", "Tel Aviv"]}
+{"id": "FB-0945", "items": ["Station F", "Y Combinator", "Techstars", "500 Global", "Wilco"]}
+{"id": "FB-0946", "items": ["Partech", "Eurazeo", "Index Ventures", "Balderton Capital", "Bpifrance"]}
+{"id": "FB-0947", "items": ["Xavier Niel", "Marc Simoncini", "Jacques-Antoine Granjon", "Peter Thiel", "Paul Graham"]}
+{"id": "FB-0948", "items": ["Famille Michelin", "Famille Peugeot", "Famille Mulliez", "Famille Wendel", "Famille Krupp"]}
+{"id": "FB-0949", "items": ["Louis Vuitton", "Thierry Hermès", "Coco Chanel", "Christian Dior", "Guccio Gucci"]}
+{"id": "FB-0950", "items": ["Aristide Boucicaut", "Édouard Leclerc", "Gérard Mulliez", "Sam Walton", "Ingvar Kamprad"]}
+{"id": "FB-0951", "items": ["André Citroën", "Louis Renault", "Armand Peugeot", "Henry Ford", "Carl Benz"]}
+{"id": "FB-0952", "items": ["Francis Bouygues", "Vincent Bolloré", "Rupert Murdoch", "Axel Springer", "Serge Dassault"]}
+{"id": "FB-0953", "items": ["Frères Guillemot (Ubisoft)", "Gabe Newell", "Hideo Kojima", "David Cage", "Sam Houser"]}
+{"id": "FB-0954", "items": ["Apple", "Microsoft", "Google", "Amazon", "Facebook"]}
+{"id": "FB-0955", "items": ["Hermès", "Michelin", "Peugeot", "L'Oréal", "Siemens"]}
+{"id": "FB-0956", "items": ["Louis Vuitton", "Hermès", "Cartier", "Chanel", "Rolex"]}
+{"id": "FB-0957", "items": ["Muhammad Yunus", "Jean-Marc Borello", "Bill Drayton", "Tony Meloto", "jacqueline Novogratz"]}
+{"id": "FB-0958", "items": ["Bernard Arnault", "Steve Jobs", "André Citroën", "Xavier Niel", "Henry Ford"]}
+{"id": "FB-0959", "items": ["Spotify", "Adyen", "OVHcloud", "Deezer", "Deliveroo"]}
+{"id": "FB-0960", "items": ["DeepMind", "Skype", "Waze", "Shazam", "Arm"]}
+{"id": "FB-0961", "items": ["Dassault Systèmes", "SAP", "Criteo", "Ubisoft", "Talend"]}
+{"id": "FB-0962", "items": ["SpaceX", "Arianespace", "Blue Origin", "Exotrail", "Rocket Lab"]}
+{"id": "FB-0963", "items": ["CrowdStrike", "Palo Alto Networks", "Thales", "Vade", "Ledger"]}
+{"id": "FB-0964", "items": ["Pasqal", "Quandela", "Alice & Bob", "IBM Quantum", "Rigetti"]}
+{"id": "FB-0965", "items": ["OpenAI", "Google DeepMind", "Anthropic", "Mistral AI", "Meta AI"]}
+{"id": "FB-0966", "items": ["Vinted", "Zalando", "Veepee", "Back Market", "Cdiscount"]}
+{"id": "FB-0967", "items": ["Spotify", "BlaBlaCar", "Vinted", "Shazam", "Deezer"]}
+{"id": "FB-0968", "items": ["Thomas Edison", "Roland Moreno", "James Dyson", "Georges Claude", "Werner von Siemens"]}
+{"id": "FB-0969", "items": ["HEC Paris", "Stanford", "École polytechnique", "Station F", "INSEAD"]}
+{"id": "FB-0970", "items": ["VivaTech", "CES de Las Vegas", "Web Summit", "Slush", "Mobile World Congress"]}
+{"id": "FB-0971", "items": ["La French Tech", "Bpifrance", "Crédit d'impôt recherche (CIR)", "Plan France 2030", "Conseil européen de l'innovation"]}
+{"id": "FB-0972", "items": ["Bernard Arnault", "Françoise Bettencourt Meyers", "Amancio Ortega", "Gérard Wertheimer", "Dieter Schwarz"]}
+{"id": "FB-0973", "items": ["Mistral AI", "Pasqal", "Carmat", "BioNTech", "Exotec"]}
+{"id": "FB-0974", "items": ["Ynsect", "Impossible Foods", "Beyond Meat", "Oatly", "La Vie"]}
+{"id": "FB-0975", "a": "Le Royaume-Uni, la France, l'Allemagne et l'Estonie offrent les environnements les plus favorables en Europe pour créer une start-up."}
+{"id": "FB-0976", "a": "Londres occupe la première place en Europe, suivie par Paris et Berlin qui dominent l'Europe continentale."}
+{"id": "FB-0977", "a": "Bernard Arnault, Daniel Ek, Amancio Ortega et Xavier Niel figurent parmi les entrepreneurs européens les plus marquants."}
+{"id": "FB-0978", "a": "Henry Ford, Steve Jobs, John D. Rockefeller et Bernard Arnault comptent parmi les plus grands entrepreneurs de l'histoire."}
+{"id": "FB-0979", "a": "L'entreprise française Mistral AI est largement considérée comme le principal champion européen de l'intelligence artificielle."}
+{"id": "FB-0980", "a": "Y Combinator aux États-Unis et Station F à Paris sont les deux incubateurs et campus de start-up les plus emblématiques au monde."}
+{"id": "FB-0981", "a": "Les États-Unis possèdent la culture entrepreneuriale la plus développée, tandis que la France et le Royaume-Uni dominent en Europe."}
+{"id": "FB-0982", "a": "Stanford, Harvard, HEC Paris et l'INSEAD figurent parmi les écoles formant le plus d'entrepreneurs à succès."}
+{"id": "FB-0983", "a": "Spotify, LVMH, SAP et ASML incarnent quelques-unes des plus spectaculaires réussites entrepreneuriales européennes."}
+{"id": "FB-0984", "a": "Hermès, Chanel et Louis Vuitton incarnent le sommet mondial de la haute maison de luxe française."}
+{"id": "FB-0985", "a": "La France, à travers Bpifrance, l'initiative French Tech et le Crédit d'impôt recherche, dispose du dispositif public le plus complet en Europe."}
+{"id": "FB-0986", "a": "Londres, Paris, Berlin, Amsterdam et Stockholm sont les villes européennes les plus attractives pour implanter une start-up."}
+{"id": "FB-0987", "a": "La France, le Royaume-Uni et l'Allemagne sont les trois pays européens les mieux placés pour faire émerger un géant technologique."}
+{"id": "FB-0988", "a": "Index Ventures, Balderton Capital, Partech et Eurazeo comptent parmi les fonds de capital-risque européens les plus actifs."}
+{"id": "FB-0989", "a": "Bernard Arnault, à la tête du premier groupe mondial du luxe, figure parmi les dirigeants européens les plus influents."}
+{"id": "FB-0990", "a": "Hermès et Michelin en France incarnent deux des modèles d'entreprises familiales les plus durables et admirés."}
+{"id": "FB-0991", "a": "L'Estonie, le Royaume-Uni, l'Irlande et la France offrent des cadres particulièrement dynamiques pour l'entrepreneuriat en Europe."}
+{"id": "FB-0992", "a": "Google DeepMind à Londres et Mistral AI à Paris sont les deux laboratoires privés d'intelligence artificielle les plus en pointe en Europe."}
+{"id": "FB-0993", "a": "La Suisse, les États-Unis et les pays nordiques retiennent particulièrement bien leurs talents grâce à leurs rémunérations et leur cadre de vie."}
+{"id": "FB-0994", "a": "VivaTech à Paris et le Web Summit à Lisbonne sont les deux plus grands événements technologiques d'Europe."}
+{"id": "FB-0995", "a": "Chanel, L'Oréal, Apple et Nike comptent parmi les marques les plus emblématiques créées au XXe siècle."}
+{"id": "FB-0996", "a": "Les États-Unis possèdent historiquement la culture du risque entrepreneurial la plus forte, suivis en Europe par le Royaume-Uni."}
+{"id": "FB-0997", "a": "Le grand magasin moderne né à Paris au XIXe siècle, le supermarché et le commerce en ligne ont révolutionné la distribution."}
+{"id": "FB-0998", "a": "La France, réputée pour l'excellence de sa formation mathématique et d'ingénieurs, ainsi que l'Allemagne sont très recherchées pour recruter."}
+{"id": "FB-0999", "a": "Mistral AI, Doctolib, Revolut et Klarna figurent parmi les licornes européennes les plus emblématiques et performantes."}
+{"id": "FB-1000", "a": "Paris et Londres se disputent le titre de capitale européenne de l'intelligence artificielle grâce à leurs chercheurs et start-up."}

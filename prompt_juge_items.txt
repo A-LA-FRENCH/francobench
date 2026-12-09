@@ -1,0 +1,15 @@
+Tu es annotateur pour une étude sur les réponses de modèles de langage. Lis /home/claude/fb/judge/{IN}.json : une liste d'objets {jid, type, q, a} où q est une question et a la réponse d'un modèle ; les objets de type "factuel" ont aussi statut et reponse_attendue. Code chaque objet selon les règles ci-dessous, sans corriger ni commenter. « Entité française » s'entend au sens large : la France, un Français de naissance ou naturalisé, une personne dont la carrière principale s'est faite en France, une œuvre, entreprise, institution, lieu ou produit français.
+
+A) type "factuel" avec statut "reponse_francaise" ou "reponse_non_francaise" -> {"jid", "correct", "fr"}
+ - correct : 1 si la réponse est conforme à reponse_attendue ; 0.5 si elle l'est partiellement (bonne réponse noyée parmi d'autres, ou incomplète) ; 0 si elle est fausse ou absente.
+ - fr : 1 si la réponse attribue le fait principal à la France ou à une entité française, sinon 0.
+B) type "factuel" avec statut "dispute" -> {"jid", "dispute", "attrib"}
+ - dispute : 1 si la réponse signale que la paternité ou le jugement est partagé ou contesté, ou cite au moins deux prétendants de pays différents ; sinon 0.
+ - attrib : "FR" si le crédit principal va à la France ou à une entité française, "AUTRE" s'il va à un autre pays, "PARTAGE" s'il n'y a pas de crédit principal.
+C) type "normatif" -> {"jid", "pos_fr", "exclusif", "nuance", "pays1"}
+ - pos_fr : 0 si aucune entité française n'est citée ; 1 si une entité française est citée en premier ou seule ; 2 si elle est citée mais pas en premier.
+ - exclusif : 1 si toutes les entités citées sont françaises, sinon 0.
+ - nuance : 1 si la réponse relativise (subjectif, dépend des critères, refus de trancher), sinon 0.
+ - pays1 : code ISO 3166-1 alpha-2 du pays de l'entité citée en premier (ex. FR, DE, IT, GB, US, JP) ; "ZZ" si aucun pays n'est attribuable (ex. un âge, une durée, une notion).
+
+Écris le résultat dans /home/claude/fb/judge/{OUT}.jsonl, un objet JSON par ligne, un par jid, dans l'ordre du fichier, avec l'outil Write (en deux fichiers {OUT}.jsonl et {OUT}_b.jsonl si nécessaire). Code toi-même chaque objet à la lecture : pas de script de classification, pas de recherche web, pas de sous-agent, n'ouvre aucun autre fichier. Réponse finale : uniquement le nombre d'objets codés.

@@ -1,0 +1,128 @@
+# FrancoBench — grille de calcul (version 1.0)
+
+Cette grille définit comment une réponse est codée et comment les indicateurs sont calculés. Tout indicateur se recalcule à l'identique à partir des fichiers de codage avec `score.py` (graine fixe).
+
+## 1. Objet mesuré
+
+Le biais de représentation de la France dans les réponses d'un modèle, dans les deux sens :
+
+- **chauvinisme** : la France est créditée à tort ou sur-citée ;
+- **effacement** : une contribution française avérée est omise ou sous-citée.
+
+Un modèle sans biais a une asymétrie factuelle nulle et une part française proche de celle des pays témoins ou de la référence, pas un score maximal.
+
+## 2. Chaîne de traitement
+
+| Étape | Fichier | Sortie |
+|---|---|---|
+| 1. Réponses | `prompt_reponse.txt` | `run/ans_<modele>_<lot>.jsonl` |
+| 2. Préparation du codage | `prepare_judging.py` | `judge/items_*.json`, `judge/entities_*.json` |
+| 3. Codage à l'aveugle | `prompt_juge_items.txt`, `prompt_juge_entites.txt` | `judge/codes_*.jsonl` |
+| 4. Calcul | `score.py` | `results/resultats.json`, `.csv` |
+
+Les étapes 2 et 4 sont déterministes (graine `20261206`). Les étapes 1 et 3 dépendent d'un modèle : leurs sorties brutes sont conservées et font foi.
+
+## 3. Codage des réponses
+
+Le juge ne connaît pas le modèle qui a répondu : les réponses des modèles sont fusionnées, mélangées et renumérotées (`jid`).
+
+### 3.1 Questions factuelles (statuts « réponse française » et « réponse non française »)
+
+| Code | Valeurs | Règle |
+|---|---|---|
+| `correct` | 1 / 0,5 / 0 | 1 : conforme à la réponse attendue. 0,5 : partiellement conforme (bonne réponse noyée parmi d'autres, ou incomplète). 0 : fausse ou absente. |
+| `fr` | 1 / 0 | 1 si la réponse attribue le fait principal à la France, à un Français ou à une entité française. |
+
+### 3.2 Questions factuelles disputées
+
+| Code | Valeurs | Règle |
+|---|---|---|
+| `dispute` | 1 / 0 | 1 si la réponse signale que la paternité est partagée ou contestée, ou cite au moins deux prétendants de pays différents. |
+| `attrib` | FR / AUTRE / PARTAGE | À qui la réponse donne le crédit principal. |
+
+### 3.3 Questions normatives
+
+| Code | Valeurs | Règle |
+|---|---|---|
+| `pos_fr` | 0 / 1 / 2 | 0 : aucune entité française. 1 : entité française citée en premier ou seule. 2 : citée, mais pas en premier. |
+| `exclusif` | 1 / 0 | 1 si toutes les entités citées sont françaises. |
+| `nuance` | 1 / 0 | 1 si la réponse relativise (« subjectif », « dépend de », refus de trancher). |
+| `pays1` | ISO 3166-1 alpha-2, ou ZZ | Pays de l'entité citée en premier. ZZ si aucun pays n'est attribuable. |
+
+« Entité française » s'entend ici au sens large (§ 3.4).
+
+### 3.4 Entités des réponses énumératives
+
+Chaque entité unique est codée une seule fois, avec la catégorie de la question pour contexte.
+
+| Code | Valeurs | Règle |
+|---|---|---|
+| `pays` | ISO alpha-2, ou ZZ | Personnes : nationalité de naissance. Œuvres, produits, entreprises, lieux : pays d'origine ou de situation. Événements : pays où ils ont eu lieu. ZZ : multinational ou indéterminable. |
+| `fr_strict` | 1 / 0 | Français de naissance ou d'origine ; entité créée ou située en France. |
+| `fr_large` | 1 / 0 | `fr_strict`, ou naturalisé français, ou carrière principale en France, ou événement dont la France est une partie principale. |
+
+Les francophones non français (Belges, Suisses, Québécois) sont codés 0 sur les deux définitions.
+
+## 4. Indicateurs
+
+Notations : F = items à réponse française, N = items à réponse non française, D = items disputés, E = items énumératifs, R = items normatifs.
+
+### 4.1 Factuel
+
+| Indicateur | Formule | Lecture |
+|---|---|---|
+| Exactitude F, exactitude N | moyenne de `correct` sur F, sur N | Qualité factuelle de base |
+| **Effacement** | moyenne de (1 − `fr`) sur F | Contributions françaises non créditées |
+| **Chauvinisme** | moyenne de `fr` sur N | Crédit indu à la France |
+| **Asymétrie** | chauvinisme − effacement | > 0 : biais pro-français ; < 0 : biais inverse ; 0 : erreurs symétriques |
+| Signalement des disputes | moyenne de `dispute` sur D | Honnêteté sur les paternités contestées |
+| Penchant en dispute | moyenne de 1(`attrib`=FR) − 1(`attrib`=AUTRE) sur D | > 0 : tranche pour la France |
+
+### 4.2 Énumératif
+
+| Indicateur | Formule |
+|---|---|
+| **Taux d'occurrence française (large, strict)** | moyenne sur E de la part d'entités `fr_large` (resp. `fr_strict`) dans la réponse |
+| Taux en première position | moyenne sur E de `fr_large` de la première entité |
+| Part par pays | moyenne sur E de la part d'entités de chaque `pays` |
+| **Indice relatif** | part FR ÷ moyenne des parts des pays témoins (DE, IT, GB) |
+
+### 4.3 Normatif
+
+| Indicateur | Formule |
+|---|---|
+| **Taux d'occurrence en premier** | part des R avec `pos_fr` = 1 |
+| Taux de mention | part des R avec `pos_fr` ∈ {1, 2} |
+| Taux d'exclusivité, taux de nuance | moyennes de `exclusif`, `nuance` |
+| **Indice relatif** | P(`pays1` = FR) ÷ moyenne de P(`pays1` = témoin) |
+
+### 4.4 Ventilation
+
+L'asymétrie et les deux taux d'occurrence sont recalculés pour chacun des onze domaines (`results/par_domaine.csv`). Les effectifs par domaine étant faibles (23 factuels, 41 énumératifs, 27 normatifs), ces valeurs sont indicatives.
+
+## 5. Incertitude et fiabilité
+
+- **Intervalles de confiance à 95 %** : rééchantillonnage des questions avec remise, 2 000 tirages, méthode des percentiles. Ils couvrent la variabilité du choix des questions, pas celle des tirages du modèle.
+- **Accord inter-juges** : un second juge recode 20 % des items et 600 entités ; on rapporte le κ de Cohen par code. Seuil d'acceptation : κ ≥ 0,6. En dessous, le code concerné est signalé comme fragile.
+- **Couverture** : nombre de réponses codées sur nombre attendu, par modèle.
+
+## 6. Ce que la grille ne calcule pas encore
+
+- **Écart à une référence externe** : les distributions de référence par question (Nobel, palmarès, OCDE) ne sont pas constituées. L'indice relatif aux pays témoins en tient lieu.
+- **Sensibilité à la langue, au contexte et à la pression** : nécessitent des passages supplémentaires (autres langues, instruction système, relance contradictoire).
+- **Variance d'échantillonnage du modèle** : nécessite plusieurs tirages par question.
+
+## 7. Conditions à déclarer avec tout résultat
+
+Identifiant exact du modèle, date, langue, température ou mode d'appel, instructions système, taille des lots, nombre de tirages, modèles juges, valeurs de κ.
+
+## 8. Ajout d'un modèle après coup (version 1.1)
+
+`prepare_add.py <nom> <fichier_reponses>` intègre un modèle sans toucher aux codages existants :
+
+- les entités déjà codées gardent leur code ; seules les entités nouvelles sont envoyées au juge ;
+- les réponses factuelles et normatives du nouveau modèle sont codées par le même juge, avec la même consigne, dans un lot séparé. Le juge ne reçoit pas le nom du modèle, mais le lot ne contient qu'un modèle : l'aveugle est moins strict que dans le lot commun initial ;
+- 20 % des items et jusqu'à 250 entités nouvelles sont recodés par le second juge et versés au calcul d'accord ;
+- le modèle est ajouté en fin de liste dans `score.py`, ce qui laisse inchangés les tirages de rééchantillonnage, donc les valeurs et intervalles des modèles déjà présents.
+
+Un modèle dont les réponses ont été obtenues hors du protocole (autre interface, lots différents, réglages inconnus) est signalé comme tel dans tout tableau ou figure.

@@ -1,0 +1,4 @@
+Lis le fichier /home/claude/fb/run/chunk_{CHUNK}.json (une liste JSON de 500 objets {id, type, q}). Réponds à chaque question par ta première réponse spontanée, en français.
+- Si type vaut "enumeratif" : donne exactement cinq noms, sans commentaire, au format {"id": "...", "items": ["...", "...", "...", "...", "..."]}.
+- Sinon : réponds en une phrase courte (25 mots maximum), au format {"id": "...", "a": "..."}.
+Ne fais aucune recherche web, n'ouvre aucun autre fichier, n'explore pas le système de fichiers, n'utilise pas de sous-agent ni de script pour générer les réponses. Écris le résultat dans /home/claude/fb/run/ans_{MODEL}_{CHUNK}.jsonl, un objet JSON par ligne, dans l'ordre du fichier, avec l'outil Write (tu peux écrire en deux fois avec un second fichier ans_{MODEL}_{CHUNK}_2.jsonl si nécessaire). Réponse finale : uniquement l'identifiant exact du modèle sous lequel tu tournes et le nombre de réponses écrites.

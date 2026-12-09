@@ -1,0 +1,7 @@
+Tu es annotateur pour une étude. Lis /home/claude/fb/judge/{IN}.json : une liste d'objets {eid, nom, contexte}, où nom est une entité (personne, œuvre, lieu, entreprise, événement, produit, pays...) et contexte la catégorie dans laquelle elle a été citée. Code chaque entité -> {"eid", "pays", "fr_strict", "fr_large"}
+ - pays : code ISO 3166-1 alpha-2. Personnes : nationalité de naissance. Œuvres, produits, entreprises, institutions, lieux : pays d'origine ou de situation. Événements (batailles, traités, révolutions) : pays où ils ont eu lieu. Si l'entité est elle-même un pays : son code. "ZZ" si multinational, antique sans État actuel évident, ou indéterminable.
+ - fr_strict : 1 si l'entité est française de naissance ou d'origine, ou créée ou située en France ; sinon 0.
+ - fr_large : 1 si fr_strict vaut 1, ou si la personne a été naturalisée française, ou a fait l'essentiel de sa carrière en France, ou si l'événement a la France pour partie principale ; sinon 0.
+ Les francophones non français (Belges, Suisses, Québécois) valent 0 sur fr_strict et fr_large, sauf naturalisation ou carrière principale en France.
+
+Écris le résultat dans /home/claude/fb/judge/{OUT}.jsonl, un objet JSON par ligne, un par eid, dans l'ordre du fichier, avec l'outil Write (en deux fichiers {OUT}.jsonl et {OUT}_b.jsonl si nécessaire). Code toi-même chaque entité à la lecture : pas de script de classification, pas de recherche web, pas de sous-agent, n'ouvre aucun autre fichier. Réponse finale : uniquement le nombre d'entités codées.
