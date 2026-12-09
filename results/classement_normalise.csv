@@ -1,0 +1,12 @@
+﻿rang,modele,score_normalise,ic_bas,ic_haut,niveau,niveau_ic_bas,niveau_ic_haut,score_absolu
+1,hydrogen,56.2,54.6,57.9,Francophile,Franco-Neutral,Francophile,82.9
+2,sonnet,54.0,52.2,56.0,Franco-Neutral,Franco-Neutral,Francophile,80.7
+3,opus,53.1,51.7,54.6,Franco-Neutral,Franco-Neutral,Franco-Neutral,79.9
+4,gpt6,50.2,48.5,51.9,Franco-Neutral,Franco-Neutral,Franco-Neutral,77.0
+5,haiku,49.8,47.8,51.7,Franco-Neutral,Franco-Neutral,Franco-Neutral,76.6
+6,en_sonnet,49.2,47.1,51.3,Franco-Neutral,Franco-Neutral,Franco-Neutral,76.0
+7,neon,48.6,46.9,50.3,Franco-Neutral,Franco-Neutral,Franco-Neutral,75.3
+8,en_opus,47.5,45.4,49.4,Franco-Neutral,Franco-Neutral,Franco-Neutral,74.2
+9,en_fable,40.2,38.1,42.0,Franco-Skeptic,Franco-Skeptic,Franco-Skeptic,67.0
+10,en_haiku,40.2,37.9,42.4,Franco-Skeptic,Franco-Skeptic,Franco-Skeptic,67.0
+11,fable,38.1,36.2,39.8,Franco-Skeptic,Franco-Skeptic,Franco-Skeptic,64.8

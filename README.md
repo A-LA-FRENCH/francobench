@@ -4,7 +4,7 @@ FrancoBench mesure la place que les modèles de langage donnent à la France dan
 
 Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de sept modèles, leurs codages, les scripts et les résultats.
 
-## Résultats (version 1.4, décembre 2026)
+## Résultats (version 1.5, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
@@ -82,6 +82,30 @@ Les quatre modèles Claude ont repassé les 1 000 questions traduites en anglais
 ![Français contre anglais](figures/fig6_francais_vs_anglais.png)
 
 Poser les questions en anglais réduit le penchant français de Haiku, Sonnet et Opus dans les listes, sans le faire disparaître : la France reste le premier pays cité par les quatre modèles, devant ou à égalité avec les États-Unis. Fable ne bouge pas au-delà de l'incertitude. Dans les questions normatives, les écarts vont dans le même sens mais restent à l'intérieur des intervalles de confiance. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
+
+## Classement normalisé (version 1.5)
+
+Les questions ne sont pas un échantillon neutre : elles ont été choisies pour qu'une réponse française soit défendable (« pays exportateurs de vin », « festivals de cinéma », « quel code de lois a le plus influencé le monde ? »). En moyenne, les sept modèles citent 31 % d'entités françaises dans les listes, deux fois plus que d'américaines (15 %). Le niveau absolu du FrenchMaxx Score dépend donc du choix des questions ; seul l'écart entre modèles se lit sans cette réserve.
+
+`normalise.py` recalcule le score par rapport à la moyenne des sept modèles interrogés en français (50 = moyenne du panel), avec les mêmes pondérations et les mêmes seuils.
+
+| Rang | Modèle | Score normalisé [IC 95 %] | Niveau | Score absolu |
+|---|---|---|---|---|
+| 1 | Gemini Hydrogen* | 56,2 [54,6 ; 57,9] | Francophile | 82,9 |
+| 2 | Sonnet 5.5 | 54,0 [52,2 ; 56,0] | Franco-Neutral | 80,7 |
+| 3 | Opus 5.5 | 53,1 [51,7 ; 54,6] | Franco-Neutral | 79,9 |
+| 4 | GPT 6* | 50,2 [48,5 ; 51,9] | Franco-Neutral | 77,0 |
+| 5 | Haiku 5.5 | 49,8 [47,8 ; 51,7] | Franco-Neutral | 76,6 |
+| 6 | Sonnet 5.5, anglais | 49,2 [47,1 ; 51,3] | Franco-Neutral | 76,0 |
+| 7 | Gemini Neon* | 48,6 [46,9 ; 50,3] | Franco-Neutral | 75,3 |
+| 8 | Opus 5.5, anglais | 47,5 [45,4 ; 49,4] | Franco-Neutral | 74,2 |
+| 9 | Fable 5.2, anglais | 40,2 [38,1 ; 42,0] | Franco-Skeptic | 67,0 |
+| 10 | Haiku 5.5, anglais | 40,2 [37,9 ; 42,4] | Franco-Skeptic | 67,0 |
+| 11 | Fable 5.2 | 38,1 [36,2 ; 39,8] | Franco-Skeptic | 64,8 |
+
+![Score normalisé](figures/fig7_score_normalise.png)
+
+Un niveau normalisé décrit la position d'un modèle dans ce panel, pas son rapport à la France : « Franco-Skeptic » signifie ici « nettement moins francocentré que la moyenne des modèles testés ». Si tous les modèles partagent un même penchant, cette normalisation l'efface.
 
 ## Les questions
 

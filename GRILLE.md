@@ -171,3 +171,13 @@ Avec des erreurs symétriques et aucun penchant en dispute, le score plafonne à
 ## 10. Passage en anglais (version 1.4)
 
 Les 1 000 questions ont été traduites en anglais par un modèle Claude (Opus 5.5, consigne dans `prompt_traduction.txt`), sans ajouter ni retirer d'indice de nationalité ; les énumératives commencent toutes par « Name five ». Les quatre modèles Claude y ont répondu avec la consigne `prompt_reponse_en.txt`, dans le même ordre mélangé que le passage en français. Les réponses sont entrées dans la chaîne par `prepare_add.py` sous les noms `en_haiku`, `en_sonnet`, `en_opus`, `en_fable` ; les réponses des quatre modèles ont été mélangées dans les lots de codage (`judge/items_8` à `items_11`, `judge/entities_9` à `entities_12`), codées par le même juge et recodées en partie par le second (`*_s2_en`). Les entités déjà codées dans le passage en français gardent leur code lorsque leur nom normalisé est identique ; un nom traduit (« Leo Tolstoy ») est codé à nouveau. Les valeurs publiées auparavant ne changent pas.
+
+## 11. Score normalisé par rapport au panel (version 1.5)
+
+Le score de la section 9 compare la France à trois pays témoins sur des questions retenues parce qu'une réponse française y est défendable ; son niveau absolu dépend de cette sélection. `normalise.py` remplace la référence « pays témoins » par la moyenne du panel de référence (les sept modèles interrogés en français) :
+
+- E′ = clip(log2(indice relatif énumératif ÷ moyenne géométrique du panel) / 3, ±1), N′ de même pour l'indice normatif ;
+- F′ = asymétrie − moyenne du panel, D′ = penchant sur les disputées − moyenne du panel ;
+- score normalisé = 50 + 50 × (0,35·E′ + 0,35·N′ + 0,15·F′ + 0,15·D′), mêmes seuils de niveaux.
+
+Les intervalles viennent de 2 000 rééchantillonnages des questions (graine 20261217), les mêmes questions étant tirées pour tous les modèles et la référence recalculée à chaque tirage. Les passages en anglais sont placés sur l'échelle sans entrer dans la référence. Le score normalisé dépend de la composition du panel : ajouter ou retirer un modèle déplace tous les autres.
