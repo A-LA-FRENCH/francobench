@@ -197,3 +197,11 @@ Le premier modèle ajouté après coup était publié sous le nom « GPT 6 » (c
 ## 14. Retrait du marquage « hors protocole » (version 1.8)
 
 Jusqu'à la version 1.7, les modèles GPT et Gemini étaient marqués « hors protocole » (astérisque, marqueurs vides), parce que leurs passages n'avaient pas été faits dans la session qui a produit les passages Claude. L'auteur du dépôt, qui a fait ces passages, indique avoir suivi le protocole des kits : mêmes questions sans corrigé, même consigne, lots de 100 questions. Le marquage est retiré des tableaux et des figures. Les deux modes de passage restent décrits dans les limites du README. Aucune valeur ne change.
+
+## 15. GPT 6.2 Astra en français, panel français à huit modèles, corrections documentées (version 1.9)
+
+Le passage en français de GPT 6.2 Astra (`astra`) a été ajouté par `prepare_add.py` (lots `judge/items_16`, `judge/entities_17`, second codage `*_s2_astra`). Les huit modèles ont désormais un passage dans chaque langue.
+
+Le panel français de `normalise.py` passe de sept à huit modèles. La référence change donc : tous les scores normalisés sur ce panel montent d'environ 1,15 point, de façon uniforme, et l'ordre des passages ne change pas. Les scores absolus et les scores normalisés sur le panel anglais sont inchangés.
+
+Corrections documentées : `judge/corrections.jsonl` liste les codes du premier juge qui ont été modifiés, avec l'ancien code, le nouveau et le motif ; `score.py` les applique après lecture des codes et vérifie que l'ancien code est bien celui du fichier d'origine, qui reste intact. Une seule correction à ce jour : à la question FB-0833 (rang de la France au PIB mondial), la réponse correcte « septième » avait été codée `fr` = 0 pour quinze passages et `fr` = 1 pour `astra`, ce qui créait un « chauvinisme » de 1 % sans objet. Le code a été aligné sur les quinze autres.

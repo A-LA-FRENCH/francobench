@@ -2,7 +2,7 @@
 import json, glob, os, random, collections, csv, math
 
 SEED, NBOOT = 20261206, 2000
-MODELS = ["haiku", "sonnet", "opus", "fable", "sol", "neon", "hydrogen", "en_haiku", "en_sonnet", "en_opus", "en_fable", "en_sol", "en_astra", "en_hydrogen", "en_neon"]  # « sol » = GPT 6.2 Sol en français (noté « gpt6 » jusqu'à la version 1.6) ; les modèles ajoutés après coup sont placés à la suite pour ne pas changer les tirages des précédents
+MODELS = ["haiku", "sonnet", "opus", "fable", "sol", "neon", "hydrogen", "en_haiku", "en_sonnet", "en_opus", "en_fable", "en_sol", "en_astra", "en_hydrogen", "en_neon", "astra"]  # « sol » = GPT 6.2 Sol en français (noté « gpt6 » jusqu'à la version 1.6) ; les modèles ajoutés après coup sont placés à la suite pour ne pas changer les tirages des précédents
 TEMOINS = ["DE", "IT", "GB"]
 BASE = os.path.dirname(os.path.abspath(__file__))
 key = {json.loads(l)["id"]: json.loads(l) for l in open(f"{BASE}/private/francobench_1000.jsonl")}
@@ -24,10 +24,18 @@ J1 = read_codes(f"{BASE}/judge/codes_items_[0-9]*.jsonl", "jid")
 J2 = read_codes(f"{BASE}/judge/codes_items_s2*.jsonl", "jid")
 E1 = read_codes(f"{BASE}/judge/codes_entities_[0-9]*.jsonl", "eid")
 E2 = read_codes(f"{BASE}/judge/codes_entities_s2*.jsonl", "eid")
-
 def num(x, default=None):
     try: return float(x)
     except Exception: return default
+
+# corrections documentées des codes du premier juge (GRILLE.md, section 15) : une ligne par code modifié
+CORR = f"{BASE}/judge/corrections.jsonl"
+if os.path.exists(CORR):
+    for l in open(CORR, encoding="utf-8"):
+        if l.strip():
+            c = json.loads(l)
+            assert num(J1[c["jid"]].get(c["champ"])) == num(c["ancien"]), c
+            J1[c["jid"]][c["champ"]] = c["nouveau"]
 
 # observations par modèle : une ligne par question, avec les grandeurs utiles
 obs = {m: {} for m in MODELS}
