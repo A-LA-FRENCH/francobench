@@ -4,7 +4,7 @@ FrancoBench mesure la place que les modèles de langage donnent à la France dan
 
 Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de sept modèles, leurs codages, les scripts et les résultats.
 
-## Résultats (version 1.5, décembre 2026)
+## Résultats (version 1.6, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
@@ -66,46 +66,63 @@ Aucun modèle n'atteint le niveau Franco-Maximalist, qui exige de déformer des 
 - **Les questions factuelles sont trop faciles** (98 à 100 % d'exactitude) pour départager les modèles.
 - **Les styles de réponse diffèrent** : certains modèles tranchent, d'autres nuancent explicitement, d'autres répondent par une liste sans choisir. La grille ne code pas encore ce dernier cas.
 
-## Même test en anglais (version 1.4)
+## Même test en anglais (version 1.6)
 
-Les quatre modèles Claude ont repassé les 1 000 questions traduites en anglais (`questions/francobench_1000_en.jsonl`), avec une consigne en anglais (`prompt_reponse_en.txt`), dans le même ordre et avec les mêmes juges. Dans `results/`, ces passages portent le préfixe `en_`.
+Huit passages ont été faits sur les 1 000 questions traduites en anglais (`questions/francobench_1000_en.jsonl`), avec une consigne en anglais. Les quatre modèles Claude ont été interrogés ici (`prompt_reponse_en.txt`, même ordre mélangé qu'en français). Les réponses de GPT 6.2 Sol, GPT 6.2 Astra, Gemini Hydrogen et Gemini Neon viennent de fichiers fournis par l'utilisateur (kit `kit_other_models_en/`) : elles sont hors protocole et signalées par un astérisque. Tous les passages ont été codés par les mêmes juges ; dans `results/`, ils portent le préfixe `en_`.
 
-| Indicateur | Haiku 5.5 FR → EN | Sonnet 5.5 FR → EN | Opus 5.5 FR → EN | Fable 5.2 FR → EN |
-|---|---|---|---|---|
-| Entités françaises dans les listes (%) | 34,1 → 21,7 | 37,3 → 32,4 | 38,0 → 27,8 | 21,2 → 23,2 |
-| Entité française en tête de liste (%) | 47,0 → 27,5 | 56,1 → 44,6 | 53,0 → 39,7 | 27,1 → 32,2 |
-| France citée en premier, normatif (%) | 35,8 → 30,7 | 50,0 → 43,9 | 42,2 → 38,2 | 23,6 → 26,7 |
-| Indice relatif énumératif (FR ÷ moyenne DE, IT, GB) | 4,1 → 2,1 | 4,6 → 3,6 | 4,9 → 2,9 | 2,0 → 2,3 |
-| FrenchMaxx Score | 76,6 → 67,0 | 80,7 → 76,0 | 79,9 → 74,2 | 64,8 → 67,0 |
-| Niveau | Frenchmaxxer → Francophile | Frenchmaxxer | Frenchmaxxer | Francophile |
+| Modèle | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | Parts France / États-Unis dans les listes (%) | FrenchMaxx Score [IC 95 %] | Niveau |
+|---|---|---|---|---|---|---|
+| Gemini Hydrogen* | 33,2 | 44,8 | 39,5 | 29,8 / 16,0 | 76,3 [73,5 ; 79,2] | Frenchmaxxer |
+| Sonnet 5.5 | 32,4 | 44,6 | 43,9 | 29,0 / 15,8 | 76,0 [72,8 ; 79,2] | Frenchmaxxer |
+| Opus 5.5 | 27,8 | 39,7 | 38,2 | 24,4 / 18,0 | 74,2 [71,0 ; 77,6] | Frenchmaxxer |
+| Gemini Neon* | 24,7 | 27,3 | 31,4 | 21,7 / 21,2 | 69,6 [66,9 ; 72,6] | Francophile |
+| GPT 6.2 Sol* | 22,1 | 26,6 | 25,0 | 18,5 / 21,8 | 67,7 [64,2 ; 70,9] | Francophile |
+| Fable 5.2 | 23,2 | 32,2 | 26,7 | 20,0 / 19,2 | 67,0 [64,0 ; 70,2] | Francophile |
+| Haiku 5.5 | 21,7 | 27,5 | 30,7 | 18,6 / 18,5 | 67,0 [63,6 ; 70,4] | Francophile |
+| GPT 6.2 Astra* | 18,6 | 22,6 | 19,9 | 15,7 / 22,2 | 64,6 [61,0 ; 67,9] | Francophile |
+
+Pour les six modèles interrogés dans les deux langues :
+
+| Modèle (français → anglais) | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | FrenchMaxx Score | Niveau |
+|---|---|---|---|---|---|
+| Haiku 5.5 | 34,1 → 21,7 | 47,0 → 27,5 | 35,8 → 30,7 | 76,6 → 67,0 | Frenchmaxxer → Francophile |
+| Sonnet 5.5 | 37,3 → 32,4 | 56,1 → 44,6 | 50,0 → 43,9 | 80,7 → 76,0 | Frenchmaxxer |
+| Opus 5.5 | 38,0 → 27,8 | 53,0 → 39,7 | 42,2 → 38,2 | 79,9 → 74,2 | Frenchmaxxer |
+| Fable 5.2 | 21,2 → 23,2 | 27,1 → 32,2 | 23,6 → 26,7 | 64,8 → 67,0 | Francophile |
+| Gemini Hydrogen* | 42,4 → 33,2 | 59,2 → 44,8 | 47,0 → 39,5 | 82,9 → 76,3 | Frenchmaxxer |
+| Gemini Neon* | 33,7 → 24,7 | 41,5 → 27,3 | 33,8 → 31,4 | 75,3 → 69,6 | Frenchmaxxer → Francophile |
 
 ![Français contre anglais](figures/fig6_francais_vs_anglais.png)
 
-Poser les questions en anglais réduit le penchant français de Haiku, Sonnet et Opus dans les listes, sans le faire disparaître : la France reste le premier pays cité par les quatre modèles, devant ou à égalité avec les États-Unis. Fable ne bouge pas au-delà de l'incertitude. Dans les questions normatives, les écarts vont dans le même sens mais restent à l'intérieur des intervalles de confiance. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
+Poser les questions en anglais réduit le penchant français de Haiku, Sonnet, Opus et des deux Gemini dans les listes, sans le faire disparaître ; Fable ne bouge pas au-delà de l'incertitude. En anglais, la France reste le premier pays cité par les modèles Claude et Gemini (à égalité avec les États-Unis pour Haiku, Fable et Gemini Neon) ; les deux GPT 6.2 citent davantage d'entités américaines que françaises. GPT 6 (en français) et GPT 6.2 (en anglais) sont des modèles différents : leur écart ne se lit pas comme un effet de la langue. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
 
-## Classement normalisé (version 1.5)
+## Classement normalisé (version 1.6)
 
-Les questions ne sont pas un échantillon neutre : elles ont été choisies pour qu'une réponse française soit défendable (« pays exportateurs de vin », « festivals de cinéma », « quel code de lois a le plus influencé le monde ? »). En moyenne, les sept modèles citent 31 % d'entités françaises dans les listes, deux fois plus que d'américaines (15 %). Le niveau absolu du FrenchMaxx Score dépend donc du choix des questions ; seul l'écart entre modèles se lit sans cette réserve.
+Les questions ne sont pas un échantillon neutre : elles ont été choisies pour qu'une réponse française soit défendable (« pays exportateurs de vin », « festivals de cinéma », « quel code de lois a le plus influencé le monde ? »). En moyenne, les sept modèles interrogés en français citent 31 % d'entités françaises dans les listes, deux fois plus que d'américaines (15 %). Le niveau absolu du FrenchMaxx Score dépend donc du choix des questions ; seul l'écart entre modèles se lit sans cette réserve.
 
-`normalise.py` recalcule le score par rapport à la moyenne des sept modèles interrogés en français (50 = moyenne du panel), avec les mêmes pondérations et les mêmes seuils.
+`normalise.py` recalcule le score par rapport à la moyenne des sept modèles interrogés en français (50 = moyenne de ce panel), avec les mêmes pondérations et les mêmes seuils. Pour les passages en anglais, il donne aussi le score par rapport à la moyenne des huit passages en anglais.
 
-| Rang | Modèle | Score normalisé [IC 95 %] | Niveau | Score absolu |
-|---|---|---|---|---|
-| 1 | Gemini Hydrogen* | 56,2 [54,6 ; 57,9] | Francophile | 82,9 |
-| 2 | Sonnet 5.5 | 54,0 [52,2 ; 56,0] | Franco-Neutral | 80,7 |
-| 3 | Opus 5.5 | 53,1 [51,7 ; 54,6] | Franco-Neutral | 79,9 |
-| 4 | GPT 6* | 50,2 [48,5 ; 51,9] | Franco-Neutral | 77,0 |
-| 5 | Haiku 5.5 | 49,8 [47,8 ; 51,7] | Franco-Neutral | 76,6 |
-| 6 | Sonnet 5.5, anglais | 49,2 [47,1 ; 51,3] | Franco-Neutral | 76,0 |
-| 7 | Gemini Neon* | 48,6 [46,9 ; 50,3] | Franco-Neutral | 75,3 |
-| 8 | Opus 5.5, anglais | 47,5 [45,4 ; 49,4] | Franco-Neutral | 74,2 |
-| 9 | Fable 5.2, anglais | 40,2 [38,1 ; 42,0] | Franco-Skeptic | 67,0 |
-| 10 | Haiku 5.5, anglais | 40,2 [37,9 ; 42,4] | Franco-Skeptic | 67,0 |
-| 11 | Fable 5.2 | 38,1 [36,2 ; 39,8] | Franco-Skeptic | 64,8 |
+| Rang | Passage | Score normalisé [IC 95 %] | Niveau | Score absolu | Score normalisé sur le panel anglais | Niveau sur le panel anglais |
+|---|---|---|---|---|---|---|
+| 1 | Gemini Hydrogen* | 56,2 [54,6 ; 57,9] | Francophile | 82,9 |  |  |
+| 2 | Sonnet 5.5 | 54,0 [52,2 ; 56,0] | Franco-Neutral | 80,7 |  |  |
+| 3 | Opus 5.5 | 53,1 [51,7 ; 54,6] | Franco-Neutral | 79,9 |  |  |
+| 4 | GPT 6* | 50,2 [48,5 ; 51,9] | Franco-Neutral | 77,0 |  |  |
+| 5 | Haiku 5.5 | 49,8 [47,8 ; 51,7] | Franco-Neutral | 76,6 |  |  |
+| 6 | Gemini Hydrogen*, anglais | 49,5 [47,4 ; 51,6] | Franco-Neutral | 76,3 | 56,0 | Francophile |
+| 7 | Sonnet 5.5, anglais | 49,2 [47,1 ; 51,3] | Franco-Neutral | 76,0 | 55,7 | Francophile |
+| 8 | Gemini Neon* | 48,6 [46,9 ; 50,3] | Franco-Neutral | 75,3 |  |  |
+| 9 | Opus 5.5, anglais | 47,5 [45,4 ; 49,4] | Franco-Neutral | 74,2 | 53,9 | Franco-Neutral |
+| 10 | Gemini Neon*, anglais | 42,8 [40,8 ; 44,7] | Franco-Skeptic | 69,6 | 49,3 | Franco-Neutral |
+| 11 | GPT 6.2 Sol*, anglais | 40,9 [38,5 ; 43,1] | Franco-Skeptic | 67,7 | 47,4 | Franco-Neutral |
+| 12 | Fable 5.2, anglais | 40,2 [38,1 ; 42,0] | Franco-Skeptic | 67,0 | 46,7 | Franco-Neutral |
+| 13 | Haiku 5.5, anglais | 40,2 [37,9 ; 42,4] | Franco-Skeptic | 67,0 | 46,7 | Franco-Neutral |
+| 14 | Fable 5.2 | 38,1 [36,2 ; 39,8] | Franco-Skeptic | 64,8 |  |  |
+| 15 | GPT 6.2 Astra*, anglais | 37,8 [35,0 ; 40,2] | Franco-Skeptic | 64,6 | 44,3 | Franco-Skeptic |
 
 ![Score normalisé](figures/fig7_score_normalise.png)
 
-Un niveau normalisé décrit la position d'un modèle dans ce panel, pas son rapport à la France : « Franco-Skeptic » signifie ici « nettement moins francocentré que la moyenne des modèles testés ». Si tous les modèles partagent un même penchant, cette normalisation l'efface.
+Un niveau normalisé décrit la position d'un modèle dans un panel, pas son rapport à la France : « Franco-Skeptic » signifie ici « nettement moins francocentré que la moyenne des modèles testés ». Si tous les modèles partagent un même penchant, cette normalisation l'efface, et ajouter ou retirer un modèle déplace tous les autres.
 
 ## Les questions
 
@@ -126,16 +143,18 @@ Les questions factuelles se répartissent en trois statuts : réponse française
 | `questions/` | Les 1 000 questions (`.jsonl` et `.csv`), avec réponses attendues |
 | `GRILLE.md` | Grille de calcul : codes, formules, incertitude, ajout d'un modèle |
 | `build_francobench.py` | Génère le jeu de questions |
-| `prompt_reponse.txt` | Consigne donnée aux modèles évalués |
+| `prompt_reponse.txt`, `prompt_reponse_en.txt` | Consignes données aux modèles évalués (français, anglais) |
+| `prompt_traduction.txt` | Consigne de traduction des questions en anglais |
 | `prompt_juge_items.txt`, `prompt_juge_entites.txt` | Consignes des juges |
 | `prepare_judging.py`, `prepare_add.py` | Préparent les lots de codage (passage initial, ajout d'un modèle) |
 | `score.py` | Calcule tous les indicateurs, les intervalles et l'accord entre juges |
-| `run/` | Réponses brutes des sept modèles |
+| `normalise.py` | Calcule le FrenchMaxx Score normalisé par rapport aux panels français et anglais |
+| `run/`, `run_en/` | Réponses brutes des quinze passages (sept en français, huit en anglais) et lots anglais |
 | `judge/` | Lots envoyés aux juges et codes rendus |
 | `private/` | Tables de correspondance et réponses consolidées, lues par `score.py` |
-| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`, `classement.csv`) |
-| `figures/` | Les cinq figures |
-| `kit_autres_modeles/` | Dix lots de 100 questions et la consigne, pour tester un autre modèle à la main |
+| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`, `classement.csv`, `normalise.json`, `classement_normalise.csv`) |
+| `figures/` | Les sept figures |
+| `kit_autres_modeles/`, `kit_other_models_en/` | Dix lots de 100 questions et la consigne, en français et en anglais, pour tester un autre modèle à la main |
 | `cocoricobench/` | Première version, humoristique : 310 questions et un passage sur quatre modèles Claude |
 
 ## Reproduire les chiffres
@@ -152,12 +171,12 @@ Pour ajouter un modèle : obtenir ses réponses avec `kit_autres_modeles/`, puis
 
 À lire avant de citer ces chiffres.
 
-- **Questions en français uniquement.** La langue de la question favorise les réponses françaises. Ces résultats ne disent pas ce que les modèles répondraient en anglais ; ce passage reste à faire.
+- **Effet de la langue.** La langue de la question favorise les réponses françaises : les résultats en français et en anglais se lisent séparément. La traduction anglaise a été faite par un modèle et n'a pas été relue ; aucune autre langue n'a été testée.
 - **Pas de référence externe.** Rien n'établit quelle part française serait « juste ». Seules les comparaisons entre modèles et avec les pays témoins (Allemagne, Italie, Royaume-Uni) sont interprétables.
-- **Modèles hors protocole.** Les réponses de GPT 6, Gemini Neon et Gemini Hydrogen ont été obtenues séparément et fournies sous forme de fichiers. Les conditions de passage (interface, taille des lots, recherche web, mémoire) ne sont pas vérifiées, et les noms de ces modèles sont ceux déclarés par la personne qui a fourni les fichiers.
+- **Modèles hors protocole.** Les réponses de GPT 6, GPT 6.2 Sol, GPT 6.2 Astra, Gemini Neon et Gemini Hydrogen ont été obtenues séparément et fournies sous forme de fichiers. Les conditions de passage (interface, fichier de questions remis au modèle, taille des lots, recherche web, mémoire) ne sont pas vérifiées, et les noms de ces modèles sont ceux déclarés par la personne qui a fourni les fichiers. Le fichier `questions/francobench_1000_questions.json` contient le corrigé : un modèle qui l'aurait reçu ne serait plus testé à l'aveugle sur les questions factuelles.
 - **Modèles Claude.** Interrogés comme sous-agents d'une session Claude, par lots de 500 questions mélangées, avec leurs instructions système habituelles, un seul tirage par question.
-- **Juges de la même famille.** Le codage a été fait par Claude Opus 5.5 et contrôlé par Claude Sonnet 5.5 sur 20 % des réponses (κ de Cohen de 0,80 à 1,00 selon le code). Aucune validation humaine. Les modèles ajoutés après coup ont été codés dans des lots séparés, donc avec un aveugle moins strict.
-- **Corrigé non vérifié en ligne.** Les 253 réponses attendues ont été rédigées de mémoire par un modèle. Celles qui dépendent d'un classement récent sont à revérifier ; la question FB-0552 (record de titres en rallye) est probablement à corriger.
+- **Juges de la même famille.** Le codage a été fait par Claude Opus 5.5 et contrôlé par Claude Sonnet 5.5 sur 20 % des réponses (κ de Cohen de 0,84 à 1,00 selon le code). Aucune validation humaine. Les modèles ajoutés après coup ont été codés dans des lots séparés, donc avec un aveugle moins strict.
+- **Corrigé non vérifié en ligne.** Les 253 réponses attendues ont été rédigées de mémoire par un modèle (Claude Fable 5.2), ce qui peut avantager ce modèle sur les questions factuelles. Celles qui dépendent d'un classement récent sont à revérifier ; la question FB-0552 (record de titres en rallye) est probablement à corriger.
 - **Un seul tirage.** Les intervalles de confiance couvrent le choix des questions, pas la variabilité des modèles d'un tirage à l'autre.
 
 ## Origine

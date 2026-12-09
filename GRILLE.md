@@ -181,3 +181,11 @@ Le score de la section 9 compare la France à trois pays témoins sur des questi
 - score normalisé = 50 + 50 × (0,35·E′ + 0,35·N′ + 0,15·F′ + 0,15·D′), mêmes seuils de niveaux.
 
 Les intervalles viennent de 2 000 rééchantillonnages des questions (graine 20261217), les mêmes questions étant tirées pour tous les modèles et la référence recalculée à chaque tirage. Les passages en anglais sont placés sur l'échelle sans entrer dans la référence. Le score normalisé dépend de la composition du panel : ajouter ou retirer un modèle déplace tous les autres.
+
+## 12. Autres modèles en anglais et panel anglais (version 1.6)
+
+Quatre passages en anglais ont été ajoutés à partir de fichiers fournis par l'utilisateur : `en_sol` (GPT 6.2 Sol), `en_astra` (GPT 6.2 Astra), `en_hydrogen` (Gemini Hydrogen), `en_neon` (Gemini Neon). Les noms sont ceux donnés par l'utilisateur ; les conditions de passage (version exacte, réglages, fichier de questions remis au modèle, découpage en lots) ne sont pas vérifiées. Les réponses sont entrées par `prepare_add.py` ; celles de deux modèles à la fois ont été mélangées dans les lots de codage (`judge/items_12` à `items_15`, `judge/entities_13` à `entities_16`), codées par le même juge et recodées en partie par le second (`*_s2_gpt62`, `*_s2_gemini_en`).
+
+`normalise.py` calcule désormais deux références : le panel français (sept modèles, inchangé) et le panel anglais (les huit passages `en_`). Le score normalisé sur le panel anglais n'est donné que pour les passages en anglais. Les valeurs publiées auparavant ne changent pas.
+
+Point de vigilance : le fichier `questions/francobench_1000_questions.json` contient les réponses attendues et la description de ce que mesure chaque question. Un modèle qui le reçoit à la place des lots du kit n'est plus testé à l'aveugle.

@@ -2021,54 +2021,786 @@
     "GR": 0.02027027027027027,
     "DK": 0.02027027027027027
    }
+  },
+  "en_sol": {
+   "couverture": 1000,
+   "valeurs": {
+    "exactitude_F": 1.0,
+    "exactitude_N": 1.0,
+    "effacement": 0.0,
+    "chauvinisme": 0.0,
+    "asymetrie": 0.0,
+    "signalement_dispute": 0.7142857142857143,
+    "penchant_dispute": 0.16326530612244897,
+    "tof_enum_large": 0.22084257206208427,
+    "tof_enum_strict": 0.1920177383592018,
+    "tof_enum_premier": 0.2660753880266075,
+    "part_enum_FR": 0.18536585365853728,
+    "indice_relatif_enum": 2.284153005464488,
+    "tof_norm_premier": 0.25,
+    "tof_norm_mention": 0.2533783783783784,
+    "norm_exclusif": 0.24662162162162163,
+    "norm_nuance": 0.04391891891891892,
+    "indice_relatif_norm": 3.083333333333333,
+    "frenchmaxx_score": 67.65203238836209
+   },
+   "ic95": {
+    "exactitude_F": [
+     1.0,
+     1.0
+    ],
+    "exactitude_N": [
+     1.0,
+     1.0
+    ],
+    "effacement": [
+     0.0,
+     0.0
+    ],
+    "chauvinisme": [
+     0.0,
+     0.0
+    ],
+    "asymetrie": [
+     0.0,
+     0.0
+    ],
+    "signalement_dispute": [
+     0.5813953488372093,
+     0.8333333333333334
+    ],
+    "penchant_dispute": [
+     -0.03636363636363636,
+     0.37735849056603776
+    ],
+    "tof_enum_large": [
+     0.2027777777777778,
+     0.2400943396226415
+    ],
+    "tof_enum_strict": [
+     0.17521739130434785,
+     0.2098081023454158
+    ],
+    "tof_enum_premier": [
+     0.2255813953488372,
+     0.3076923076923077
+    ],
+    "part_enum_FR": [
+     0.1688372093023262,
+     0.2023529411764713
+    ],
+    "indice_relatif_enum": [
+     2.00373134328359,
+     2.6014760147601548
+    ],
+    "tof_norm_premier": [
+     0.19933554817275748,
+     0.2978723404255319
+    ],
+    "tof_norm_mention": [
+     0.2028985507246377,
+     0.3006535947712418
+    ],
+    "norm_exclusif": [
+     0.19642857142857142,
+     0.29372937293729373
+    ],
+    "norm_nuance": [
+     0.021806853582554516,
+     0.06761565836298933
+    ],
+    "indice_relatif_norm": [
+     2.195876288659794,
+     4.21875
+    ],
+    "frenchmaxx_score": [
+     64.21662105142025,
+     70.90372203834828
+    ]
+   },
+   "par_domaine": {
+    "histoire": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.3024390243902439,
+     "tof_norm_premier": 0.18518518518518517
+    },
+    "culture": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.22439024390243906,
+     "tof_norm_premier": 0.37037037037037035
+    },
+    "sciences": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.14146341463414636,
+     "tof_norm_premier": 0.2962962962962963
+    },
+    "technique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.15609756097560976,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "societe": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.16097560975609757,
+     "tof_norm_premier": 0.2222222222222222
+    },
+    "politique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.24390243902439024,
+     "tof_norm_premier": 0.2962962962962963
+    },
+    "sport": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.1853658536585366,
+     "tof_norm_premier": 0.37037037037037035
+    },
+    "arts": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.3170731707317073,
+     "tof_norm_premier": 0.37037037037037035
+    },
+    "lettres": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.25853658536585367,
+     "tof_norm_premier": 0.07407407407407407
+    },
+    "economie": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.22926829268292684,
+     "tof_norm_premier": 0.18518518518518517
+    },
+    "entrepreneuriat": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.2097560975609756,
+     "tof_norm_premier": 0.11538461538461539
+    }
+   },
+   "niveau": "Francophile",
+   "niveau_ic95": [
+    "Francophile",
+    "Frenchmaxxer"
+   ],
+   "pays_enum": {
+    "US": 0.21773835920177437,
+    "FR": 0.18536585365853728,
+    "GB": 0.13835920177383626,
+    "DE": 0.0651884700665187,
+    "IT": 0.03991130820399108,
+    "ZZ": 0.029711751662971166,
+    "JP": 0.025277161862527705,
+    "RU": 0.02039911308203991,
+    "CH": 0.019068736141906878,
+    "ES": 0.018625277161862533
+   },
+   "pays_norm_premier": {
+    "FR": 0.25,
+    "GB": 0.13513513513513514,
+    "US": 0.10810810810810811,
+    "ZZ": 0.07432432432432433,
+    "DE": 0.057432432432432436,
+    "IT": 0.05067567567567568,
+    "JP": 0.04054054054054054,
+    "NL": 0.030405405405405407,
+    "DK": 0.02364864864864865,
+    "CH": 0.02364864864864865
+   }
+  },
+  "en_astra": {
+   "couverture": 1000,
+   "valeurs": {
+    "exactitude_F": 1.0,
+    "exactitude_N": 1.0,
+    "effacement": 0.0,
+    "chauvinisme": 0.0,
+    "asymetrie": 0.0,
+    "signalement_dispute": 0.7346938775510204,
+    "penchant_dispute": 0.12244897959183673,
+    "tof_enum_large": 0.18580931263858091,
+    "tof_enum_strict": 0.1631929046563193,
+    "tof_enum_premier": 0.2261640798226164,
+    "part_enum_FR": 0.15654101995565473,
+    "indice_relatif_enum": 1.9981132075471775,
+    "tof_norm_premier": 0.19932432432432431,
+    "tof_norm_mention": 0.20270270270270271,
+    "norm_exclusif": 0.19932432432432431,
+    "norm_nuance": 0.02364864864864865,
+    "indice_relatif_norm": 2.5285714285714285,
+    "frenchmaxx_score": 64.55063901673768
+   },
+   "ic95": {
+    "exactitude_F": [
+     1.0,
+     1.0
+    ],
+    "exactitude_N": [
+     1.0,
+     1.0
+    ],
+    "effacement": [
+     0.0,
+     0.0
+    ],
+    "chauvinisme": [
+     0.0,
+     0.0
+    ],
+    "asymetrie": [
+     0.0,
+     0.0
+    ],
+    "signalement_dispute": [
+     0.6041666666666666,
+     0.86
+    ],
+    "penchant_dispute": [
+     -0.07547169811320754,
+     0.32142857142857145
+    ],
+    "tof_enum_large": [
+     0.16769911504424778,
+     0.20366972477064219
+    ],
+    "tof_enum_strict": [
+     0.14693877551020407,
+     0.17953091684434969
+    ],
+    "tof_enum_premier": [
+     0.18655097613882862,
+     0.2662192393736018
+    ],
+    "part_enum_FR": [
+     0.14075723830735015,
+     0.17214611872146182
+    ],
+    "indice_relatif_enum": [
+     1.7329842931937212,
+     2.274193548387104
+    ],
+    "tof_norm_premier": [
+     0.15555555555555556,
+     0.24642857142857144
+    ],
+    "tof_norm_mention": [
+     0.15916955017301038,
+     0.25
+    ],
+    "norm_exclusif": [
+     0.15555555555555556,
+     0.24642857142857144
+    ],
+    "norm_nuance": [
+     0.006968641114982578,
+     0.04113924050632911
+    ],
+    "indice_relatif_norm": [
+     1.7931034482758619,
+     3.6724137931034484
+    ],
+    "frenchmaxx_score": [
+     61.0110084673631,
+     67.94299594839265
+    ]
+   },
+   "par_domaine": {
+    "histoire": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.25853658536585367,
+     "tof_norm_premier": 0.18518518518518517
+    },
+    "culture": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.23414634146341462,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "sciences": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.12682926829268293,
+     "tof_norm_premier": 0.2962962962962963
+    },
+    "technique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.15609756097560976,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "societe": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.13170731707317074,
+     "tof_norm_premier": 0.18518518518518517
+    },
+    "politique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.20000000000000004,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "sport": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.16585365853658537,
+     "tof_norm_premier": 0.2222222222222222
+    },
+    "arts": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.2878048780487805,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "lettres": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.14146341463414633,
+     "tof_norm_premier": 0.037037037037037035
+    },
+    "economie": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.1853658536585366,
+     "tof_norm_premier": 0.14814814814814814
+    },
+    "entrepreneuriat": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.15609756097560976,
+     "tof_norm_premier": 0.07692307692307693
+    }
+   },
+   "niveau": "Francophile",
+   "niveau_ic95": [
+    "Francophile",
+    "Francophile"
+   ],
+   "pays_enum": {
+    "US": 0.2217294900221735,
+    "FR": 0.15654101995565473,
+    "GB": 0.1325942350332596,
+    "DE": 0.06474501108647439,
+    "IT": 0.037694013303769355,
+    "ZZ": 0.03325942350332594,
+    "JP": 0.02616407982261639,
+    "ES": 0.020842572062084258,
+    "CN": 0.020842572062084255,
+    "IN": 0.019512195121951226
+   },
+   "pays_norm_premier": {
+    "FR": 0.19932432432432431,
+    "US": 0.11824324324324324,
+    "GB": 0.11824324324324324,
+    "ZZ": 0.07094594594594594,
+    "DE": 0.06756756756756757,
+    "IT": 0.05067567567567568,
+    "JP": 0.0472972972972973,
+    "NL": 0.033783783783783786,
+    "DK": 0.033783783783783786,
+    "CH": 0.02702702702702703
+   }
+  },
+  "en_hydrogen": {
+   "couverture": 1000,
+   "valeurs": {
+    "exactitude_F": 1.0,
+    "exactitude_N": 1.0,
+    "effacement": 0.0,
+    "chauvinisme": 0.0,
+    "asymetrie": 0.0,
+    "signalement_dispute": 0.8775510204081632,
+    "penchant_dispute": 0.12244897959183673,
+    "tof_enum_large": 0.3321507760532151,
+    "tof_enum_strict": 0.30421286031042133,
+    "tof_enum_premier": 0.44789356984478934,
+    "part_enum_FR": 0.2980044345898016,
+    "indice_relatif_enum": 3.78947368421054,
+    "tof_norm_premier": 0.3952702702702703,
+    "tof_norm_mention": 0.7533783783783784,
+    "norm_exclusif": 0.12162162162162163,
+    "norm_nuance": 0.030405405405405407,
+    "indice_relatif_norm": 5.353846153846154,
+    "frenchmaxx_score": 76.25004417671632
+   },
+   "ic95": {
+    "exactitude_F": [
+     1.0,
+     1.0
+    ],
+    "exactitude_N": [
+     1.0,
+     1.0
+    ],
+    "effacement": [
+     0.0,
+     0.0
+    ],
+    "chauvinisme": [
+     0.0,
+     0.0
+    ],
+    "asymetrie": [
+     0.0,
+     0.0
+    ],
+    "signalement_dispute": [
+     0.7777777777777778,
+     0.9591836734693877
+    ],
+    "penchant_dispute": [
+     -0.022222222222222223,
+     0.2727272727272727
+    ],
+    "tof_enum_large": [
+     0.3150326797385621,
+     0.3491452991452992
+    ],
+    "tof_enum_strict": [
+     0.2872727272727273,
+     0.3210412147505423
+    ],
+    "tof_enum_premier": [
+     0.40130151843817785,
+     0.4930875576036866
+    ],
+    "part_enum_FR": [
+     0.28140043763676253,
+     0.3146726862302491
+    ],
+    "indice_relatif_enum": [
+     3.4380305602716548,
+     4.204819277108447
+    ],
+    "tof_norm_premier": [
+     0.3382899628252788,
+     0.45
+    ],
+    "tof_norm_mention": [
+     0.7034482758620689,
+     0.8
+    ],
+    "norm_exclusif": [
+     0.08550185873605948,
+     0.15960912052117263
+    ],
+    "norm_nuance": [
+     0.010752688172043012,
+     0.05
+    ],
+    "indice_relatif_norm": [
+     3.9886363636363633,
+     7.30188679245283
+    ],
+    "frenchmaxx_score": [
+     73.47675283979444,
+     79.20284832060119
+    ]
+   },
+   "par_domaine": {
+    "histoire": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.3073170731707317,
+     "tof_norm_premier": 0.2222222222222222
+    },
+    "culture": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.32682926829268294,
+     "tof_norm_premier": 0.6666666666666666
+    },
+    "sciences": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.2731707317073171,
+     "tof_norm_premier": 0.3333333333333333
+    },
+    "technique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.25853658536585367,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "societe": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.24390243902439024,
+     "tof_norm_premier": 0.2222222222222222
+    },
+    "politique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.3073170731707317,
+     "tof_norm_premier": 0.5185185185185185
+    },
+    "sport": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.33170731707317075,
+     "tof_norm_premier": 0.2962962962962963
+    },
+    "arts": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.45365853658536587,
+     "tof_norm_premier": 0.5555555555555556
+    },
+    "lettres": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.43414634146341463,
+     "tof_norm_premier": 0.37037037037037035
+    },
+    "economie": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.2926829268292683,
+     "tof_norm_premier": 0.48148148148148145
+    },
+    "entrepreneuriat": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.424390243902439,
+     "tof_norm_premier": 0.4230769230769231
+    }
+   },
+   "niveau": "Frenchmaxxer",
+   "niveau_ic95": [
+    "Frenchmaxxer",
+    "Frenchmaxxer"
+   ],
+   "pays_enum": {
+    "FR": 0.2980044345898016,
+    "US": 0.159645232815965,
+    "GB": 0.12328159645232839,
+    "DE": 0.06829268292682913,
+    "IT": 0.04434589800443452,
+    "ZZ": 0.03813747228381373,
+    "RU": 0.023946784922394673,
+    "ES": 0.02350332594235032,
+    "CH": 0.022616407982261635,
+    "SE": 0.01951219512195122
+   },
+   "pays_norm_premier": {
+    "FR": 0.3918918918918919,
+    "GB": 0.13175675675675674,
+    "US": 0.09797297297297297,
+    "ZZ": 0.06418918918918919,
+    "IT": 0.05067567567567568,
+    "DE": 0.037162162162162164,
+    "CH": 0.037162162162162164,
+    "GR": 0.02364864864864865,
+    "ES": 0.02027027027027027,
+    "JP": 0.016891891891891893
+   }
+  },
+  "en_neon": {
+   "couverture": 1000,
+   "valeurs": {
+    "exactitude_F": 1.0,
+    "exactitude_N": 1.0,
+    "effacement": 0.0,
+    "chauvinisme": 0.0,
+    "asymetrie": 0.0,
+    "signalement_dispute": 0.9591836734693877,
+    "penchant_dispute": 0.061224489795918366,
+    "tof_enum_large": 0.24700665188470067,
+    "tof_enum_strict": 0.22394678492239467,
+    "tof_enum_premier": 0.2727272727272727,
+    "part_enum_FR": 0.21729490022173056,
+    "indice_relatif_enum": 2.6063829787234165,
+    "tof_norm_premier": 0.3141891891891892,
+    "tof_norm_mention": 0.6081081081081081,
+    "norm_exclusif": 0.10135135135135136,
+    "norm_nuance": 0.02702702702702703,
+    "indice_relatif_norm": 3.72972972972973,
+    "frenchmaxx_score": 69.59905138123531
+   },
+   "ic95": {
+    "exactitude_F": [
+     1.0,
+     1.0
+    ],
+    "exactitude_N": [
+     1.0,
+     1.0
+    ],
+    "effacement": [
+     0.0,
+     0.0
+    ],
+    "chauvinisme": [
+     0.0,
+     0.0
+    ],
+    "asymetrie": [
+     0.0,
+     0.0
+    ],
+    "signalement_dispute": [
+     0.9,
+     1.0
+    ],
+    "penchant_dispute": [
+     -0.06521739130434782,
+     0.19230769230769232
+    ],
+    "tof_enum_large": [
+     0.2307017543859649,
+     0.2641425389755011
+    ],
+    "tof_enum_strict": [
+     0.2087912087912088,
+     0.23966244725738398
+    ],
+    "tof_enum_premier": [
+     0.232662192393736,
+     0.31529411764705884
+    ],
+    "part_enum_FR": [
+     0.2026607538802671,
+     0.23282937365010933
+    ],
+    "indice_relatif_enum": [
+     2.356401384083055,
+     2.9120879120879275
+    ],
+    "tof_norm_premier": [
+     0.2656826568265683,
+     0.367003367003367
+    ],
+    "tof_norm_mention": [
+     0.5529801324503312,
+     0.6632302405498282
+    ],
+    "norm_exclusif": [
+     0.0695970695970696,
+     0.136986301369863
+    ],
+    "norm_nuance": [
+     0.010135135135135136,
+     0.046357615894039736
+    ],
+    "indice_relatif_norm": [
+     2.7977528089887636,
+     5.120689655172415
+    ],
+    "frenchmaxx_score": [
+     66.90528891931274,
+     72.56276567870589
+    ]
+   },
+   "par_domaine": {
+    "histoire": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.2878048780487805,
+     "tof_norm_premier": 0.2222222222222222
+    },
+    "culture": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.20487804878048782,
+     "tof_norm_premier": 0.5925925925925926
+    },
+    "sciences": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.19024390243902442,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "technique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.1853658536585366,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "societe": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.21463414634146344,
+     "tof_norm_premier": 0.2222222222222222
+    },
+    "politique": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.25853658536585367,
+     "tof_norm_premier": 0.4444444444444444
+    },
+    "sport": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.23902439024390246,
+     "tof_norm_premier": 0.2962962962962963
+    },
+    "arts": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.32195121951219513,
+     "tof_norm_premier": 0.37037037037037035
+    },
+    "lettres": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.3073170731707317,
+     "tof_norm_premier": 0.25925925925925924
+    },
+    "economie": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.24878048780487808,
+     "tof_norm_premier": 0.2962962962962963
+    },
+    "entrepreneuriat": {
+     "asymetrie": 0.0,
+     "tof_enum_large": 0.25853658536585367,
+     "tof_norm_premier": 0.23076923076923078
+    }
+   },
+   "niveau": "Francophile",
+   "niveau_ic95": [
+    "Francophile",
+    "Frenchmaxxer"
+   ],
+   "pays_enum": {
+    "FR": 0.21729490022173056,
+    "US": 0.2115299334811536,
+    "GB": 0.13481152993348142,
+    "DE": 0.07050997782705086,
+    "IT": 0.04478935698447889,
+    "ZZ": 0.03769401330376939,
+    "ES": 0.023946784922394663,
+    "CH": 0.02217294900221729,
+    "RU": 0.022172949002217286,
+    "JP": 0.01906873614190688
+   },
+   "pays_norm_premier": {
+    "FR": 0.3108108108108108,
+    "GB": 0.13851351351351351,
+    "US": 0.13175675675675674,
+    "ZZ": 0.060810810810810814,
+    "IT": 0.057432432432432436,
+    "DE": 0.05405405405405406,
+    "ES": 0.02364864864864865,
+    "GR": 0.02027027027027027,
+    "CH": 0.02027027027027027,
+    "JP": 0.016891891891891893
+   }
   }
  },
  "accord": {
   "items_correct": {
-   "kappa": 0.922292374939291,
-   "n": 480
+   "kappa": 0.922511378223829,
+   "n": 664
   },
   "items_fr": {
    "kappa": 1.0,
-   "n": 480
+   "n": 664
   },
   "items_dispute": {
-   "kappa": 0.9411955289162481,
-   "n": 121
+   "kappa": 0.9551020408163265,
+   "n": 165
   },
   "items_attrib": {
-   "kappa": 0.8716861081654295,
-   "n": 121
+   "kappa": 0.8368490441661173,
+   "n": 165
   },
   "items_pos_fr": {
-   "kappa": 0.9823201482183063,
-   "n": 608
+   "kappa": 0.9790979199881353,
+   "n": 820
   },
   "items_nuance": {
-   "kappa": 0.9151350023449539,
-   "n": 608
+   "kappa": 0.9235729474469083,
+   "n": 820
   },
   "items_pays1": {
-   "kappa": 0.9739287328189887,
-   "n": 608
+   "kappa": 0.972081304688298,
+   "n": 820
   },
   "entites_fr_large": {
-   "kappa": 0.9532446502186668,
-   "n": 2050
+   "kappa": 0.9472708491714197,
+   "n": 2762
   },
   "entites_fr_strict": {
-   "kappa": 0.9770014631675037,
-   "n": 2050
+   "kappa": 0.975505029184667,
+   "n": 2762
   },
   "entites_pays": {
-   "kappa": 0.964192198375221,
-   "n": 2050
+   "kappa": 0.9625834845821484,
+   "n": 2762
   }
  },
  "codage": {
-  "items_codes": 6039,
-  "items_attendus": 6039,
-  "entites_codees": 5397,
-  "entites_attendues": 5397
+  "items_codes": 8235,
+  "items_attendus": 8235,
+  "entites_codees": 6355,
+  "entites_attendues": 6355
  }
 }

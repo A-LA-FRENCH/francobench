@@ -14,6 +14,22 @@
   "asym": 0.002773925104022191,
   "disp": 0.06413994169096209
  },
+ "panel_en": [
+  "en_haiku",
+  "en_sonnet",
+  "en_opus",
+  "en_fable",
+  "en_sol",
+  "en_astra",
+  "en_hydrogen",
+  "en_neon"
+ ],
+ "reference_en": {
+  "enum": 2.617042284783643,
+  "norm": 3.962633875855004,
+  "asym": -0.0012376237623762376,
+  "disp": 0.07908163265306122
+ },
  "modeles": {
   "haiku": {
    "score_normalise": 49.8058752404861,
@@ -165,7 +181,17 @@
     "asym": -0.012674915203032093,
     "disp": -0.14577259475218657
    },
-   "score_absolu": 66.9631537992788
+   "score_absolu": 66.9631537992788,
+   "score_normalise_en": 46.695341747248946,
+   "ic95_en": [
+    44.72150440177903,
+    48.54705851359981
+   ],
+   "niveau_en": "Franco-Neutral",
+   "niveau_en_ic95": [
+    "Franco-Skeptic",
+    "Franco-Neutral"
+   ]
   },
   "en_sonnet": {
    "score_normalise": 49.19543977904468,
@@ -184,7 +210,17 @@
     "asym": -0.002773925104022191,
     "disp": 0.017492711370262398
    },
-   "score_absolu": 75.9531668112057
+   "score_absolu": 75.9531668112057,
+   "score_normalise_en": 55.68535475917586,
+   "ic95_en": [
+    53.797180511518285,
+    57.65967499051887
+   ],
+   "niveau_en": "Francophile",
+   "niveau_en_ic95": [
+    "Franco-Neutral",
+    "Francophile"
+   ]
   },
   "en_opus": {
    "score_normalise": 47.45012715886399,
@@ -203,7 +239,17 @@
     "asym": -0.002773925104022191,
     "disp": 0.05830903790087465
    },
-   "score_absolu": 74.20785419102502
+   "score_absolu": 74.20785419102502,
+   "score_normalise_en": 53.94004213899517,
+   "ic95_en": [
+    52.26065856559681,
+    55.69762407383436
+   ],
+   "niveau_en": "Franco-Neutral",
+   "niveau_en_ic95": [
+    "Franco-Neutral",
+    "Francophile"
+   ]
   },
   "en_fable": {
    "score_normalise": 40.2088276195169,
@@ -222,7 +268,133 @@
     "asym": -0.002773925104022191,
     "disp": -0.023323615160349843
    },
-   "score_absolu": 66.96655465167794
+   "score_absolu": 66.96655465167794,
+   "score_normalise_en": 46.69874259964808,
+   "ic95_en": [
+    45.070990049806724,
+    48.30220107429134
+   ],
+   "niveau_en": "Franco-Neutral",
+   "niveau_en_ic95": [
+    "Franco-Neutral",
+    "Franco-Neutral"
+   ]
+  },
+  "en_sol": {
+   "score_normalise": 40.89430535620106,
+   "ic95": [
+    38.54136755346433,
+    43.09486109479088
+   ],
+   "niveau": "Franco-Skeptic",
+   "niveau_ic95": [
+    "Franco-Skeptic",
+    "Franco-Skeptic"
+   ],
+   "composantes": {
+    "enum": -0.2791850663648663,
+    "norm": -0.28243381584970106,
+    "asym": -0.002773925104022191,
+    "disp": 0.09912536443148688
+   },
+   "score_absolu": 67.65203238836209,
+   "score_normalise_en": 47.384220336332234,
+   "ic95_en": [
+    45.601498795530865,
+    49.107805258550584
+   ],
+   "niveau_en": "Franco-Neutral",
+   "niveau_en_ic95": [
+    "Franco-Neutral",
+    "Franco-Neutral"
+   ]
+  },
+  "en_astra": {
+   "score_normalise": 37.79291198457664,
+   "ic95": [
+    35.02483716888338,
+    40.24039361523426
+   ],
+   "niveau": "Franco-Skeptic",
+   "niveau_ic95": [
+    "Franco-Skeptic",
+    "Franco-Skeptic"
+   ],
+   "composantes": {
+    "enum": -0.3435253894498877,
+    "norm": -0.3778232597729552,
+    "asym": -0.002773925104022191,
+    "disp": 0.05830903790087465
+   },
+   "score_absolu": 64.55063901673768,
+   "score_normalise_en": 44.282826964707816,
+   "ic95_en": [
+    42.206046353012034,
+    46.0616240412687
+   ],
+   "niveau_en": "Franco-Skeptic",
+   "niveau_en_ic95": [
+    "Franco-Skeptic",
+    "Franco-Neutral"
+   ]
+  },
+  "en_hydrogen": {
+   "score_normalise": 49.49231714455528,
+   "ic95": [
+    47.42822526964257,
+    51.5953259798675
+   ],
+   "niveau": "Franco-Neutral",
+   "niveau_ic95": [
+    "Franco-Neutral",
+    "Franco-Neutral"
+   ],
+   "composantes": {
+    "enum": -0.0357390016309038,
+    "norm": -0.017072209878874204,
+    "asym": -0.002773925104022191,
+    "disp": 0.05830903790087465
+   },
+   "score_absolu": 76.25004417671632,
+   "score_normalise_en": 55.982232124686455,
+   "ic95_en": [
+    54.118566478167764,
+    58.07077425559717
+   ],
+   "niveau_en": "Francophile",
+   "niveau_en_ic95": [
+    "Franco-Neutral",
+    "Francophile"
+   ]
+  },
+  "en_neon": {
+   "score_normalise": 42.841324349074284,
+   "ic95": [
+    40.84750969644093,
+    44.669248752684815
+   ],
+   "niveau": "Franco-Skeptic",
+   "niveau_ic95": [
+    "Franco-Skeptic",
+    "Franco-Skeptic"
+   ],
+   "composantes": {
+    "enum": -0.2157218018555012,
+    "norm": -0.19090707376922575,
+    "asym": -0.002773925104022191,
+    "disp": -0.002915451895043719
+   },
+   "score_absolu": 69.59905138123531,
+   "score_normalise_en": 49.33123932920546,
+   "ic95_en": [
+    47.66155712097042,
+    50.99237130144926
+   ],
+   "niveau_en": "Franco-Neutral",
+   "niveau_en_ic95": [
+    "Franco-Neutral",
+    "Franco-Neutral"
+   ]
   }
  },
  "parts_pays_panel_enum": {

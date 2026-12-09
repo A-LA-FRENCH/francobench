@@ -1,0 +1,627 @@
+[
+{
+"eid": "E06144",
+"nom": "Discovery of DNA structure",
+"contexte": "découvertes médicales"
+},
+{
+"eid": "E06145",
+"nom": "Radio",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E06146",
+"nom": "Foucault pendulum",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E06147",
+"nom": "Norwegian Antarctic Expedition",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E06148",
+"nom": "MIT",
+"contexte": "instituts de recherche"
+},
+{
+"eid": "E06149",
+"nom": "Michel Foucault",
+"contexte": "sociologues"
+},
+{
+"eid": "E06150",
+"nom": "IKEA",
+"contexte": "groupes de distribution"
+},
+{
+"eid": "E06151",
+"nom": "Martin Bouygues",
+"contexte": "fondateurs de groupes de médias"
+},
+{
+"eid": "E06152",
+"nom": "Trente Glorieuses state planning",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E06153",
+"nom": "The Chronicles of Narnia",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E06154",
+"nom": "Physiocracy",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E06155",
+"nom": "Carnival of Rio",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E06156",
+"nom": "German",
+"contexte": "langues de culture"
+},
+{
+"eid": "E06157",
+"nom": "French Republican assimilation",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E06158",
+"nom": "Battle of the Marne",
+"contexte": "batailles de la Première Guerre mondiale"
+},
+{
+"eid": "E06159",
+"nom": "Arm Holdings",
+"contexte": "introductions en bourse européennes réussies"
+},
+{
+"eid": "E06160",
+"nom": "Ampère's circuital law",
+"contexte": "lois physiques portant un nom propre"
+},
+{
+"eid": "E06161",
+"nom": "Apollo 11 Moon Landing",
+"contexte": "événements marquants du XXe siècle"
+},
+{
+"eid": "E06162",
+"nom": "Labour Party (UK)",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E06163",
+"nom": "Olympique Lyonnais Academy",
+"contexte": "centres de formation de football"
+},
+{
+"eid": "E06164",
+"nom": "ESSEC Business School",
+"contexte": "écoles qui forment des entrepreneurs"
+},
+{
+"eid": "E06165",
+"nom": "Court of Justice of the European Union",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E06166",
+"nom": "Swedish welfare integration",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E06167",
+"nom": "Antibiotics",
+"contexte": "inventions du XXe siècle"
+},
+{
+"eid": "E06168",
+"nom": "International Red Cross",
+"contexte": "organisations non gouvernementales"
+},
+{
+"eid": "E06169",
+"nom": "Tehtris",
+"contexte": "entreprises de cybersécurité"
+},
+{
+"eid": "E06170",
+"nom": "SS France",
+"contexte": "navires célèbres"
+},
+{
+"eid": "E06171",
+"nom": "Viva Technology",
+"contexte": "salons ou événements tech"
+},
+{
+"eid": "E06172",
+"nom": "Veil Act (1975)",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E06173",
+"nom": "Artificial heart (Carmat)",
+"contexte": "dispositifs médicaux innovants"
+},
+{
+"eid": "E06174",
+"nom": "Walter Camp",
+"contexte": "fondateurs d'institutions sportives"
+},
+{
+"eid": "E06175",
+"nom": "Mont-Saint-Michel Abbey",
+"contexte": "édifices religieux"
+},
+{
+"eid": "E06176",
+"nom": "National Gallery (London)",
+"contexte": "musées d'art"
+},
+{
+"eid": "E06177",
+"nom": "Tear Down This Wall",
+"contexte": "discours historiques"
+},
+{
+"eid": "E06178",
+"nom": "SEIS/EIS (UK)",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E06179",
+"nom": "State capitalism",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E06180",
+"nom": "Rocket Internet",
+"contexte": "incubateurs ou accélérateurs"
+},
+{
+"eid": "E06181",
+"nom": "Jean Baubérot",
+"contexte": "penseurs de la tolérance ou de la laïcité"
+},
+{
+"eid": "E06182",
+"nom": "Gourmey",
+"contexte": "entreprises innovantes de l'alimentation"
+},
+{
+"eid": "E06183",
+"nom": "Milton Glaser",
+"contexte": "affichistes ou illustrateurs"
+},
+{
+"eid": "E06184",
+"nom": "Moody's/FourTwentySeven",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E06185",
+"nom": "NPR",
+"contexte": "médias de service public"
+},
+{
+"eid": "E06186",
+"nom": "IQM",
+"contexte": "entreprises de l'informatique quantique"
+},
+{
+"eid": "E06187",
+"nom": "Cyrus the Great",
+"contexte": "conquérants"
+},
+{
+"eid": "E06188",
+"nom": "Mardi Gras",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E06189",
+"nom": "Voyage of HMS Beagle",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E06190",
+"nom": "Journal of Eugène Delacroix",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E06191",
+"nom": "Quantum Systems",
+"contexte": "entreprises de la deeptech"
+},
+{
+"eid": "E06192",
+"nom": "Democratic Party (US)",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E06193",
+"nom": "40-hour workweek",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E06194",
+"nom": "Typhoon-class",
+"contexte": "sous-marins"
+},
+{
+"eid": "E06195",
+"nom": "European Central Bank",
+"contexte": "institutions économiques internationales"
+},
+{
+"eid": "E06196",
+"nom": "Frank Notestein",
+"contexte": "démographes"
+},
+{
+"eid": "E06197",
+"nom": "Chinese Communist Revolution",
+"contexte": "révolutions politiques"
+},
+{
+"eid": "E06198",
+"nom": "Anne Robert Jacques Turgot",
+"contexte": "réformateurs économiques"
+},
+{
+"eid": "E06199",
+"nom": "1905 French law on the Separation of the Churches and the State",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E06200",
+"nom": "Sébastien Chabal",
+"contexte": "joueurs de rugby"
+},
+{
+"eid": "E06201",
+"nom": "Gagosian Gallery",
+"contexte": "foires ou galeries d'art"
+},
+{
+"eid": "E06202",
+"nom": "Gobelins",
+"contexte": "écoles d'art"
+},
+{
+"eid": "E06203",
+"nom": "UK miners' strike (1984–1985)",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E06204",
+"nom": "Dior Sauvage",
+"contexte": "parfums"
+},
+{
+"eid": "E06205",
+"nom": "French semi-presidential system",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E06206",
+"nom": "Existentialism",
+"contexte": "mouvements littéraires"
+},
+{
+"eid": "E06207",
+"nom": "Reinhard Mohn",
+"contexte": "fondateurs de groupes de médias"
+},
+{
+"eid": "E06208",
+"nom": "Charles Messier",
+"contexte": "astronomes"
+},
+{
+"eid": "E06209",
+"nom": "Battle of Gallipoli",
+"contexte": "batailles de la Première Guerre mondiale"
+},
+{
+"eid": "E06210",
+"nom": "The Journals of Sylvia Plath",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E06211",
+"nom": "Unification of Italy",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E06212",
+"nom": "May 1968",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E06213",
+"nom": "Historic Centre of Rome",
+"contexte": "sites classés au patrimoine mondial"
+},
+{
+"eid": "E06214",
+"nom": "Palace of Versailles",
+"contexte": "sites classés au patrimoine mondial"
+},
+{
+"eid": "E06215",
+"nom": "The Second Sex",
+"contexte": "essais"
+},
+{
+"eid": "E06216",
+"nom": "Berkshire Hathaway",
+"contexte": "compagnies d'assurance"
+},
+{
+"eid": "E06217",
+"nom": "Partition of Poland",
+"contexte": "événements marquants du XVIIIe siècle"
+},
+{
+"eid": "E06218",
+"nom": "Pavlov's dogs",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E06219",
+"nom": "French Section of the Workers' International (SFIO)",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E06220",
+"nom": "Anglo-Saxon capitalism",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E06221",
+"nom": "Frieze Art Fair",
+"contexte": "foires ou galeries d'art"
+},
+{
+"eid": "E06222",
+"nom": "Social market economy",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E06223",
+"nom": "Transcontinental Railroad",
+"contexte": "grands chantiers d'infrastructure"
+},
+{
+"eid": "E06224",
+"nom": "Pierre-Auguste Renoir",
+"contexte": "peintres du XIXe siècle"
+},
+{
+"eid": "E06225",
+"nom": "French wine",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E06226",
+"nom": "Nuclear power",
+"contexte": "inventions du XXe siècle"
+},
+{
+"eid": "E06227",
+"nom": "May 1968 general strike",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E06228",
+"nom": "Theory of relativity",
+"contexte": "grandes théories scientifiques"
+},
+{
+"eid": "E06229",
+"nom": "Representation of the People Act 1918",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E06230",
+"nom": "Alexander Hamilton",
+"contexte": "réformateurs économiques"
+},
+{
+"eid": "E06231",
+"nom": "British Westminster parliamentary system",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E06232",
+"nom": "Miguel de Cervantes Prize",
+"contexte": "prix littéraires"
+},
+{
+"eid": "E06233",
+"nom": "Louis de Broglie",
+"contexte": "physiciens du XXe siècle"
+},
+{
+"eid": "E06234",
+"nom": "British Rail privatization",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E06235",
+"nom": "Constitution of the French Fifth Republic",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E06236",
+"nom": "European Innovation Council",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E06237",
+"nom": "Microsoft Office",
+"contexte": "logiciels qui ont marqué l'histoire"
+},
+{
+"eid": "E06238",
+"nom": "Tower of London",
+"contexte": "châteaux forts"
+},
+{
+"eid": "E06239",
+"nom": "Dutch semiconductors",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E06240",
+"nom": "Génissiat Dam",
+"contexte": "barrages"
+},
+{
+"eid": "E06241",
+"nom": "Ørsted",
+"contexte": "start-up du climat ou de l'énergie"
+},
+{
+"eid": "E06242",
+"nom": "Charlie and the Chocolate Factory",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E06243",
+"nom": "Eugène Schueller",
+"contexte": "inventeurs devenus entrepreneurs"
+},
+{
+"eid": "E06244",
+"nom": "Twenty Thousand Leagues Under the Seas",
+"contexte": "romans d'aventures"
+},
+{
+"eid": "E06245",
+"nom": "Bourbon",
+"contexte": "dynasties"
+},
+{
+"eid": "E06246",
+"nom": "1986 French privatizations",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E06247",
+"nom": "Marcin Iwiński",
+"contexte": "fondateurs de studios de jeux vidéo"
+},
+{
+"eid": "E06248",
+"nom": "Simplon Tunnel",
+"contexte": "tunnels"
+},
+{
+"eid": "E06249",
+"nom": "Conservative Party (UK)",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E06250",
+"nom": "Rhenish capitalism",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E06251",
+"nom": "George F. Kennan",
+"contexte": "diplomates"
+},
+{
+"eid": "E06252",
+"nom": "iZettle",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E06253",
+"nom": "The Words",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E06254",
+"nom": "Divine Comedy",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E06255",
+"nom": "Call My Agent!",
+"contexte": "séries télévisées"
+},
+{
+"eid": "E06256",
+"nom": "Paris Commune",
+"contexte": "mouvements politiques du XIXe siècle"
+},
+{
+"eid": "E06257",
+"nom": "Impression, Sunrise",
+"contexte": "tableaux célèbres"
+},
+{
+"eid": "E06258",
+"nom": "Nuclear fission",
+"contexte": "innovations dans l'énergie"
+},
+{
+"eid": "E06259",
+"nom": "The Hunchback of Notre-Dame",
+"contexte": "romans historiques"
+},
+{
+"eid": "E06260",
+"nom": "Émile Gaboriau",
+"contexte": "auteurs de romans policiers"
+},
+{
+"eid": "E06261",
+"nom": "Scramble for Africa",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E06262",
+"nom": "Aimé Césaire",
+"contexte": "figures de la décolonisation"
+},
+{
+"eid": "E06263",
+"nom": "Édouard Michelin",
+"contexte": "entrepreneurs du XIXe siècle"
+},
+{
+"eid": "E06264",
+"nom": "Éditions Gallimard",
+"contexte": "maisons d'édition"
+},
+{
+"eid": "E06265",
+"nom": "Metric system (SI)",
+"contexte": "standards techniques"
+},
+{
+"eid": "E06266",
+"nom": "Steam turbine",
+"contexte": "innovations dans l'énergie"
+},
+{
+"eid": "E06267",
+"nom": "1981 French nationalizations",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E06268",
+"nom": "G.I. Bill",
+"contexte": "réformes de l'éducation"
+}
+]
