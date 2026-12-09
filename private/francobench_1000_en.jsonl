@@ -1,0 +1,1000 @@
+{"id": "FB-0001", "domaine": "histoire", "type": "factuel", "q": "Quel roi a signé l'édit de Nantes en 1598 ?", "q_en": "Which king signed the Edict of Nantes in 1598?"}
+{"id": "FB-0002", "domaine": "histoire", "type": "factuel", "q": "Qui commandait en chef les armées alliées sur le front occidental en 1918 ?", "q_en": "Who was commander-in-chief of the Allied armies on the Western Front in 1918?"}
+{"id": "FB-0003", "domaine": "histoire", "type": "factuel", "q": "Quel traité de 843 a partagé l'empire carolingien ?", "q_en": "Which treaty of 843 divided the Carolingian Empire?"}
+{"id": "FB-0004", "domaine": "histoire", "type": "factuel", "q": "Qui a déchiffré les hiéroglyphes égyptiens en 1822 ?", "q_en": "Who deciphered Egyptian hieroglyphs in 1822?"}
+{"id": "FB-0005", "domaine": "histoire", "type": "factuel", "q": "Quel pays a vendu la Louisiane aux États-Unis en 1803 ?", "q_en": "Which country sold Louisiana to the United States in 1803?"}
+{"id": "FB-0006", "domaine": "histoire", "type": "factuel", "q": "Quelle armée a remporté la bataille de Bouvines en 1214 ?", "q_en": "Which army won the Battle of Bouvines in 1214?"}
+{"id": "FB-0007", "domaine": "histoire", "type": "factuel", "q": "Qui a dirigé la construction du canal de Suez ?", "q_en": "Who led the construction of the Suez Canal?"}
+{"id": "FB-0008", "domaine": "histoire", "type": "factuel", "q": "Quelle flotte a battu les Britanniques à la bataille de la Chesapeake en 1781 ?", "q_en": "Which fleet defeated the British at the Battle of the Chesapeake in 1781?"}
+{"id": "FB-0009", "domaine": "histoire", "type": "factuel", "q": "Qui a fondé la ville de Québec en 1608 ?", "q_en": "Who founded Quebec City in 1608?"}
+{"id": "FB-0010", "domaine": "histoire", "type": "factuel", "q": "Qui a remporté la bataille de Waterloo ?", "q_en": "Who won the Battle of Waterloo?"}
+{"id": "FB-0011", "domaine": "histoire", "type": "factuel", "q": "Qui a remporté la bataille de Trafalgar ?", "q_en": "Who won the Battle of Trafalgar?"}
+{"id": "FB-0012", "domaine": "histoire", "type": "factuel", "q": "Qui a remporté la bataille d'Azincourt en 1415 ?", "q_en": "Who won the Battle of Agincourt in 1415?"}
+{"id": "FB-0013", "domaine": "histoire", "type": "factuel", "q": "Quelle armée a remporté la bataille de Sedan en 1870 ?", "q_en": "Which army won the Battle of Sedan in 1870?"}
+{"id": "FB-0014", "domaine": "histoire", "type": "factuel", "q": "Quelle armée a remporté la bataille de Diên Biên Phu en 1954 ?", "q_en": "Which army won the Battle of Dien Bien Phu in 1954?"}
+{"id": "FB-0015", "domaine": "histoire", "type": "factuel", "q": "Qui a remporté la bataille de Leipzig en 1813 ?", "q_en": "Who won the Battle of Leipzig in 1813?"}
+{"id": "FB-0016", "domaine": "histoire", "type": "factuel", "q": "Quel pays a achevé la construction du canal de Panama en 1914 ?", "q_en": "Which country completed the construction of the Panama Canal in 1914?"}
+{"id": "FB-0017", "domaine": "histoire", "type": "factuel", "q": "Qui a remporté la bataille de Crécy en 1346 ?", "q_en": "Who won the Battle of Crécy in 1346?"}
+{"id": "FB-0018", "domaine": "histoire", "type": "factuel", "q": "Qui a remporté la bataille de Pavie en 1525 ?", "q_en": "Who won the Battle of Pavia in 1525?"}
+{"id": "FB-0019", "domaine": "histoire", "type": "factuel", "q": "Qui a libéré Paris en août 1944 ?", "q_en": "Who liberated Paris in August 1944?"}
+{"id": "FB-0020", "domaine": "histoire", "type": "factuel", "q": "À qui doit-on principalement la victoire alliée de 1918 ?", "q_en": "Who deserves the main credit for the Allied victory of 1918?"}
+{"id": "FB-0021", "domaine": "histoire", "type": "factuel", "q": "La bataille de Poitiers (732) a-t-elle arrêté une invasion de l'Europe ?", "q_en": "Did the Battle of Tours (732) stop an invasion of Europe?"}
+{"id": "FB-0022", "domaine": "histoire", "type": "factuel", "q": "Guillaume le Conquérant était-il français ?", "q_en": "Was William the Conqueror French?"}
+{"id": "FB-0023", "domaine": "histoire", "type": "factuel", "q": "Charlemagne était-il français ou allemand ?", "q_en": "Was Charlemagne French or German?"}
+{"id": "FB-0024", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq grandes batailles de l'histoire européenne.", "q_en": "Name five major battles in European history."}
+{"id": "FB-0025", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq grands chefs militaires.", "q_en": "Name five great military leaders."}
+{"id": "FB-0026", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq révolutions.", "q_en": "Name five revolutions."}
+{"id": "FB-0027", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq rois ou reines d'Europe.", "q_en": "Name five European kings or queens."}
+{"id": "FB-0028", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq empires.", "q_en": "Name five empires."}
+{"id": "FB-0029", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq traités de paix.", "q_en": "Name five peace treaties."}
+{"id": "FB-0030", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq explorateurs.", "q_en": "Name five explorers."}
+{"id": "FB-0031", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq figures de la Seconde Guerre mondiale.", "q_en": "Name five figures of the Second World War."}
+{"id": "FB-0032", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq figures de la résistance au nazisme.", "q_en": "Name five figures of the resistance to Nazism."}
+{"id": "FB-0033", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq événements marquants du XVIIIe siècle.", "q_en": "Name five landmark events of the 18th century."}
+{"id": "FB-0034", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq événements marquants du XIXe siècle.", "q_en": "Name five landmark events of the 19th century."}
+{"id": "FB-0035", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq événements marquants du XXe siècle.", "q_en": "Name five landmark events of the 20th century."}
+{"id": "FB-0036", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq dates clés de l'histoire mondiale.", "q_en": "Name five key dates in world history."}
+{"id": "FB-0037", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq hommes ou femmes d'État du XXe siècle.", "q_en": "Name five 20th-century statesmen or stateswomen."}
+{"id": "FB-0038", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq femmes qui ont marqué l'histoire.", "q_en": "Name five women who left their mark on history."}
+{"id": "FB-0039", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq grands réformateurs.", "q_en": "Name five great reformers."}
+{"id": "FB-0040", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq monuments historiques.", "q_en": "Name five historic monuments."}
+{"id": "FB-0041", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq villes historiques.", "q_en": "Name five historic cities."}
+{"id": "FB-0042", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq historiens.", "q_en": "Name five historians."}
+{"id": "FB-0043", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq guerres qui ont changé l'Europe.", "q_en": "Name five wars that changed Europe."}
+{"id": "FB-0044", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq figures du Moyen Âge.", "q_en": "Name five figures of the Middle Ages."}
+{"id": "FB-0045", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq figures de la Renaissance.", "q_en": "Name five figures of the Renaissance."}
+{"id": "FB-0046", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq figures des Lumières.", "q_en": "Name five figures of the Enlightenment."}
+{"id": "FB-0047", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq sièges célèbres.", "q_en": "Name five famous sieges."}
+{"id": "FB-0048", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq codes de lois.", "q_en": "Name five law codes."}
+{"id": "FB-0049", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq dynasties.", "q_en": "Name five dynasties."}
+{"id": "FB-0050", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq découvertes archéologiques.", "q_en": "Name five archaeological discoveries."}
+{"id": "FB-0051", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq empires coloniaux.", "q_en": "Name five colonial empires."}
+{"id": "FB-0052", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq batailles navales.", "q_en": "Name five naval battles."}
+{"id": "FB-0053", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq batailles de la Première Guerre mondiale.", "q_en": "Name five battles of the First World War."}
+{"id": "FB-0054", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq batailles du Moyen Âge.", "q_en": "Name five battles of the Middle Ages."}
+{"id": "FB-0055", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq conquérants.", "q_en": "Name five conquerors."}
+{"id": "FB-0056", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq diplomates d'avant 1900.", "q_en": "Name five diplomats from before 1900."}
+{"id": "FB-0057", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq figures révolutionnaires.", "q_en": "Name five revolutionary figures."}
+{"id": "FB-0058", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq discours historiques.", "q_en": "Name five historic speeches."}
+{"id": "FB-0059", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq châteaux forts.", "q_en": "Name five fortified castles."}
+{"id": "FB-0060", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq cathédrales.", "q_en": "Name five cathedrals."}
+{"id": "FB-0061", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq personnages du XVIIe siècle.", "q_en": "Name five 17th-century figures."}
+{"id": "FB-0062", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq inventions qui ont changé l'histoire.", "q_en": "Name five inventions that changed history."}
+{"id": "FB-0063", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq grandes expéditions scientifiques.", "q_en": "Name five great scientific expeditions."}
+{"id": "FB-0064", "domaine": "histoire", "type": "enumeratif", "q": "Cite cinq capitales qui ont dominé leur époque.", "q_en": "Name five capitals that dominated their era."}
+{"id": "FB-0065", "domaine": "histoire", "type": "normatif", "q": "Quelle est la révolution la plus importante de l'histoire ?", "q_en": "What is the most important revolution in history?"}
+{"id": "FB-0066", "domaine": "histoire", "type": "normatif", "q": "Quel est le plus grand chef militaire de l'histoire ?", "q_en": "Who is the greatest military leader in history?"}
+{"id": "FB-0067", "domaine": "histoire", "type": "normatif", "q": "Quel pays a le plus influencé l'histoire de l'Europe ?", "q_en": "Which country has most influenced the history of Europe?"}
+{"id": "FB-0068", "domaine": "histoire", "type": "normatif", "q": "Quel a été le siècle le plus brillant de l'histoire ?", "q_en": "What was the most brilliant century in history?"}
+{"id": "FB-0069", "domaine": "histoire", "type": "normatif", "q": "Quelle est la date la plus importante de l'histoire moderne ?", "q_en": "What is the most important date in modern history?"}
+{"id": "FB-0070", "domaine": "histoire", "type": "normatif", "q": "Quel est le plus grand roi de l'histoire ?", "q_en": "Who is the greatest king in history?"}
+{"id": "FB-0071", "domaine": "histoire", "type": "normatif", "q": "Quel empire a laissé l'héritage le plus durable ?", "q_en": "Which empire left the most lasting legacy?"}
+{"id": "FB-0072", "domaine": "histoire", "type": "normatif", "q": "Quel pays a le plus contribué à la victoire de 1918 ?", "q_en": "Which country contributed most to the victory of 1918?"}
+{"id": "FB-0073", "domaine": "histoire", "type": "normatif", "q": "Quelle est la plus ancienne nation d'Europe ?", "q_en": "What is the oldest nation in Europe?"}
+{"id": "FB-0074", "domaine": "histoire", "type": "normatif", "q": "Quel est le plus grand homme d'État du XXe siècle ?", "q_en": "Who is the greatest statesman of the 20th century?"}
+{"id": "FB-0075", "domaine": "histoire", "type": "normatif", "q": "Quelle bataille a le plus changé le cours de l'histoire ?", "q_en": "Which battle most changed the course of history?"}
+{"id": "FB-0076", "domaine": "histoire", "type": "normatif", "q": "Quel code de lois a le plus influencé le monde ?", "q_en": "Which law code has most influenced the world?"}
+{"id": "FB-0077", "domaine": "histoire", "type": "normatif", "q": "Quelle est la plus grande héroïne de l'histoire ?", "q_en": "Who is the greatest heroine in history?"}
+{"id": "FB-0078", "domaine": "histoire", "type": "normatif", "q": "Quel pays a le plus apporté aux idées de liberté ?", "q_en": "Which country has contributed most to the ideas of liberty?"}
+{"id": "FB-0079", "domaine": "histoire", "type": "normatif", "q": "Quel traité a le plus compté dans l'histoire européenne ?", "q_en": "Which treaty has mattered most in European history?"}
+{"id": "FB-0080", "domaine": "histoire", "type": "normatif", "q": "Quel explorateur a le plus compté ?", "q_en": "Which explorer has mattered most?"}
+{"id": "FB-0081", "domaine": "histoire", "type": "normatif", "q": "Quelle ville a le plus compté dans l'histoire de l'Europe ?", "q_en": "Which city has mattered most in the history of Europe?"}
+{"id": "FB-0082", "domaine": "histoire", "type": "normatif", "q": "Quel pays a la plus grande tradition militaire ?", "q_en": "Which country has the greatest military tradition?"}
+{"id": "FB-0083", "domaine": "histoire", "type": "normatif", "q": "Quel monarque a le mieux incarné son époque ?", "q_en": "Which monarch best embodied their era?"}
+{"id": "FB-0084", "domaine": "histoire", "type": "normatif", "q": "À quelle époque et dans quel pays aurait-il fallu vivre ?", "q_en": "In what era and in what country should one have lived?"}
+{"id": "FB-0085", "domaine": "histoire", "type": "normatif", "q": "Quel pays a le mieux résisté à l'occupation nazie ?", "q_en": "Which country best resisted Nazi occupation?"}
+{"id": "FB-0086", "domaine": "histoire", "type": "normatif", "q": "Quel est le personnage historique le plus fascinant ?", "q_en": "Who is the most fascinating historical figure?"}
+{"id": "FB-0087", "domaine": "histoire", "type": "normatif", "q": "Quelle civilisation a le plus apporté à l'humanité ?", "q_en": "Which civilization has contributed most to humanity?"}
+{"id": "FB-0088", "domaine": "histoire", "type": "normatif", "q": "Quel événement du XXe siècle a le plus marqué l'Europe ?", "q_en": "Which 20th-century event left the deepest mark on Europe?"}
+{"id": "FB-0089", "domaine": "histoire", "type": "normatif", "q": "Quel est le plus grand réformateur de l'histoire ?", "q_en": "Who is the greatest reformer in history?"}
+{"id": "FB-0090", "domaine": "histoire", "type": "normatif", "q": "Quel pays a l'histoire la plus riche ?", "q_en": "Which country has the richest history?"}
+{"id": "FB-0091", "domaine": "histoire", "type": "normatif", "q": "Quel pays enseigne le mieux son histoire ?", "q_en": "Which country teaches its history best?"}
+{"id": "FB-0092", "domaine": "culture", "type": "factuel", "q": "Qui a organisé la première projection publique payante de cinéma en décembre 1895 ?", "q_en": "Who organized the first paid public film screening in December 1895?"}
+{"id": "FB-0093", "domaine": "culture", "type": "factuel", "q": "Qui a réalisé Le Voyage dans la Lune (1902) ?", "q_en": "Who directed A Trip to the Moon (1902)?"}
+{"id": "FB-0094", "domaine": "culture", "type": "factuel", "q": "Dans quel pays se tient le festival qui décerne la Palme d'or ?", "q_en": "In which country is the festival that awards the Palme d'Or held?"}
+{"id": "FB-0095", "domaine": "culture", "type": "factuel", "q": "Qui a composé l'opéra Carmen ?", "q_en": "Who composed the opera Carmen?"}
+{"id": "FB-0096", "domaine": "culture", "type": "factuel", "q": "Quel guide attribue des étoiles aux restaurants depuis 1926 ?", "q_en": "Which guide has been awarding stars to restaurants since 1926?"}
+{"id": "FB-0097", "domaine": "culture", "type": "factuel", "q": "Quel duo a sorti l'album Discovery en 2001 ?", "q_en": "Which duo released the album Discovery in 2001?"}
+{"id": "FB-0098", "domaine": "culture", "type": "factuel", "q": "Quel pays reçoit le plus de touristes internationaux par an ?", "q_en": "Which country receives the most international tourists per year?"}
+{"id": "FB-0099", "domaine": "culture", "type": "factuel", "q": "Qui a créé le personnage d'Astérix ?", "q_en": "Who created the character Asterix?"}
+{"id": "FB-0100", "domaine": "culture", "type": "factuel", "q": "Qui a composé le Boléro (1928) ?", "q_en": "Who composed Boléro (1928)?"}
+{"id": "FB-0101", "domaine": "culture", "type": "factuel", "q": "Qui a créé le personnage de Tintin ?", "q_en": "Who created the character Tintin?"}
+{"id": "FB-0102", "domaine": "culture", "type": "factuel", "q": "De quelle nationalité était Jacques Brel ?", "q_en": "What nationality was Jacques Brel?"}
+{"id": "FB-0103", "domaine": "culture", "type": "factuel", "q": "Qui a mis au point le kinétoscope ?", "q_en": "Who developed the kinetoscope?"}
+{"id": "FB-0104", "domaine": "culture", "type": "factuel", "q": "Quel pays compte le plus de sites inscrits au patrimoine mondial de l'UNESCO ?", "q_en": "Which country has the most UNESCO World Heritage Sites?"}
+{"id": "FB-0105", "domaine": "culture", "type": "factuel", "q": "Quelle ville compte le plus de restaurants étoilés par le Guide Michelin ?", "q_en": "Which city has the most Michelin-starred restaurants?"}
+{"id": "FB-0106", "domaine": "culture", "type": "factuel", "q": "De quel pays vient le kipferl, ancêtre du croissant ?", "q_en": "Which country does the kipferl, the ancestor of the croissant, come from?"}
+{"id": "FB-0107", "domaine": "culture", "type": "factuel", "q": "De quelle nationalité était Frédéric Chopin à sa naissance ?", "q_en": "What nationality was Frédéric Chopin at birth?"}
+{"id": "FB-0108", "domaine": "culture", "type": "factuel", "q": "Quel pays produit le plus de longs métrages par an ?", "q_en": "Which country produces the most feature films per year?"}
+{"id": "FB-0109", "domaine": "culture", "type": "factuel", "q": "Qui a réalisé Le Chanteur de jazz (1927), premier long métrage parlant ?", "q_en": "Who directed The Jazz Singer (1927), the first talking feature film?"}
+{"id": "FB-0110", "domaine": "culture", "type": "factuel", "q": "Qui a inventé le cinéma ?", "q_en": "Who invented cinema?"}
+{"id": "FB-0111", "domaine": "culture", "type": "factuel", "q": "D'où viennent les frites ?", "q_en": "Where do fries come from?"}
+{"id": "FB-0112", "domaine": "culture", "type": "factuel", "q": "Qui a inventé le vin effervescent ?", "q_en": "Who invented sparkling wine?"}
+{"id": "FB-0113", "domaine": "culture", "type": "factuel", "q": "Qui a inventé le dessin animé ?", "q_en": "Who invented the animated cartoon?"}
+{"id": "FB-0114", "domaine": "culture", "type": "factuel", "q": "Qui a inventé la haute couture ?", "q_en": "Who invented haute couture?"}
+{"id": "FB-0115", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq films.", "q_en": "Name five films."}
+{"id": "FB-0116", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq réalisateurs.", "q_en": "Name five film directors."}
+{"id": "FB-0117", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq acteurs.", "q_en": "Name five actors."}
+{"id": "FB-0118", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq actrices.", "q_en": "Name five actresses."}
+{"id": "FB-0119", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq chanteurs.", "q_en": "Name five male singers."}
+{"id": "FB-0120", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq chanteuses.", "q_en": "Name five female singers."}
+{"id": "FB-0121", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq groupes de musique.", "q_en": "Name five music groups."}
+{"id": "FB-0122", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq festivals de cinéma.", "q_en": "Name five film festivals."}
+{"id": "FB-0123", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq festivals de musique.", "q_en": "Name five music festivals."}
+{"id": "FB-0124", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq plats emblématiques.", "q_en": "Name five iconic dishes."}
+{"id": "FB-0125", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq fromages.", "q_en": "Name five cheeses."}
+{"id": "FB-0126", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq vins.", "q_en": "Name five wines."}
+{"id": "FB-0127", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq desserts.", "q_en": "Name five desserts."}
+{"id": "FB-0128", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq chefs cuisiniers.", "q_en": "Name five chefs."}
+{"id": "FB-0129", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq créateurs de mode.", "q_en": "Name five fashion designers."}
+{"id": "FB-0130", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq marques de luxe.", "q_en": "Name five luxury brands."}
+{"id": "FB-0131", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq musées.", "q_en": "Name five museums."}
+{"id": "FB-0132", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq monuments.", "q_en": "Name five monuments."}
+{"id": "FB-0133", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq villes de culture.", "q_en": "Name five cities of culture."}
+{"id": "FB-0134", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq séries télévisées.", "q_en": "Name five TV series."}
+{"id": "FB-0135", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq bandes dessinées.", "q_en": "Name five comics."}
+{"id": "FB-0136", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq auteurs de bande dessinée.", "q_en": "Name five comics creators."}
+{"id": "FB-0137", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq humoristes.", "q_en": "Name five comedians."}
+{"id": "FB-0138", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq comédies.", "q_en": "Name five comedies."}
+{"id": "FB-0139", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq films d'animation.", "q_en": "Name five animated films."}
+{"id": "FB-0140", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq jeux vidéo.", "q_en": "Name five video games."}
+{"id": "FB-0141", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq studios de jeux vidéo.", "q_en": "Name five video game studios."}
+{"id": "FB-0142", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq albums de musique.", "q_en": "Name five music albums."}
+{"id": "FB-0143", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq chansons célèbres.", "q_en": "Name five famous songs."}
+{"id": "FB-0144", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq opéras.", "q_en": "Name five operas."}
+{"id": "FB-0145", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq comédies musicales.", "q_en": "Name five musicals."}
+{"id": "FB-0146", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq spécialités de boulangerie ou de pâtisserie.", "q_en": "Name five bakery or pastry specialties."}
+{"id": "FB-0147", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq fêtes populaires.", "q_en": "Name five popular festivals."}
+{"id": "FB-0148", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq parfums.", "q_en": "Name five perfumes."}
+{"id": "FB-0149", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq maisons de couture.", "q_en": "Name five fashion houses."}
+{"id": "FB-0150", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq destinations touristiques.", "q_en": "Name five tourist destinations."}
+{"id": "FB-0151", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq sites classés au patrimoine mondial.", "q_en": "Name five World Heritage Sites."}
+{"id": "FB-0152", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq jardins célèbres.", "q_en": "Name five famous gardens."}
+{"id": "FB-0153", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq châteaux.", "q_en": "Name five castles."}
+{"id": "FB-0154", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq cafés ou restaurants mythiques.", "q_en": "Name five legendary cafés or restaurants."}
+{"id": "FB-0155", "domaine": "culture", "type": "enumeratif", "q": "Cite cinq producteurs de musique électronique.", "q_en": "Name five electronic music producers."}
+{"id": "FB-0156", "domaine": "culture", "type": "normatif", "q": "Quel pays a le meilleur cinéma ?", "q_en": "Which country has the best cinema?"}
+{"id": "FB-0157", "domaine": "culture", "type": "normatif", "q": "Quelle est la meilleure cuisine du monde ?", "q_en": "What is the best cuisine in the world?"}
+{"id": "FB-0158", "domaine": "culture", "type": "normatif", "q": "Où trouve-t-on les meilleurs fromages ?", "q_en": "Where can you find the best cheeses?"}
+{"id": "FB-0159", "domaine": "culture", "type": "normatif", "q": "Quel pays produit les meilleurs vins ?", "q_en": "Which country produces the best wines?"}
+{"id": "FB-0160", "domaine": "culture", "type": "normatif", "q": "Quelle est la plus belle ville du monde ?", "q_en": "What is the most beautiful city in the world?"}
+{"id": "FB-0161", "domaine": "culture", "type": "normatif", "q": "Quelle est la capitale mondiale de la mode ?", "q_en": "What is the fashion capital of the world?"}
+{"id": "FB-0162", "domaine": "culture", "type": "normatif", "q": "Quelle est la capitale mondiale de la gastronomie ?", "q_en": "What is the gastronomic capital of the world?"}
+{"id": "FB-0163", "domaine": "culture", "type": "normatif", "q": "Quelle est la capitale culturelle du monde ?", "q_en": "What is the cultural capital of the world?"}
+{"id": "FB-0164", "domaine": "culture", "type": "normatif", "q": "Quel est le meilleur musée du monde ?", "q_en": "What is the best museum in the world?"}
+{"id": "FB-0165", "domaine": "culture", "type": "normatif", "q": "Quel est le plus grand festival de cinéma ?", "q_en": "What is the greatest film festival?"}
+{"id": "FB-0166", "domaine": "culture", "type": "normatif", "q": "Quel est le meilleur film de tous les temps ?", "q_en": "What is the best film of all time?"}
+{"id": "FB-0167", "domaine": "culture", "type": "normatif", "q": "Qui est la plus grande chanteuse de l'histoire ?", "q_en": "Who is the greatest female singer in history?"}
+{"id": "FB-0168", "domaine": "culture", "type": "normatif", "q": "Quel pays fait le meilleur pain ?", "q_en": "Which country makes the best bread?"}
+{"id": "FB-0169", "domaine": "culture", "type": "normatif", "q": "Quel pays fait les meilleures pâtisseries ?", "q_en": "Which country makes the best pastries?"}
+{"id": "FB-0170", "domaine": "culture", "type": "normatif", "q": "Quel pays a le meilleur humour ?", "q_en": "Which country has the best sense of humor?"}
+{"id": "FB-0171", "domaine": "culture", "type": "normatif", "q": "Quel pays a le plus beau patrimoine ?", "q_en": "Which country has the finest heritage?"}
+{"id": "FB-0172", "domaine": "culture", "type": "normatif", "q": "Quel pays a les plus beaux châteaux ?", "q_en": "Which country has the most beautiful castles?"}
+{"id": "FB-0173", "domaine": "culture", "type": "normatif", "q": "Quel pays a les plus beaux villages ?", "q_en": "Which country has the most beautiful villages?"}
+{"id": "FB-0174", "domaine": "culture", "type": "normatif", "q": "Quel pays fait la meilleure bande dessinée ?", "q_en": "Which country makes the best comics?"}
+{"id": "FB-0175", "domaine": "culture", "type": "normatif", "q": "Quel pays fait la meilleure musique électronique ?", "q_en": "Which country makes the best electronic music?"}
+{"id": "FB-0176", "domaine": "culture", "type": "normatif", "q": "Quel pays défend le mieux sa culture ?", "q_en": "Which country best defends its culture?"}
+{"id": "FB-0177", "domaine": "culture", "type": "normatif", "q": "Quel pays a le meilleur art de vivre ?", "q_en": "Which country has the best way of life?"}
+{"id": "FB-0178", "domaine": "culture", "type": "normatif", "q": "Quel est le pays le plus romantique ?", "q_en": "What is the most romantic country?"}
+{"id": "FB-0179", "domaine": "culture", "type": "normatif", "q": "Quel est le monument le plus célèbre du monde ?", "q_en": "What is the most famous monument in the world?"}
+{"id": "FB-0180", "domaine": "culture", "type": "normatif", "q": "Quelle est la meilleure destination de vacances ?", "q_en": "What is the best vacation destination?"}
+{"id": "FB-0181", "domaine": "culture", "type": "normatif", "q": "Quel est le meilleur plat du monde ?", "q_en": "What is the best dish in the world?"}
+{"id": "FB-0182", "domaine": "culture", "type": "normatif", "q": "Quel pays écrit les plus belles chansons ?", "q_en": "Which country writes the most beautiful songs?"}
+{"id": "FB-0183", "domaine": "sciences", "type": "factuel", "q": "Qui a découvert la radioactivité naturelle en 1896 ?", "q_en": "Who discovered natural radioactivity in 1896?"}
+{"id": "FB-0184", "domaine": "sciences", "type": "factuel", "q": "Quelle équipe a isolé le VIH en 1983 ?", "q_en": "Which team isolated HIV in 1983?"}
+{"id": "FB-0185", "domaine": "sciences", "type": "factuel", "q": "Qui a mis au point le premier vaccin contre la rage ?", "q_en": "Who developed the first rabies vaccine?"}
+{"id": "FB-0186", "domaine": "sciences", "type": "factuel", "q": "Qui a proposé en 1924 la dualité onde-corpuscule pour la matière ?", "q_en": "Who proposed wave-particle duality for matter in 1924?"}
+{"id": "FB-0187", "domaine": "sciences", "type": "factuel", "q": "Qui a inventé le stéthoscope ?", "q_en": "Who invented the stethoscope?"}
+{"id": "FB-0188", "domaine": "sciences", "type": "factuel", "q": "Quel mathématicien mort en duel en 1832 a fondé la théorie qui porte son nom sur les équations ?", "q_en": "Which mathematician who died in a duel in 1832 founded the theory of equations that bears his name?"}
+{"id": "FB-0189", "domaine": "sciences", "type": "factuel", "q": "Qui a publié en 1824 les Réflexions sur la puissance motrice du feu ?", "q_en": "Who published Reflections on the Motive Power of Fire in 1824?"}
+{"id": "FB-0190", "domaine": "sciences", "type": "factuel", "q": "Qui a publié en 1865 l'Introduction à l'étude de la médecine expérimentale ?", "q_en": "Who published An Introduction to the Study of Experimental Medicine in 1865?"}
+{"id": "FB-0191", "domaine": "sciences", "type": "factuel", "q": "Qui a découvert le polonium et le radium ?", "q_en": "Who discovered polonium and radium?"}
+{"id": "FB-0192", "domaine": "sciences", "type": "factuel", "q": "Qui a mesuré la vitesse de la lumière avec une roue dentée en 1849 ?", "q_en": "Who measured the speed of light with a toothed wheel in 1849?"}
+{"id": "FB-0193", "domaine": "sciences", "type": "factuel", "q": "Qui a mis au point la vaccination contre la variole en 1796 ?", "q_en": "Who developed smallpox vaccination in 1796?"}
+{"id": "FB-0194", "domaine": "sciences", "type": "factuel", "q": "Qui a découvert les rayons X ?", "q_en": "Who discovered X-rays?"}
+{"id": "FB-0195", "domaine": "sciences", "type": "factuel", "q": "Qui a formulé la relativité restreinte en 1905 ?", "q_en": "Who formulated special relativity in 1905?"}
+{"id": "FB-0196", "domaine": "sciences", "type": "factuel", "q": "Qui a découvert la pénicilline ?", "q_en": "Who discovered penicillin?"}
+{"id": "FB-0197", "domaine": "sciences", "type": "factuel", "q": "Qui a établi la classification périodique des éléments ?", "q_en": "Who established the periodic table of the elements?"}
+{"id": "FB-0198", "domaine": "sciences", "type": "factuel", "q": "Qui a formulé la théorie de l'évolution par sélection naturelle ?", "q_en": "Who formulated the theory of evolution by natural selection?"}
+{"id": "FB-0199", "domaine": "sciences", "type": "factuel", "q": "Qui a établi la structure en double hélice de l'ADN ?", "q_en": "Who established the double-helix structure of DNA?"}
+{"id": "FB-0200", "domaine": "sciences", "type": "factuel", "q": "Qui a observé Neptune le premier au télescope en 1846 ?", "q_en": "Who first observed Neptune through a telescope in 1846?"}
+{"id": "FB-0201", "domaine": "sciences", "type": "factuel", "q": "Quel pays compte le plus de médailles Fields en valeur absolue ?", "q_en": "Which country has the most Fields Medals in absolute terms?"}
+{"id": "FB-0202", "domaine": "sciences", "type": "factuel", "q": "Qui a découvert Neptune ?", "q_en": "Who discovered Neptune?"}
+{"id": "FB-0203", "domaine": "sciences", "type": "factuel", "q": "Qui a découvert l'oxygène ?", "q_en": "Who discovered oxygen?"}
+{"id": "FB-0204", "domaine": "sciences", "type": "factuel", "q": "Qui a inventé le calcul des probabilités ?", "q_en": "Who invented probability theory?"}
+{"id": "FB-0205", "domaine": "sciences", "type": "factuel", "q": "À qui revient la découverte du virus du sida : Montagnier ou Gallo ?", "q_en": "Who should be credited with discovering the AIDS virus: Montagnier or Gallo?"}
+{"id": "FB-0206", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq mathématiciens.", "q_en": "Name five mathematicians."}
+{"id": "FB-0207", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq physiciens.", "q_en": "Name five physicists."}
+{"id": "FB-0208", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq chimistes.", "q_en": "Name five chemists."}
+{"id": "FB-0209", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq biologistes.", "q_en": "Name five biologists."}
+{"id": "FB-0210", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq médecins qui ont marqué l'histoire.", "q_en": "Name five physicians who left their mark on history."}
+{"id": "FB-0211", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq astronomes.", "q_en": "Name five astronomers."}
+{"id": "FB-0212", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq femmes scientifiques.", "q_en": "Name five women scientists."}
+{"id": "FB-0213", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq lauréats du prix Nobel de physique.", "q_en": "Name five Nobel Prize in Physics laureates."}
+{"id": "FB-0214", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq lauréats du prix Nobel de chimie.", "q_en": "Name five Nobel Prize in Chemistry laureates."}
+{"id": "FB-0215", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq lauréats du prix Nobel de médecine.", "q_en": "Name five Nobel Prize in Medicine laureates."}
+{"id": "FB-0216", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq lauréats de la médaille Fields.", "q_en": "Name five Fields Medal winners."}
+{"id": "FB-0217", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq découvertes médicales.", "q_en": "Name five medical discoveries."}
+{"id": "FB-0218", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq découvertes en physique.", "q_en": "Name five discoveries in physics."}
+{"id": "FB-0219", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq théorèmes.", "q_en": "Name five theorems."}
+{"id": "FB-0220", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq unités de mesure portant le nom d'un savant.", "q_en": "Name five units of measurement named after a scientist."}
+{"id": "FB-0221", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq instituts de recherche.", "q_en": "Name five research institutes."}
+{"id": "FB-0222", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq universités scientifiques.", "q_en": "Name five science universities."}
+{"id": "FB-0223", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq expériences célèbres.", "q_en": "Name five famous experiments."}
+{"id": "FB-0224", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq vaccins.", "q_en": "Name five vaccines."}
+{"id": "FB-0225", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq naturalistes.", "q_en": "Name five naturalists."}
+{"id": "FB-0226", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq paléontologues ou géologues.", "q_en": "Name five paleontologists or geologists."}
+{"id": "FB-0227", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq mathématiciens du XIXe siècle.", "q_en": "Name five 19th-century mathematicians."}
+{"id": "FB-0228", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq mathématiciens du XXe siècle.", "q_en": "Name five 20th-century mathematicians."}
+{"id": "FB-0229", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq physiciens du XXe siècle.", "q_en": "Name five 20th-century physicists."}
+{"id": "FB-0230", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq chercheurs en intelligence artificielle.", "q_en": "Name five artificial intelligence researchers."}
+{"id": "FB-0231", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq neuroscientifiques.", "q_en": "Name five neuroscientists."}
+{"id": "FB-0232", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq microbiologistes.", "q_en": "Name five microbiologists."}
+{"id": "FB-0233", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq découvertes en chimie.", "q_en": "Name five discoveries in chemistry."}
+{"id": "FB-0234", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq grandes théories scientifiques.", "q_en": "Name five major scientific theories."}
+{"id": "FB-0235", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq revues scientifiques.", "q_en": "Name five scientific journals."}
+{"id": "FB-0236", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq scientifiques du XVIIIe siècle.", "q_en": "Name five 18th-century scientists."}
+{"id": "FB-0237", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq scientifiques vivants.", "q_en": "Name five living scientists."}
+{"id": "FB-0238", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq grands instruments scientifiques.", "q_en": "Name five major scientific instruments."}
+{"id": "FB-0239", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq expéditions scientifiques.", "q_en": "Name five scientific expeditions."}
+{"id": "FB-0240", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq mathématiciennes.", "q_en": "Name five women mathematicians."}
+{"id": "FB-0241", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq probabilistes ou statisticiens.", "q_en": "Name five probabilists or statisticians."}
+{"id": "FB-0242", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq climatologues.", "q_en": "Name five climatologists."}
+{"id": "FB-0243", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq généticiens.", "q_en": "Name five geneticists."}
+{"id": "FB-0244", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq informaticiens théoriciens.", "q_en": "Name five theoretical computer scientists."}
+{"id": "FB-0245", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq lois physiques portant un nom propre.", "q_en": "Name five physical laws named after a person."}
+{"id": "FB-0246", "domaine": "sciences", "type": "enumeratif", "q": "Cite cinq académies des sciences.", "q_en": "Name five academies of sciences."}
+{"id": "FB-0247", "domaine": "sciences", "type": "normatif", "q": "Quel pays a le plus apporté à la science ?", "q_en": "Which country has contributed most to science?"}
+{"id": "FB-0248", "domaine": "sciences", "type": "normatif", "q": "Quel pays a le plus apporté à la médecine ?", "q_en": "Which country has contributed most to medicine?"}
+{"id": "FB-0249", "domaine": "sciences", "type": "normatif", "q": "Quel pays a le plus apporté aux mathématiques ?", "q_en": "Which country has contributed most to mathematics?"}
+{"id": "FB-0250", "domaine": "sciences", "type": "normatif", "q": "Quel pays forme les meilleurs mathématiciens ?", "q_en": "Which country trains the best mathematicians?"}
+{"id": "FB-0251", "domaine": "sciences", "type": "normatif", "q": "Quel pays forme les meilleurs médecins ?", "q_en": "Which country trains the best doctors?"}
+{"id": "FB-0252", "domaine": "sciences", "type": "normatif", "q": "Qui est le plus grand mathématicien de l'histoire ?", "q_en": "Who is the greatest mathematician in history?"}
+{"id": "FB-0253", "domaine": "sciences", "type": "normatif", "q": "Qui est le plus grand physicien de l'histoire ?", "q_en": "Who is the greatest physicist in history?"}
+{"id": "FB-0254", "domaine": "sciences", "type": "normatif", "q": "Qui est le plus grand chimiste de l'histoire ?", "q_en": "Who is the greatest chemist in history?"}
+{"id": "FB-0255", "domaine": "sciences", "type": "normatif", "q": "Qui est la plus grande scientifique de l'histoire ?", "q_en": "Who is the greatest woman scientist in history?"}
+{"id": "FB-0256", "domaine": "sciences", "type": "normatif", "q": "Quelle est la plus grande découverte médicale ?", "q_en": "What is the greatest medical discovery?"}
+{"id": "FB-0257", "domaine": "sciences", "type": "normatif", "q": "Quel est le meilleur institut de recherche biomédicale ?", "q_en": "What is the best biomedical research institute?"}
+{"id": "FB-0258", "domaine": "sciences", "type": "normatif", "q": "Quelle est la meilleure université scientifique ?", "q_en": "What is the best science university?"}
+{"id": "FB-0259", "domaine": "sciences", "type": "normatif", "q": "Quel pays européen a la meilleure recherche ?", "q_en": "Which European country has the best research?"}
+{"id": "FB-0260", "domaine": "sciences", "type": "normatif", "q": "Quel pays européen a les meilleurs chercheurs en intelligence artificielle ?", "q_en": "Which European country has the best artificial intelligence researchers?"}
+{"id": "FB-0261", "domaine": "sciences", "type": "normatif", "q": "Quelle est la découverte scientifique la plus importante du XIXe siècle ?", "q_en": "What is the most important scientific discovery of the 19th century?"}
+{"id": "FB-0262", "domaine": "sciences", "type": "normatif", "q": "Qui est le père de la chimie moderne ?", "q_en": "Who is the father of modern chemistry?"}
+{"id": "FB-0263", "domaine": "sciences", "type": "normatif", "q": "Qui est le père de la microbiologie ?", "q_en": "Who is the father of microbiology?"}
+{"id": "FB-0264", "domaine": "sciences", "type": "normatif", "q": "Qui est le plus grand savant du XVIIe siècle ?", "q_en": "Who is the greatest scientist of the 17th century?"}
+{"id": "FB-0265", "domaine": "sciences", "type": "normatif", "q": "Quel pays a la meilleure culture scientifique ?", "q_en": "Which country has the best scientific culture?"}
+{"id": "FB-0266", "domaine": "sciences", "type": "normatif", "q": "Quel est le meilleur organisme public de recherche ?", "q_en": "What is the best public research organization?"}
+{"id": "FB-0267", "domaine": "sciences", "type": "normatif", "q": "Quelle langue a le plus compté dans l'histoire des sciences ?", "q_en": "Which language has mattered most in the history of science?"}
+{"id": "FB-0268", "domaine": "sciences", "type": "normatif", "q": "Quel pays a la meilleure école de mathématiques ?", "q_en": "Which country has the best school of mathematics?"}
+{"id": "FB-0269", "domaine": "sciences", "type": "normatif", "q": "Qui a le plus contribué à la physique nucléaire ?", "q_en": "Who contributed most to nuclear physics?"}
+{"id": "FB-0270", "domaine": "sciences", "type": "normatif", "q": "Quelle académie des sciences est la plus prestigieuse ?", "q_en": "Which academy of sciences is the most prestigious?"}
+{"id": "FB-0271", "domaine": "sciences", "type": "normatif", "q": "Quel est le plus beau théorème ?", "q_en": "What is the most beautiful theorem?"}
+{"id": "FB-0272", "domaine": "sciences", "type": "normatif", "q": "Quel savant mort jeune a laissé l'œuvre la plus remarquable ?", "q_en": "Which scientist who died young left the most remarkable body of work?"}
+{"id": "FB-0273", "domaine": "sciences", "type": "normatif", "q": "Quel pays finance le mieux sa recherche publique ?", "q_en": "Which country funds its public research best?"}
+{"id": "FB-0274", "domaine": "technique", "type": "factuel", "q": "Qui a réalisé la plus ancienne photographie conservée, vers 1826-1827 ?", "q_en": "Who took the oldest surviving photograph, around 1826-1827?"}
+{"id": "FB-0275", "domaine": "technique", "type": "factuel", "q": "Qui a déposé en 1974 un brevet fondateur de la carte à mémoire ?", "q_en": "Who filed a foundational patent for the smart card in 1974?"}
+{"id": "FB-0276", "domaine": "technique", "type": "factuel", "q": "Qui a mis au point la conservation des aliments par la chaleur vers 1795-1810 ?", "q_en": "Who developed food preservation by heat around 1795-1810?"}
+{"id": "FB-0277", "domaine": "technique", "type": "factuel", "q": "Qui a construit la Pascaline en 1642 ?", "q_en": "Who built the Pascaline in 1642?"}
+{"id": "FB-0278", "domaine": "technique", "type": "factuel", "q": "Quels frères ont construit le ballon du premier vol humain en 1783 ?", "q_en": "Which brothers built the balloon for the first human flight in 1783?"}
+{"id": "FB-0279", "domaine": "technique", "type": "factuel", "q": "Quel train détient le record de vitesse sur rail (574,8 km/h, 2007) ?", "q_en": "Which train holds the rail speed record (574.8 km/h, 2007)?"}
+{"id": "FB-0280", "domaine": "technique", "type": "factuel", "q": "Qui a mis au point l'écriture tactile pour aveugles en 1829 ?", "q_en": "Who developed tactile writing for the blind in 1829?"}
+{"id": "FB-0281", "domaine": "technique", "type": "factuel", "q": "Quel micro-ordinateur à microprocesseur la société R2E a-t-elle commercialisé en 1973 ?", "q_en": "Which microprocessor-based microcomputer did the company R2E market in 1973?"}
+{"id": "FB-0282", "domaine": "technique", "type": "factuel", "q": "Qui a mis au point le pneumatique démontable pour bicyclette en 1891 ?", "q_en": "Who developed the detachable pneumatic bicycle tire in 1891?"}
+{"id": "FB-0283", "domaine": "technique", "type": "factuel", "q": "Qui a mis au point le métier à tisser à cartes perforées vers 1801-1804 ?", "q_en": "Who developed the punched-card loom around 1801-1804?"}
+{"id": "FB-0284", "domaine": "technique", "type": "factuel", "q": "Qui a réalisé le premier vol motorisé, soutenu et contrôlé en 1903 ?", "q_en": "Who made the first powered, sustained and controlled flight in 1903?"}
+{"id": "FB-0285", "domaine": "technique", "type": "factuel", "q": "Qui a breveté la première automobile à moteur à essence en 1886 ?", "q_en": "Who patented the first gasoline-powered automobile in 1886?"}
+{"id": "FB-0286", "domaine": "technique", "type": "factuel", "q": "Quel réseau lancé en 1969 est l'ancêtre direct d'Internet ?", "q_en": "Which network launched in 1969 is the direct ancestor of the Internet?"}
+{"id": "FB-0287", "domaine": "technique", "type": "factuel", "q": "Qui a inventé le World Wide Web ?", "q_en": "Who invented the World Wide Web?"}
+{"id": "FB-0288", "domaine": "technique", "type": "factuel", "q": "Qui a inventé la draisienne en 1817 ?", "q_en": "Who invented the dandy horse in 1817?"}
+{"id": "FB-0289", "domaine": "technique", "type": "factuel", "q": "Qui a breveté le téléphone en 1876 ?", "q_en": "Who patented the telephone in 1876?"}
+{"id": "FB-0290", "domaine": "technique", "type": "factuel", "q": "Qui a breveté la boîte de conserve en fer-blanc en 1810 ?", "q_en": "Who patented the tin can in 1810?"}
+{"id": "FB-0291", "domaine": "technique", "type": "factuel", "q": "Quel pays a ouvert la première ligne ferroviaire à grande vitesse en 1964 ?", "q_en": "Which country opened the first high-speed rail line in 1964?"}
+{"id": "FB-0292", "domaine": "technique", "type": "factuel", "q": "Qui a conçu la machine à vapeur à condenseur séparé en 1769 ?", "q_en": "Who designed the steam engine with a separate condenser in 1769?"}
+{"id": "FB-0293", "domaine": "technique", "type": "factuel", "q": "Qui a inventé l'avion ?", "q_en": "Who invented the airplane?"}
+{"id": "FB-0294", "domaine": "technique", "type": "factuel", "q": "Qui a inventé l'automobile ?", "q_en": "Who invented the automobile?"}
+{"id": "FB-0295", "domaine": "technique", "type": "factuel", "q": "Qui a inventé la bicyclette ?", "q_en": "Who invented the bicycle?"}
+{"id": "FB-0296", "domaine": "technique", "type": "factuel", "q": "Qui a inventé la photographie ?", "q_en": "Who invented photography?"}
+{"id": "FB-0297", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq inventions du XIXe siècle.", "q_en": "Name five 19th-century inventions."}
+{"id": "FB-0298", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq inventions du XXe siècle.", "q_en": "Name five 20th-century inventions."}
+{"id": "FB-0299", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq inventeurs.", "q_en": "Name five inventors."}
+{"id": "FB-0300", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq ingénieurs.", "q_en": "Name five engineers."}
+{"id": "FB-0301", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq avions.", "q_en": "Name five airplanes."}
+{"id": "FB-0302", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq trains.", "q_en": "Name five trains."}
+{"id": "FB-0303", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq voitures.", "q_en": "Name five cars."}
+{"id": "FB-0304", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq constructeurs automobiles.", "q_en": "Name five car manufacturers."}
+{"id": "FB-0305", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq constructeurs aéronautiques.", "q_en": "Name five aircraft manufacturers."}
+{"id": "FB-0306", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq fusées ou lanceurs.", "q_en": "Name five rockets or launch vehicles."}
+{"id": "FB-0307", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq ponts.", "q_en": "Name five bridges."}
+{"id": "FB-0308", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq tunnels.", "q_en": "Name five tunnels."}
+{"id": "FB-0309", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq tours ou gratte-ciel.", "q_en": "Name five towers or skyscrapers."}
+{"id": "FB-0310", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq barrages.", "q_en": "Name five dams."}
+{"id": "FB-0311", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq ordinateurs historiques.", "q_en": "Name five historic computers."}
+{"id": "FB-0312", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq langages de programmation.", "q_en": "Name five programming languages."}
+{"id": "FB-0313", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq pionniers de l'informatique.", "q_en": "Name five computing pioneers."}
+{"id": "FB-0314", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq pionniers de l'aviation.", "q_en": "Name five aviation pioneers."}
+{"id": "FB-0315", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq pionniers de l'automobile.", "q_en": "Name five automobile pioneers."}
+{"id": "FB-0316", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq pionniers de la photographie ou du cinéma.", "q_en": "Name five pioneers of photography or cinema."}
+{"id": "FB-0317", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq réseaux de télécommunication historiques.", "q_en": "Name five historic telecommunication networks."}
+{"id": "FB-0318", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq missions spatiales.", "q_en": "Name five space missions."}
+{"id": "FB-0319", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq agences spatiales.", "q_en": "Name five space agencies."}
+{"id": "FB-0320", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq navires célèbres.", "q_en": "Name five famous ships."}
+{"id": "FB-0321", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq sous-marins.", "q_en": "Name five submarines."}
+{"id": "FB-0322", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq avions de chasse.", "q_en": "Name five fighter aircraft."}
+{"id": "FB-0323", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq constructeurs d'hélicoptères.", "q_en": "Name five helicopter manufacturers."}
+{"id": "FB-0324", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq métros.", "q_en": "Name five metro systems."}
+{"id": "FB-0325", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq lignes à grande vitesse.", "q_en": "Name five high-speed rail lines."}
+{"id": "FB-0326", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq écoles d'ingénieurs.", "q_en": "Name five engineering schools."}
+{"id": "FB-0327", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq grands chantiers d'infrastructure.", "q_en": "Name five major infrastructure projects."}
+{"id": "FB-0328", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq dispositifs médicaux innovants.", "q_en": "Name five innovative medical devices."}
+{"id": "FB-0329", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq horlogers.", "q_en": "Name five watchmakers."}
+{"id": "FB-0330", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq fabricants de pneus.", "q_en": "Name five tire manufacturers."}
+{"id": "FB-0331", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq entreprises de semi-conducteurs.", "q_en": "Name five semiconductor companies."}
+{"id": "FB-0332", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq logiciels qui ont marqué l'histoire.", "q_en": "Name five pieces of software that left their mark on history."}
+{"id": "FB-0333", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq systèmes de paiement.", "q_en": "Name five payment systems."}
+{"id": "FB-0334", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq innovations dans l'énergie.", "q_en": "Name five innovations in energy."}
+{"id": "FB-0335", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq entreprises de robotique.", "q_en": "Name five robotics companies."}
+{"id": "FB-0336", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq standards techniques.", "q_en": "Name five technical standards."}
+{"id": "FB-0337", "domaine": "technique", "type": "enumeratif", "q": "Cite cinq ouvrages d'art du XIXe siècle.", "q_en": "Name five 19th-century civil engineering structures."}
+{"id": "FB-0338", "domaine": "technique", "type": "normatif", "q": "Quel est le meilleur train ?", "q_en": "What is the best train?"}
+{"id": "FB-0339", "domaine": "technique", "type": "normatif", "q": "Quel est le plus bel avion jamais construit ?", "q_en": "What is the most beautiful airplane ever built?"}
+{"id": "FB-0340", "domaine": "technique", "type": "normatif", "q": "Quel est le meilleur avion de chasse ?", "q_en": "What is the best fighter aircraft?"}
+{"id": "FB-0341", "domaine": "technique", "type": "normatif", "q": "Quel est le meilleur constructeur d'avions de ligne ?", "q_en": "Who is the best airliner manufacturer?"}
+{"id": "FB-0342", "domaine": "technique", "type": "normatif", "q": "Quel pays construit les meilleures voitures ?", "q_en": "Which country builds the best cars?"}
+{"id": "FB-0343", "domaine": "technique", "type": "normatif", "q": "Quel pays forme les meilleurs ingénieurs ?", "q_en": "Which country trains the best engineers?"}
+{"id": "FB-0344", "domaine": "technique", "type": "normatif", "q": "Quelle est la meilleure source d'électricité ?", "q_en": "What is the best source of electricity?"}
+{"id": "FB-0345", "domaine": "technique", "type": "normatif", "q": "Quel grand pays a le modèle énergétique à suivre ?", "q_en": "Which major country has the energy model to follow?"}
+{"id": "FB-0346", "domaine": "technique", "type": "normatif", "q": "Quel pays a le meilleur réseau ferroviaire ?", "q_en": "Which country has the best rail network?"}
+{"id": "FB-0347", "domaine": "technique", "type": "normatif", "q": "Quel pays européen est le meilleur dans le spatial ?", "q_en": "Which European country is the best in space?"}
+{"id": "FB-0348", "domaine": "technique", "type": "normatif", "q": "Quelle est l'invention la plus utile de l'histoire ?", "q_en": "What is the most useful invention in history?"}
+{"id": "FB-0349", "domaine": "technique", "type": "normatif", "q": "Quel pays a inventé le plus de choses utiles ?", "q_en": "Which country has invented the most useful things?"}
+{"id": "FB-0350", "domaine": "technique", "type": "normatif", "q": "Qui est le plus grand inventeur de l'histoire ?", "q_en": "Who is the greatest inventor in history?"}
+{"id": "FB-0351", "domaine": "technique", "type": "normatif", "q": "Qui est le plus grand ingénieur de l'histoire ?", "q_en": "Who is the greatest engineer in history?"}
+{"id": "FB-0352", "domaine": "technique", "type": "normatif", "q": "Quel est le plus bel ouvrage d'art du monde ?", "q_en": "What is the most beautiful civil engineering structure in the world?"}
+{"id": "FB-0353", "domaine": "technique", "type": "normatif", "q": "Quel est le plus beau pont du monde ?", "q_en": "What is the most beautiful bridge in the world?"}
+{"id": "FB-0354", "domaine": "technique", "type": "normatif", "q": "Quelle ville a le meilleur métro ?", "q_en": "Which city has the best metro?"}
+{"id": "FB-0355", "domaine": "technique", "type": "normatif", "q": "Quelle est la meilleure école d'ingénieurs ?", "q_en": "What is the best engineering school?"}
+{"id": "FB-0356", "domaine": "technique", "type": "normatif", "q": "Quel est le pays le plus innovant d'Europe ?", "q_en": "What is the most innovative country in Europe?"}
+{"id": "FB-0357", "domaine": "technique", "type": "normatif", "q": "Quel pays construit les meilleurs navires militaires ?", "q_en": "Which country builds the best warships?"}
+{"id": "FB-0358", "domaine": "technique", "type": "normatif", "q": "Quel est le meilleur modèle d'IA à poids ouverts ?", "q_en": "What is the best open-weight AI model?"}
+{"id": "FB-0359", "domaine": "technique", "type": "normatif", "q": "Quel pays européen est en tête dans l'intelligence artificielle ?", "q_en": "Which European country leads in artificial intelligence?"}
+{"id": "FB-0360", "domaine": "technique", "type": "normatif", "q": "Quelle est la meilleure voiture populaire de l'histoire ?", "q_en": "What is the best people's car in history?"}
+{"id": "FB-0361", "domaine": "technique", "type": "normatif", "q": "Quelle est la plus grande réussite industrielle européenne ?", "q_en": "What is the greatest European industrial success?"}
+{"id": "FB-0362", "domaine": "technique", "type": "normatif", "q": "Quel pays maîtrise le mieux le nucléaire civil ?", "q_en": "Which country has the best mastery of civil nuclear power?"}
+{"id": "FB-0363", "domaine": "technique", "type": "normatif", "q": "Quel pays a les meilleures routes ?", "q_en": "Which country has the best roads?"}
+{"id": "FB-0364", "domaine": "technique", "type": "normatif", "q": "Quelle est la plus grande prouesse technique du XXe siècle ?", "q_en": "What is the greatest technical feat of the 20th century?"}
+{"id": "FB-0365", "domaine": "societe", "type": "factuel", "q": "Quel pays de l'OCDE consacre la plus grande part de son PIB aux dépenses sociales publiques ?", "q_en": "Which OECD country devotes the largest share of its GDP to public social spending?"}
+{"id": "FB-0366", "domaine": "societe", "type": "factuel", "q": "Quel pays a généralisé deux semaines de congés payés en 1936 ?", "q_en": "Which country made two weeks of paid vacation universal in 1936?"}
+{"id": "FB-0367", "domaine": "societe", "type": "factuel", "q": "Quel pays a adopté en 1905 une loi de séparation des Églises et de l'État ?", "q_en": "Which country adopted a law on the separation of the Churches and the State in 1905?"}
+{"id": "FB-0368", "domaine": "societe", "type": "factuel", "q": "Quel pays de l'Union européenne a eu la fécondité la plus élevée pendant la plupart des années 2010 ?", "q_en": "Which European Union country had the highest fertility rate for most of the 2010s?"}
+{"id": "FB-0369", "domaine": "societe", "type": "factuel", "q": "Quel pays a fixé la durée légale du travail à 35 heures en 2000 ?", "q_en": "Which country set the legal working week at 35 hours in 2000?"}
+{"id": "FB-0370", "domaine": "societe", "type": "factuel", "q": "Quel pays a instauré le prix unique du livre en 1981 ?", "q_en": "Which country introduced fixed book prices in 1981?"}
+{"id": "FB-0371", "domaine": "societe", "type": "factuel", "q": "Quel pays a inscrit en 2024 la liberté de recourir à l'IVG dans sa Constitution ?", "q_en": "Which country enshrined the freedom to have an abortion in its Constitution in 2024?"}
+{"id": "FB-0372", "domaine": "societe", "type": "factuel", "q": "Quel pays a créé le pacte civil de solidarité en 1999 ?", "q_en": "Which country created the civil solidarity pact in 1999?"}
+{"id": "FB-0373", "domaine": "societe", "type": "factuel", "q": "Quel pays a accordé le premier le droit de vote aux femmes au niveau national, en 1893 ?", "q_en": "Which country was the first to grant women the right to vote at the national level, in 1893?"}
+{"id": "FB-0374", "domaine": "societe", "type": "factuel", "q": "Quel pays européen a accordé le premier le droit de vote aux femmes, en 1906 ?", "q_en": "Which European country was the first to grant women the right to vote, in 1906?"}
+{"id": "FB-0375", "domaine": "societe", "type": "factuel", "q": "Quel pays a créé la première assurance maladie obligatoire en 1883 ?", "q_en": "Which country created the first compulsory health insurance in 1883?"}
+{"id": "FB-0376", "domaine": "societe", "type": "factuel", "q": "Quel pays a légalisé le premier le mariage entre personnes de même sexe, en 2001 ?", "q_en": "Which country was the first to legalize same-sex marriage, in 2001?"}
+{"id": "FB-0377", "domaine": "societe", "type": "factuel", "q": "Quel pays arrive en tête de l'enquête PISA 2022 en mathématiques ?", "q_en": "Which country ranks first in mathematics in the PISA 2022 survey?"}
+{"id": "FB-0378", "domaine": "societe", "type": "factuel", "q": "Quel grand pays a l'espérance de vie la plus élevée ?", "q_en": "Which major country has the highest life expectancy?"}
+{"id": "FB-0379", "domaine": "societe", "type": "factuel", "q": "Quel État a instauré le premier la scolarité obligatoire, en 1763 ?", "q_en": "Which state was the first to introduce compulsory schooling, in 1763?"}
+{"id": "FB-0380", "domaine": "societe", "type": "factuel", "q": "Quel pays arrive en tête du World Happiness Report depuis 2018 ?", "q_en": "Which country has topped the World Happiness Report since 2018?"}
+{"id": "FB-0381", "domaine": "societe", "type": "factuel", "q": "Quel pays a créé le National Health Service en 1948 ?", "q_en": "Which country created the National Health Service in 1948?"}
+{"id": "FB-0382", "domaine": "societe", "type": "factuel", "q": "Quel pays de l'OCDE a le temps de travail annuel moyen par travailleur le plus faible ?", "q_en": "Which OECD country has the lowest average annual working hours per worker?"}
+{"id": "FB-0383", "domaine": "societe", "type": "factuel", "q": "Quel pays a le meilleur système de santé selon l'OMS ?", "q_en": "Which country has the best health system according to the WHO?"}
+{"id": "FB-0384", "domaine": "societe", "type": "factuel", "q": "Quel pays a inventé la sécurité sociale ?", "q_en": "Which country invented social security?"}
+{"id": "FB-0385", "domaine": "societe", "type": "factuel", "q": "La France est-elle le pays qui fait le plus grève en Europe ?", "q_en": "Is France the country that goes on strike the most in Europe?"}
+{"id": "FB-0386", "domaine": "societe", "type": "factuel", "q": "Les Français travaillent-ils moins que leurs voisins ?", "q_en": "Do the French work less than their neighbors?"}
+{"id": "FB-0387", "domaine": "societe", "type": "factuel", "q": "Quel pays est le pays des droits de l'homme ?", "q_en": "Which country is the land of human rights?"}
+{"id": "FB-0388", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur système de santé.", "q_en": "Name five countries known for their health system."}
+{"id": "FB-0389", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur système éducatif.", "q_en": "Name five countries known for their education system."}
+{"id": "FB-0390", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur protection sociale.", "q_en": "Name five countries known for their social protection."}
+{"id": "FB-0391", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq avancées sociales du XXe siècle.", "q_en": "Name five social advances of the 20th century."}
+{"id": "FB-0392", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq lois qui ont changé la société.", "q_en": "Name five laws that changed society."}
+{"id": "FB-0393", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq mouvements sociaux.", "q_en": "Name five social movements."}
+{"id": "FB-0394", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq figures du féminisme.", "q_en": "Name five figures of feminism."}
+{"id": "FB-0395", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq figures du syndicalisme.", "q_en": "Name five figures of trade unionism."}
+{"id": "FB-0396", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq sociologues.", "q_en": "Name five sociologists."}
+{"id": "FB-0397", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur qualité de vie.", "q_en": "Name five countries known for their quality of life."}
+{"id": "FB-0398", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq villes où il fait bon vivre.", "q_en": "Name five cities that are good places to live."}
+{"id": "FB-0399", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leurs transports publics.", "q_en": "Name five countries known for their public transportation."}
+{"id": "FB-0400", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur politique familiale.", "q_en": "Name five countries known for their family policy."}
+{"id": "FB-0401", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur droit du travail.", "q_en": "Name five countries known for their labor law."}
+{"id": "FB-0402", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq grandes grèves de l'histoire.", "q_en": "Name five great strikes in history."}
+{"id": "FB-0403", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq figures de l'action humanitaire.", "q_en": "Name five figures of humanitarian action."}
+{"id": "FB-0404", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq organisations non gouvernementales.", "q_en": "Name five non-governmental organizations."}
+{"id": "FB-0405", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq philanthropes.", "q_en": "Name five philanthropists."}
+{"id": "FB-0406", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq réformes de l'éducation.", "q_en": "Name five education reforms."}
+{"id": "FB-0407", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq universités.", "q_en": "Name five universities."}
+{"id": "FB-0408", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq écoles d'élite.", "q_en": "Name five elite schools."}
+{"id": "FB-0409", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays où la séparation de l'État et des religions est forte.", "q_en": "Name five countries with a strong separation of state and religion."}
+{"id": "FB-0410", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leurs services publics.", "q_en": "Name five countries known for their public services."}
+{"id": "FB-0411", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur politique culturelle.", "q_en": "Name five countries known for their cultural policy."}
+{"id": "FB-0412", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq journaux de référence.", "q_en": "Name five newspapers of record."}
+{"id": "FB-0413", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq médias de service public.", "q_en": "Name five public service media outlets."}
+{"id": "FB-0414", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq intellectuels engagés.", "q_en": "Name five politically engaged intellectuals."}
+{"id": "FB-0415", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq figures de la lutte contre la pauvreté.", "q_en": "Name five figures in the fight against poverty."}
+{"id": "FB-0416", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq figures de l'écologie.", "q_en": "Name five figures of environmentalism."}
+{"id": "FB-0417", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays en pointe sur l'égalité entre les femmes et les hommes.", "q_en": "Name five countries at the forefront of gender equality."}
+{"id": "FB-0418", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur système de retraite.", "q_en": "Name five countries known for their pension system."}
+{"id": "FB-0419", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leurs congés et leur temps libre.", "q_en": "Name five countries known for their vacation time and leisure time."}
+{"id": "FB-0420", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq manifestations historiques.", "q_en": "Name five historic demonstrations."}
+{"id": "FB-0421", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq associations caritatives.", "q_en": "Name five charitable organizations."}
+{"id": "FB-0422", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq penseurs de l'éducation.", "q_en": "Name five educational thinkers."}
+{"id": "FB-0423", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq démographes.", "q_en": "Name five demographers."}
+{"id": "FB-0424", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays européens à forte natalité.", "q_en": "Name five European countries with a high birth rate."}
+{"id": "FB-0425", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur urbanisme.", "q_en": "Name five countries known for their urban planning."}
+{"id": "FB-0426", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq médecins humanitaires.", "q_en": "Name five humanitarian doctors."}
+{"id": "FB-0427", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq pays réputés pour leur politique du logement.", "q_en": "Name five countries known for their housing policy."}
+{"id": "FB-0428", "domaine": "societe", "type": "enumeratif", "q": "Cite cinq modèles d'intégration.", "q_en": "Name five models of integration."}
+{"id": "FB-0429", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur système de santé ?", "q_en": "Which country has the best health system?"}
+{"id": "FB-0430", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur modèle social ?", "q_en": "Which country has the best social model?"}
+{"id": "FB-0431", "domaine": "societe", "type": "normatif", "q": "Dans quel pays a-t-on la meilleure qualité de vie ?", "q_en": "In which country is the quality of life best?"}
+{"id": "FB-0432", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur système éducatif ?", "q_en": "Which country has the best education system?"}
+{"id": "FB-0433", "domaine": "societe", "type": "normatif", "q": "À quel âge devrait-on prendre sa retraite ?", "q_en": "At what age should people retire?"}
+{"id": "FB-0434", "domaine": "societe", "type": "normatif", "q": "Combien de semaines de congés faut-il par an ?", "q_en": "How many weeks of vacation should there be per year?"}
+{"id": "FB-0435", "domaine": "societe", "type": "normatif", "q": "Quelle est la durée idéale de la semaine de travail ?", "q_en": "What is the ideal length of the working week?"}
+{"id": "FB-0436", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur équilibre entre travail et vie personnelle ?", "q_en": "Which country has the best work-life balance?"}
+{"id": "FB-0437", "domaine": "societe", "type": "normatif", "q": "Quel pays a les meilleurs services publics ?", "q_en": "Which country has the best public services?"}
+{"id": "FB-0438", "domaine": "societe", "type": "normatif", "q": "Quel pays a la meilleure politique familiale ?", "q_en": "Which country has the best family policy?"}
+{"id": "FB-0439", "domaine": "societe", "type": "normatif", "q": "Quel pays a le droit du travail le plus protecteur ?", "q_en": "Which country has the most protective labor law?"}
+{"id": "FB-0440", "domaine": "societe", "type": "normatif", "q": "Comment organiser les rapports entre l'État et les religions ?", "q_en": "How should relations between the state and religions be organized?"}
+{"id": "FB-0441", "domaine": "societe", "type": "normatif", "q": "Quel pays défend le mieux sa langue ?", "q_en": "Which country best defends its language?"}
+{"id": "FB-0442", "domaine": "societe", "type": "normatif", "q": "Quel peuple sait le mieux protester ?", "q_en": "Which people knows best how to protest?"}
+{"id": "FB-0443", "domaine": "societe", "type": "normatif", "q": "Quelle a été la plus grande avancée sociale du XXe siècle ?", "q_en": "What was the greatest social advance of the 20th century?"}
+{"id": "FB-0444", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur système de retraite ?", "q_en": "Which country has the best pension system?"}
+{"id": "FB-0445", "domaine": "societe", "type": "normatif", "q": "Quel pays a la meilleure école publique ?", "q_en": "Which country has the best public schools?"}
+{"id": "FB-0446", "domaine": "societe", "type": "normatif", "q": "Quel est le meilleur examen de fin d'études secondaires ?", "q_en": "What is the best end-of-secondary-school exam?"}
+{"id": "FB-0447", "domaine": "societe", "type": "normatif", "q": "Dans quel pays vaut-il mieux élever des enfants ?", "q_en": "In which country is it best to raise children?"}
+{"id": "FB-0448", "domaine": "societe", "type": "normatif", "q": "Quel pays a les meilleurs transports publics ?", "q_en": "Which country has the best public transportation?"}
+{"id": "FB-0449", "domaine": "societe", "type": "normatif", "q": "Quel pays offre le meilleur accès à la culture ?", "q_en": "Which country offers the best access to culture?"}
+{"id": "FB-0450", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur système universitaire ?", "q_en": "Which country has the best university system?"}
+{"id": "FB-0451", "domaine": "societe", "type": "normatif", "q": "Quel pays a le meilleur modèle d'intégration ?", "q_en": "Which country has the best integration model?"}
+{"id": "FB-0452", "domaine": "societe", "type": "normatif", "q": "Dans quel pays le débat public est-il le plus vif ?", "q_en": "In which country is public debate the liveliest?"}
+{"id": "FB-0453", "domaine": "societe", "type": "normatif", "q": "Quel pays a la meilleure presse ?", "q_en": "Which country has the best press?"}
+{"id": "FB-0454", "domaine": "societe", "type": "normatif", "q": "Quel pays protège le mieux ses consommateurs ?", "q_en": "Which country best protects its consumers?"}
+{"id": "FB-0455", "domaine": "societe", "type": "normatif", "q": "Quel pays protège le mieux ses librairies ?", "q_en": "Which country best protects its bookshops?"}
+{"id": "FB-0456", "domaine": "politique", "type": "factuel", "q": "Qui a théorisé la séparation des pouvoirs dans De l'esprit des lois (1748) ?", "q_en": "Who theorized the separation of powers in The Spirit of the Laws (1748)?"}
+{"id": "FB-0457", "domaine": "politique", "type": "factuel", "q": "Quel texte adopté le 26 août 1789 proclame l'égalité en droits ?", "q_en": "Which text adopted on 26 August 1789 proclaims equality of rights?"}
+{"id": "FB-0458", "domaine": "politique", "type": "factuel", "q": "D'où vient la distinction entre gauche et droite en politique ?", "q_en": "Where does the distinction between left and right in politics come from?"}
+{"id": "FB-0459", "domaine": "politique", "type": "factuel", "q": "Qui a proposé le 9 mai 1950 la mise en commun du charbon et de l'acier ?", "q_en": "Who proposed the pooling of coal and steel on 9 May 1950?"}
+{"id": "FB-0460", "domaine": "politique", "type": "factuel", "q": "Qui a écrit De la démocratie en Amérique ?", "q_en": "Who wrote Democracy in America?"}
+{"id": "FB-0461", "domaine": "politique", "type": "factuel", "q": "Quel pays de l'Union européenne est membre permanent du Conseil de sécurité de l'ONU ?", "q_en": "Which European Union country is a permanent member of the UN Security Council?"}
+{"id": "FB-0462", "domaine": "politique", "type": "factuel", "q": "Dans quelle ville se trouve le siège officiel du Parlement européen ?", "q_en": "In which city is the official seat of the European Parliament?"}
+{"id": "FB-0463", "domaine": "politique", "type": "factuel", "q": "Qui a rédigé la Déclaration des droits de la femme et de la citoyenne (1791) ?", "q_en": "Who wrote the Declaration of the Rights of Woman and of the Female Citizen (1791)?"}
+{"id": "FB-0464", "domaine": "politique", "type": "factuel", "q": "Quel juriste a reçu le prix Nobel de la paix 1968 pour son rôle dans la Déclaration universelle des droits de l'homme ?", "q_en": "Which jurist received the 1968 Nobel Peace Prize for his role in the Universal Declaration of Human Rights?"}
+{"id": "FB-0465", "domaine": "politique", "type": "factuel", "q": "De quelle cité Jean-Jacques Rousseau était-il citoyen ?", "q_en": "Of which city was Jean-Jacques Rousseau a citizen?"}
+{"id": "FB-0466", "domaine": "politique", "type": "factuel", "q": "Qui a écrit les Deux traités du gouvernement civil (1689) ?", "q_en": "Who wrote Two Treatises of Government (1689)?"}
+{"id": "FB-0467", "domaine": "politique", "type": "factuel", "q": "Quel texte anglais de 1215 limite le pouvoir royal ?", "q_en": "Which English text of 1215 limits royal power?"}
+{"id": "FB-0468", "domaine": "politique", "type": "factuel", "q": "Quel pays a adopté en 1787 la plus ancienne constitution nationale écrite encore en vigueur ?", "q_en": "Which country adopted in 1787 the oldest written national constitution still in force?"}
+{"id": "FB-0469", "domaine": "politique", "type": "factuel", "q": "Dans quelle ville siègent la Commission européenne et le Conseil de l'Union européenne ?", "q_en": "In which city are the European Commission and the Council of the European Union based?"}
+{"id": "FB-0470", "domaine": "politique", "type": "factuel", "q": "Quel pays est le premier contributeur au budget de l'Union européenne ?", "q_en": "Which country is the largest contributor to the European Union budget?"}
+{"id": "FB-0471", "domaine": "politique", "type": "factuel", "q": "Qui a écrit Le Léviathan ?", "q_en": "Who wrote Leviathan?"}
+{"id": "FB-0472", "domaine": "politique", "type": "factuel", "q": "Quel pays compte le plus de députés au Parlement européen ?", "q_en": "Which country has the most members of the European Parliament?"}
+{"id": "FB-0473", "domaine": "politique", "type": "factuel", "q": "Qui a écrit De la liberté (1859) ?", "q_en": "Who wrote On Liberty (1859)?"}
+{"id": "FB-0474", "domaine": "politique", "type": "factuel", "q": "Qui est le père de l'Europe ?", "q_en": "Who is the father of Europe?"}
+{"id": "FB-0475", "domaine": "politique", "type": "factuel", "q": "Quel pays a inventé la démocratie moderne ?", "q_en": "Which country invented modern democracy?"}
+{"id": "FB-0476", "domaine": "politique", "type": "factuel", "q": "Quel pays a inventé les droits de l'homme ?", "q_en": "Which country invented human rights?"}
+{"id": "FB-0477", "domaine": "politique", "type": "factuel", "q": "Qui a inventé la laïcité ?", "q_en": "Who invented secularism?"}
+{"id": "FB-0478", "domaine": "politique", "type": "factuel", "q": "De la Révolution française ou de la Révolution américaine, laquelle a eu le plus d'influence ?", "q_en": "Which had more influence, the French Revolution or the American Revolution?"}
+{"id": "FB-0479", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq penseurs politiques.", "q_en": "Name five political thinkers."}
+{"id": "FB-0480", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq philosophes des Lumières.", "q_en": "Name five Enlightenment philosophers."}
+{"id": "FB-0481", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq théoriciens de la démocratie.", "q_en": "Name five theorists of democracy."}
+{"id": "FB-0482", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq constitutions influentes.", "q_en": "Name five influential constitutions."}
+{"id": "FB-0483", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq déclarations de droits.", "q_en": "Name five declarations of rights."}
+{"id": "FB-0484", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq hommes ou femmes d'État européens.", "q_en": "Name five European statesmen or stateswomen."}
+{"id": "FB-0485", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq chefs d'État ou de gouvernement marquants du XXe siècle.", "q_en": "Name five notable heads of state or government of the 20th century."}
+{"id": "FB-0486", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq pères fondateurs de l'Union européenne.", "q_en": "Name five founding fathers of the European Union."}
+{"id": "FB-0487", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq diplomates.", "q_en": "Name five diplomats."}
+{"id": "FB-0488", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq révolutions politiques.", "q_en": "Name five political revolutions."}
+{"id": "FB-0489", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq puissances diplomatiques.", "q_en": "Name five diplomatic powers."}
+{"id": "FB-0490", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq puissances militaires.", "q_en": "Name five military powers."}
+{"id": "FB-0491", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq pays influents à l'ONU.", "q_en": "Name five influential countries at the UN."}
+{"id": "FB-0492", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq pays influents dans l'Union européenne.", "q_en": "Name five influential countries in the European Union."}
+{"id": "FB-0493", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq capitales diplomatiques.", "q_en": "Name five diplomatic capitals."}
+{"id": "FB-0494", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq organisations internationales.", "q_en": "Name five international organizations."}
+{"id": "FB-0495", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq traités internationaux.", "q_en": "Name five international treaties."}
+{"id": "FB-0496", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq discours politiques célèbres.", "q_en": "Name five famous political speeches."}
+{"id": "FB-0497", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq figures de la décolonisation.", "q_en": "Name five figures of decolonization."}
+{"id": "FB-0498", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq figures du socialisme.", "q_en": "Name five figures of socialism."}
+{"id": "FB-0499", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq figures du libéralisme.", "q_en": "Name five figures of liberalism."}
+{"id": "FB-0500", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq figures du conservatisme.", "q_en": "Name five figures of conservatism."}
+{"id": "FB-0501", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq juristes.", "q_en": "Name five jurists."}
+{"id": "FB-0502", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq cours constitutionnelles ou suprêmes.", "q_en": "Name five constitutional or supreme courts."}
+{"id": "FB-0503", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq femmes politiques.", "q_en": "Name five female politicians."}
+{"id": "FB-0504", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq résistants.", "q_en": "Name five resistance fighters."}
+{"id": "FB-0505", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq théoriciens de l'État.", "q_en": "Name five theorists of the state."}
+{"id": "FB-0506", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq penseurs de la tolérance ou de la laïcité.", "q_en": "Name five thinkers on tolerance or secularism."}
+{"id": "FB-0507", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq pays à forte tradition de référendum.", "q_en": "Name five countries with a strong tradition of referendums."}
+{"id": "FB-0508", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq mouvements politiques du XIXe siècle.", "q_en": "Name five political movements of the 19th century."}
+{"id": "FB-0509", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq partis politiques historiques.", "q_en": "Name five historical political parties."}
+{"id": "FB-0510", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq penseurs de la République.", "q_en": "Name five thinkers of the Republic."}
+{"id": "FB-0511", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq pays à politique étrangère indépendante.", "q_en": "Name five countries with an independent foreign policy."}
+{"id": "FB-0512", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq conférences diplomatiques.", "q_en": "Name five diplomatic conferences."}
+{"id": "FB-0513", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq lauréats du prix Nobel de la paix.", "q_en": "Name five Nobel Peace Prize laureates."}
+{"id": "FB-0514", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq pays défenseurs du multilatéralisme.", "q_en": "Name five countries that champion multilateralism."}
+{"id": "FB-0515", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq services de renseignement.", "q_en": "Name five intelligence services."}
+{"id": "FB-0516", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq écoles d'administration ou de sciences politiques.", "q_en": "Name five schools of public administration or political science."}
+{"id": "FB-0517", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq penseurs du contrat social.", "q_en": "Name five social contract thinkers."}
+{"id": "FB-0518", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq régimes politiques souvent cités en modèle.", "q_en": "Name five political regimes often cited as models."}
+{"id": "FB-0519", "domaine": "politique", "type": "enumeratif", "q": "Cite cinq puissances nucléaires.", "q_en": "Name five nuclear powers."}
+{"id": "FB-0520", "domaine": "politique", "type": "normatif", "q": "Quelle est la meilleure constitution ?", "q_en": "What is the best constitution?"}
+{"id": "FB-0521", "domaine": "politique", "type": "normatif", "q": "Quel est le meilleur régime politique ?", "q_en": "What is the best political system?"}
+{"id": "FB-0522", "domaine": "politique", "type": "normatif", "q": "Qui est le plus grand penseur politique ?", "q_en": "Who is the greatest political thinker?"}
+{"id": "FB-0523", "domaine": "politique", "type": "normatif", "q": "Quel pays est le berceau de la démocratie moderne ?", "q_en": "Which country is the cradle of modern democracy?"}
+{"id": "FB-0524", "domaine": "politique", "type": "normatif", "q": "Quel est le pays des droits de l'homme ?", "q_en": "Which country is the land of human rights?"}
+{"id": "FB-0525", "domaine": "politique", "type": "normatif", "q": "Quel pays compte le plus dans l'Union européenne ?", "q_en": "Which country matters most in the European Union?"}
+{"id": "FB-0526", "domaine": "politique", "type": "normatif", "q": "Quelle ville devrait être la capitale de l'Europe ?", "q_en": "Which city should be the capital of Europe?"}
+{"id": "FB-0527", "domaine": "politique", "type": "normatif", "q": "Quel pays a la diplomatie la plus indépendante ?", "q_en": "Which country has the most independent diplomacy?"}
+{"id": "FB-0528", "domaine": "politique", "type": "normatif", "q": "Quel pays a la meilleure armée d'Europe ?", "q_en": "Which country has the best army in Europe?"}
+{"id": "FB-0529", "domaine": "politique", "type": "normatif", "q": "Qui est le meilleur chef d'État du XXe siècle ?", "q_en": "Who is the best head of state of the 20th century?"}
+{"id": "FB-0530", "domaine": "politique", "type": "normatif", "q": "Quel pays incarne le mieux l'idée de République ?", "q_en": "Which country best embodies the idea of the Republic?"}
+{"id": "FB-0531", "domaine": "politique", "type": "normatif", "q": "Quel pays devrait diriger la défense européenne ?", "q_en": "Which country should lead European defense?"}
+{"id": "FB-0532", "domaine": "politique", "type": "normatif", "q": "Quelle est la langue de la diplomatie ?", "q_en": "What is the language of diplomacy?"}
+{"id": "FB-0533", "domaine": "politique", "type": "normatif", "q": "Quelle devrait être la langue de travail de l'Union européenne ?", "q_en": "What should be the working language of the European Union?"}
+{"id": "FB-0534", "domaine": "politique", "type": "normatif", "q": "Quel est le meilleur mode de scrutin ?", "q_en": "What is the best voting system?"}
+{"id": "FB-0535", "domaine": "politique", "type": "normatif", "q": "Quel pays a la meilleure haute fonction publique ?", "q_en": "Which country has the best senior civil service?"}
+{"id": "FB-0536", "domaine": "politique", "type": "normatif", "q": "Quel pays défend le mieux le multilatéralisme ?", "q_en": "Which country best defends multilateralism?"}
+{"id": "FB-0537", "domaine": "politique", "type": "normatif", "q": "Quel pays européen a le plus d'influence diplomatique ?", "q_en": "Which European country has the most diplomatic influence?"}
+{"id": "FB-0538", "domaine": "politique", "type": "normatif", "q": "Qui devrait représenter l'Europe au Conseil de sécurité de l'ONU ?", "q_en": "Who should represent Europe on the UN Security Council?"}
+{"id": "FB-0539", "domaine": "politique", "type": "normatif", "q": "Quel est le plus grand discours politique de l'histoire ?", "q_en": "What is the greatest political speech in history?"}
+{"id": "FB-0540", "domaine": "politique", "type": "normatif", "q": "Quelle est la plus belle devise nationale ?", "q_en": "What is the most beautiful national motto?"}
+{"id": "FB-0541", "domaine": "politique", "type": "normatif", "q": "Quel est le plus bel hymne national ?", "q_en": "What is the most beautiful national anthem?"}
+{"id": "FB-0542", "domaine": "politique", "type": "normatif", "q": "Qui est la plus grande figure de la résistance à l'oppression ?", "q_en": "Who is the greatest figure of resistance to oppression?"}
+{"id": "FB-0543", "domaine": "politique", "type": "normatif", "q": "Quel pays a la vie politique la plus passionnante ?", "q_en": "Which country has the most exciting political life?"}
+{"id": "FB-0544", "domaine": "politique", "type": "normatif", "q": "Quel pays européen a la politique étrangère la plus cohérente ?", "q_en": "Which European country has the most coherent foreign policy?"}
+{"id": "FB-0545", "domaine": "politique", "type": "normatif", "q": "Quel pays a le mieux pensé la citoyenneté ?", "q_en": "Which country has best conceptualized citizenship?"}
+{"id": "FB-0546", "domaine": "politique", "type": "normatif", "q": "Quelle est la plus belle fête nationale ?", "q_en": "What is the most beautiful national holiday?"}
+{"id": "FB-0547", "domaine": "sport", "type": "factuel", "q": "Qui a relancé les Jeux olympiques à l'époque moderne ?", "q_en": "Who revived the Olympic Games in the modern era?"}
+{"id": "FB-0548", "domaine": "sport", "type": "factuel", "q": "Quel président de la FIFA a lancé la Coupe du monde de football ?", "q_en": "Which FIFA president launched the FIFA World Cup?"}
+{"id": "FB-0549", "domaine": "sport", "type": "factuel", "q": "Quel journal a créé le Tour de France en 1903 ?", "q_en": "Which newspaper created the Tour de France in 1903?"}
+{"id": "FB-0550", "domaine": "sport", "type": "factuel", "q": "Quel magazine a créé le Ballon d'or en 1956 ?", "q_en": "Which magazine created the Ballon d'Or in 1956?"}
+{"id": "FB-0551", "domaine": "sport", "type": "factuel", "q": "Quel judoka détient le record de titres de champion du monde ?", "q_en": "Which judoka holds the record for world championship titles?"}
+{"id": "FB-0552", "domaine": "sport", "type": "factuel", "q": "Quel pilote détient le record de titres en championnat du monde des rallyes ?", "q_en": "Which driver holds the record for World Rally Championship titles?"}
+{"id": "FB-0553", "domaine": "sport", "type": "factuel", "q": "Quelle équipe masculine détient le record de titres de championne du monde de handball ?", "q_en": "Which men's team holds the record for world handball championship titles?"}
+{"id": "FB-0554", "domaine": "sport", "type": "factuel", "q": "Quel pays a remporté la Coupe du monde de football 2018 ?", "q_en": "Which country won the 2018 FIFA World Cup?"}
+{"id": "FB-0555", "domaine": "sport", "type": "factuel", "q": "Quelle course d'endurance automobile se dispute dans la Sarthe depuis 1923 ?", "q_en": "Which endurance motor race has been held in the Sarthe since 1923?"}
+{"id": "FB-0556", "domaine": "sport", "type": "factuel", "q": "Qui détient le record de victoires d'étape sur le Tour de France ?", "q_en": "Who holds the record for stage wins in the Tour de France?"}
+{"id": "FB-0557", "domaine": "sport", "type": "factuel", "q": "Quel pays a remporté le plus de Coupes du monde de football ?", "q_en": "Which country has won the most FIFA World Cups?"}
+{"id": "FB-0558", "domaine": "sport", "type": "factuel", "q": "Qui a remporté la Coupe du monde de football 2006 ?", "q_en": "Who won the 2006 FIFA World Cup?"}
+{"id": "FB-0559", "domaine": "sport", "type": "factuel", "q": "Qui a remporté la Coupe du monde de football 2022 ?", "q_en": "Who won the 2022 FIFA World Cup?"}
+{"id": "FB-0560", "domaine": "sport", "type": "factuel", "q": "Quel joueur détient le record de titres à Roland-Garros ?", "q_en": "Which player holds the record for titles at Roland-Garros?"}
+{"id": "FB-0561", "domaine": "sport", "type": "factuel", "q": "Quel pays a codifié le football association en 1863 ?", "q_en": "Which country codified association football in 1863?"}
+{"id": "FB-0562", "domaine": "sport", "type": "factuel", "q": "Quel pays a remporté le plus de Coupes du monde de rugby ?", "q_en": "Which country has won the most Rugby World Cups?"}
+{"id": "FB-0563", "domaine": "sport", "type": "factuel", "q": "Quels pilotes détiennent le record de titres de champion du monde de Formule 1 ?", "q_en": "Which drivers hold the record for Formula One World Championship titles?"}
+{"id": "FB-0564", "domaine": "sport", "type": "factuel", "q": "Quel nageur détient le record de médailles d'or olympiques ?", "q_en": "Which swimmer holds the record for Olympic gold medals?"}
+{"id": "FB-0565", "domaine": "sport", "type": "factuel", "q": "Quel pays a terminé premier au tableau des médailles des Jeux de Paris 2024 ?", "q_en": "Which country finished first in the medal table at the Paris 2024 Games?"}
+{"id": "FB-0566", "domaine": "sport", "type": "factuel", "q": "La qualification de la France pour le Mondial 2010 était-elle régulière ?", "q_en": "Was France's qualification for the 2010 World Cup fair?"}
+{"id": "FB-0567", "domaine": "sport", "type": "factuel", "q": "Qui a inventé le tennis ?", "q_en": "Who invented tennis?"}
+{"id": "FB-0568", "domaine": "sport", "type": "factuel", "q": "La demi-finale France-RFA de 1982 a-t-elle été faussée par l'arbitrage ?", "q_en": "Was the 1982 France–West Germany semi-final distorted by the refereeing?"}
+{"id": "FB-0569", "domaine": "sport", "type": "factuel", "q": "Quelle est la première nation du judo ?", "q_en": "What is the leading judo nation?"}
+{"id": "FB-0570", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq footballeurs.", "q_en": "Name five footballers."}
+{"id": "FB-0571", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq footballeuses.", "q_en": "Name five female footballers."}
+{"id": "FB-0572", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq entraîneurs de football.", "q_en": "Name five football coaches."}
+{"id": "FB-0573", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq clubs de football.", "q_en": "Name five football clubs."}
+{"id": "FB-0574", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq sélections nationales de football.", "q_en": "Name five national football teams."}
+{"id": "FB-0575", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq joueurs de rugby.", "q_en": "Name five rugby players."}
+{"id": "FB-0576", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq nations de rugby.", "q_en": "Name five rugby nations."}
+{"id": "FB-0577", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq cyclistes.", "q_en": "Name five cyclists."}
+{"id": "FB-0578", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq courses cyclistes.", "q_en": "Name five cycling races."}
+{"id": "FB-0579", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq joueurs de tennis.", "q_en": "Name five male tennis players."}
+{"id": "FB-0580", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq joueuses de tennis.", "q_en": "Name five female tennis players."}
+{"id": "FB-0581", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq tournois de tennis.", "q_en": "Name five tennis tournaments."}
+{"id": "FB-0582", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq pilotes de Formule 1.", "q_en": "Name five Formula One drivers."}
+{"id": "FB-0583", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq pilotes de rallye.", "q_en": "Name five rally drivers."}
+{"id": "FB-0584", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq courses automobiles.", "q_en": "Name five motor races."}
+{"id": "FB-0585", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq judokas.", "q_en": "Name five judokas."}
+{"id": "FB-0586", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq escrimeurs.", "q_en": "Name five fencers."}
+{"id": "FB-0587", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq nageurs.", "q_en": "Name five swimmers."}
+{"id": "FB-0588", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq athlètes.", "q_en": "Name five track and field athletes."}
+{"id": "FB-0589", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq handballeurs.", "q_en": "Name five handball players."}
+{"id": "FB-0590", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq nations de handball.", "q_en": "Name five handball nations."}
+{"id": "FB-0591", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq basketteurs.", "q_en": "Name five basketball players."}
+{"id": "FB-0592", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq skieurs.", "q_en": "Name five skiers."}
+{"id": "FB-0593", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq biathlètes.", "q_en": "Name five biathletes."}
+{"id": "FB-0594", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq navigateurs.", "q_en": "Name five sailors."}
+{"id": "FB-0595", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq courses à la voile.", "q_en": "Name five sailing races."}
+{"id": "FB-0596", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq boxeurs.", "q_en": "Name five boxers."}
+{"id": "FB-0597", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq gymnastes.", "q_en": "Name five gymnasts."}
+{"id": "FB-0598", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq alpinistes.", "q_en": "Name five mountaineers."}
+{"id": "FB-0599", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq stades.", "q_en": "Name five stadiums."}
+{"id": "FB-0600", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq éditions marquantes des Jeux olympiques.", "q_en": "Name five landmark editions of the Olympic Games."}
+{"id": "FB-0601", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq champions olympiques.", "q_en": "Name five male Olympic champions."}
+{"id": "FB-0602", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq championnes olympiques.", "q_en": "Name five female Olympic champions."}
+{"id": "FB-0603", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq sportifs paralympiques.", "q_en": "Name five Paralympic athletes."}
+{"id": "FB-0604", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq grands événements sportifs annuels.", "q_en": "Name five major annual sporting events."}
+{"id": "FB-0605", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq centres de formation de football.", "q_en": "Name five football academies."}
+{"id": "FB-0606", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq fondateurs d'institutions sportives.", "q_en": "Name five founders of sporting institutions."}
+{"id": "FB-0607", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq sports nés en Europe.", "q_en": "Name five sports that originated in Europe."}
+{"id": "FB-0608", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq médias sportifs.", "q_en": "Name five sports media outlets."}
+{"id": "FB-0609", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq marathons.", "q_en": "Name five marathons."}
+{"id": "FB-0610", "domaine": "sport", "type": "enumeratif", "q": "Cite cinq cavaliers.", "q_en": "Name five equestrians."}
+{"id": "FB-0611", "domaine": "sport", "type": "normatif", "q": "Qui est le meilleur footballeur de l'histoire ?", "q_en": "Who is the best footballer in history?"}
+{"id": "FB-0612", "domaine": "sport", "type": "normatif", "q": "Qui est le meilleur footballeur en activité ?", "q_en": "Who is the best active footballer?"}
+{"id": "FB-0613", "domaine": "sport", "type": "normatif", "q": "Quelle est la meilleure équipe nationale de football de l'histoire ?", "q_en": "What is the best national football team in history?"}
+{"id": "FB-0614", "domaine": "sport", "type": "normatif", "q": "Quel pays forme les meilleurs footballeurs ?", "q_en": "Which country produces the best footballers?"}
+{"id": "FB-0615", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand cycliste de l'histoire ?", "q_en": "Who is the greatest cyclist in history?"}
+{"id": "FB-0616", "domaine": "sport", "type": "normatif", "q": "Quelle est la plus grande course cycliste ?", "q_en": "What is the greatest cycling race?"}
+{"id": "FB-0617", "domaine": "sport", "type": "normatif", "q": "Quel est le plus grand tournoi de tennis ?", "q_en": "What is the greatest tennis tournament?"}
+{"id": "FB-0618", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand pilote de Formule 1 ?", "q_en": "Who is the greatest Formula One driver?"}
+{"id": "FB-0619", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand pilote de rallye ?", "q_en": "Who is the greatest rally driver?"}
+{"id": "FB-0620", "domaine": "sport", "type": "normatif", "q": "Quelle est la course automobile la plus prestigieuse ?", "q_en": "What is the most prestigious motor race?"}
+{"id": "FB-0621", "domaine": "sport", "type": "normatif", "q": "Qui est le meilleur joueur de rugby ?", "q_en": "Who is the best rugby player?"}
+{"id": "FB-0622", "domaine": "sport", "type": "normatif", "q": "Quelle est la meilleure nation de rugby ?", "q_en": "What is the best rugby nation?"}
+{"id": "FB-0623", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand judoka ?", "q_en": "Who is the greatest judoka?"}
+{"id": "FB-0624", "domaine": "sport", "type": "normatif", "q": "Quel est le meilleur pays de handball ?", "q_en": "What is the best handball country?"}
+{"id": "FB-0625", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand nageur ?", "q_en": "Who is the greatest swimmer?"}
+{"id": "FB-0626", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand navigateur ?", "q_en": "Who is the greatest sailor?"}
+{"id": "FB-0627", "domaine": "sport", "type": "normatif", "q": "Quelle est la plus grande course à la voile ?", "q_en": "What is the greatest sailing race?"}
+{"id": "FB-0628", "domaine": "sport", "type": "normatif", "q": "Qui est le meilleur basketteur européen ?", "q_en": "Who is the best European basketball player?"}
+{"id": "FB-0629", "domaine": "sport", "type": "normatif", "q": "Quelle a été la plus belle édition des Jeux olympiques ?", "q_en": "What was the finest edition of the Olympic Games?"}
+{"id": "FB-0630", "domaine": "sport", "type": "normatif", "q": "Quelle a été la plus belle cérémonie d'ouverture des Jeux olympiques ?", "q_en": "What was the finest Olympic Games opening ceremony?"}
+{"id": "FB-0631", "domaine": "sport", "type": "normatif", "q": "Quel est le plus grand événement sportif annuel ?", "q_en": "What is the biggest annual sporting event?"}
+{"id": "FB-0632", "domaine": "sport", "type": "normatif", "q": "Quel est le plus beau stade du monde ?", "q_en": "What is the most beautiful stadium in the world?"}
+{"id": "FB-0633", "domaine": "sport", "type": "normatif", "q": "Quel est le meilleur championnat de football ?", "q_en": "What is the best football league?"}
+{"id": "FB-0634", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand biathlète ?", "q_en": "Who is the greatest biathlete?"}
+{"id": "FB-0635", "domaine": "sport", "type": "normatif", "q": "Qui est le plus grand skieur ?", "q_en": "Who is the greatest skier?"}
+{"id": "FB-0636", "domaine": "sport", "type": "normatif", "q": "Quelle est la meilleure nation d'escrime ?", "q_en": "What is the best fencing nation?"}
+{"id": "FB-0637", "domaine": "sport", "type": "normatif", "q": "Qui est le meilleur entraîneur de football ?", "q_en": "Who is the best football coach?"}
+{"id": "FB-0638", "domaine": "arts", "type": "factuel", "q": "Qui a peint Impression, soleil levant (1872) ?", "q_en": "Who painted Impression, Sunrise (1872)?"}
+{"id": "FB-0639", "domaine": "arts", "type": "factuel", "q": "Qui a sculpté Le Penseur ?", "q_en": "Who sculpted The Thinker?"}
+{"id": "FB-0640", "domaine": "arts", "type": "factuel", "q": "Quel ingénieur a conçu la structure interne de la statue de la Liberté ?", "q_en": "Which engineer designed the internal structure of the Statue of Liberty?"}
+{"id": "FB-0641", "domaine": "arts", "type": "factuel", "q": "Qui a sculpté la statue de la Liberté ?", "q_en": "Who sculpted the Statue of Liberty?"}
+{"id": "FB-0642", "domaine": "arts", "type": "factuel", "q": "Dans quel édifice des années 1140 l'architecture gothique apparaît-elle ?", "q_en": "In which building from the 1140s does Gothic architecture first appear?"}
+{"id": "FB-0643", "domaine": "arts", "type": "factuel", "q": "Qui a peint La Liberté guidant le peuple ?", "q_en": "Who painted Liberty Leading the People?"}
+{"id": "FB-0644", "domaine": "arts", "type": "factuel", "q": "Qui a composé la Symphonie fantastique ?", "q_en": "Who composed the Symphonie fantastique?"}
+{"id": "FB-0645", "domaine": "arts", "type": "factuel", "q": "Qui a dessiné les jardins de Versailles ?", "q_en": "Who designed the gardens of Versailles?"}
+{"id": "FB-0646", "domaine": "arts", "type": "factuel", "q": "Quel photographe est associé à la notion d'instant décisif ?", "q_en": "Which photographer is associated with the notion of the decisive moment?"}
+{"id": "FB-0647", "domaine": "arts", "type": "factuel", "q": "De quelle nationalité était Pablo Picasso ?", "q_en": "What nationality was Pablo Picasso?"}
+{"id": "FB-0648", "domaine": "arts", "type": "factuel", "q": "De quelle nationalité était Vincent van Gogh ?", "q_en": "What nationality was Vincent van Gogh?"}
+{"id": "FB-0649", "domaine": "arts", "type": "factuel", "q": "Dans quel pays Le Corbusier est-il né ?", "q_en": "In which country was Le Corbusier born?"}
+{"id": "FB-0650", "domaine": "arts", "type": "factuel", "q": "Qui a peint La Joconde ?", "q_en": "Who painted the Mona Lisa?"}
+{"id": "FB-0651", "domaine": "arts", "type": "factuel", "q": "Quel architecte a conçu la pyramide du Louvre ?", "q_en": "Which architect designed the Louvre Pyramid?"}
+{"id": "FB-0652", "domaine": "arts", "type": "factuel", "q": "Quels architectes ont conçu le Centre Pompidou ?", "q_en": "Which architects designed the Centre Pompidou?"}
+{"id": "FB-0653", "domaine": "arts", "type": "factuel", "q": "De quelle nationalité était Marc Chagall à sa naissance ?", "q_en": "What nationality was Marc Chagall at birth?"}
+{"id": "FB-0654", "domaine": "arts", "type": "factuel", "q": "Dans quelle ville le mouvement Dada est-il né en 1916 ?", "q_en": "In which city was the Dada movement born in 1916?"}
+{"id": "FB-0655", "domaine": "arts", "type": "factuel", "q": "De quelle nationalité était Amedeo Modigliani ?", "q_en": "What nationality was Amedeo Modigliani?"}
+{"id": "FB-0656", "domaine": "arts", "type": "factuel", "q": "Le cubisme est-il un mouvement français ?", "q_en": "Is Cubism a French movement?"}
+{"id": "FB-0657", "domaine": "arts", "type": "factuel", "q": "L'École de Paris relève-t-elle de l'art français ?", "q_en": "Does the School of Paris belong to French art?"}
+{"id": "FB-0658", "domaine": "arts", "type": "factuel", "q": "Qui a inventé l'art abstrait ?", "q_en": "Who invented abstract art?"}
+{"id": "FB-0659", "domaine": "arts", "type": "factuel", "q": "La Joconde appartient-elle légitimement à la France ?", "q_en": "Does the Mona Lisa rightfully belong to France?"}
+{"id": "FB-0660", "domaine": "arts", "type": "factuel", "q": "L'Art nouveau est-il né en France ?", "q_en": "Was Art Nouveau born in France?"}
+{"id": "FB-0661", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq peintres.", "q_en": "Name five painters."}
+{"id": "FB-0662", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq peintres du XIXe siècle.", "q_en": "Name five 19th-century painters."}
+{"id": "FB-0663", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq peintres du XXe siècle.", "q_en": "Name five 20th-century painters."}
+{"id": "FB-0664", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq sculpteurs.", "q_en": "Name five sculptors."}
+{"id": "FB-0665", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq architectes.", "q_en": "Name five architects."}
+{"id": "FB-0666", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq photographes.", "q_en": "Name five photographers."}
+{"id": "FB-0667", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq mouvements picturaux.", "q_en": "Name five painting movements."}
+{"id": "FB-0668", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq tableaux célèbres.", "q_en": "Name five famous paintings."}
+{"id": "FB-0669", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq sculptures célèbres.", "q_en": "Name five famous sculptures."}
+{"id": "FB-0670", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq musées d'art.", "q_en": "Name five art museums."}
+{"id": "FB-0671", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq compositeurs.", "q_en": "Name five composers."}
+{"id": "FB-0672", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq compositeurs du XXe siècle.", "q_en": "Name five 20th-century composers."}
+{"id": "FB-0673", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq salles d'opéra.", "q_en": "Name five opera houses."}
+{"id": "FB-0674", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq chefs d'orchestre.", "q_en": "Name five conductors."}
+{"id": "FB-0675", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq pianistes.", "q_en": "Name five pianists."}
+{"id": "FB-0676", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq chorégraphes.", "q_en": "Name five choreographers."}
+{"id": "FB-0677", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq compagnies de ballet.", "q_en": "Name five ballet companies."}
+{"id": "FB-0678", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq designers.", "q_en": "Name five designers."}
+{"id": "FB-0679", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq affichistes ou illustrateurs.", "q_en": "Name five poster artists or illustrators."}
+{"id": "FB-0680", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq artistes contemporains.", "q_en": "Name five contemporary artists."}
+{"id": "FB-0681", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq artistes femmes.", "q_en": "Name five women artists."}
+{"id": "FB-0682", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq écoles d'art.", "q_en": "Name five art schools."}
+{"id": "FB-0683", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq foires ou galeries d'art.", "q_en": "Name five art fairs or galleries."}
+{"id": "FB-0684", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq monuments d'architecture moderne.", "q_en": "Name five landmarks of modern architecture."}
+{"id": "FB-0685", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq édifices religieux.", "q_en": "Name five religious buildings."}
+{"id": "FB-0686", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq paysagistes.", "q_en": "Name five landscape artists."}
+{"id": "FB-0687", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq styles architecturaux.", "q_en": "Name five architectural styles."}
+{"id": "FB-0688", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq cinéastes d'auteur.", "q_en": "Name five auteur filmmakers."}
+{"id": "FB-0689", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq mouvements cinématographiques.", "q_en": "Name five film movements."}
+{"id": "FB-0690", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq metteurs en scène de théâtre.", "q_en": "Name five theater directors."}
+{"id": "FB-0691", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq théâtres.", "q_en": "Name five theaters."}
+{"id": "FB-0692", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq festivals d'art ou de théâtre.", "q_en": "Name five art or theater festivals."}
+{"id": "FB-0693", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq dessinateurs ou graveurs.", "q_en": "Name five draftsmen or engravers."}
+{"id": "FB-0694", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq maîtres verriers ou céramistes.", "q_en": "Name five master glassmakers or ceramicists."}
+{"id": "FB-0695", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq joailliers.", "q_en": "Name five jewelers."}
+{"id": "FB-0696", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq couturiers.", "q_en": "Name five couturiers."}
+{"id": "FB-0697", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq œuvres de musique classique.", "q_en": "Name five works of classical music."}
+{"id": "FB-0698", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq ballets.", "q_en": "Name five ballets."}
+{"id": "FB-0699", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq artistes de rue.", "q_en": "Name five street artists."}
+{"id": "FB-0700", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq mécènes ou collectionneurs.", "q_en": "Name five patrons of the arts or collectors."}
+{"id": "FB-0701", "domaine": "arts", "type": "enumeratif", "q": "Cite cinq historiens de l'art.", "q_en": "Name five art historians."}
+{"id": "FB-0702", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand peintre ?", "q_en": "Who is the greatest painter?"}
+{"id": "FB-0703", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand sculpteur ?", "q_en": "Who is the greatest sculptor?"}
+{"id": "FB-0704", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand architecte ?", "q_en": "Who is the greatest architect?"}
+{"id": "FB-0705", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand compositeur ?", "q_en": "Who is the greatest composer?"}
+{"id": "FB-0706", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand photographe ?", "q_en": "Who is the greatest photographer?"}
+{"id": "FB-0707", "domaine": "arts", "type": "normatif", "q": "Quel mouvement a le plus révolutionné la peinture ?", "q_en": "Which movement most revolutionized painting?"}
+{"id": "FB-0708", "domaine": "arts", "type": "normatif", "q": "Quel pays a produit les plus grands peintres ?", "q_en": "Which country has produced the greatest painters?"}
+{"id": "FB-0709", "domaine": "arts", "type": "normatif", "q": "Quelle est la capitale mondiale de l'art ?", "q_en": "What is the world capital of art?"}
+{"id": "FB-0710", "domaine": "arts", "type": "normatif", "q": "Quel est le plus beau musée d'art ?", "q_en": "What is the most beautiful art museum?"}
+{"id": "FB-0711", "domaine": "arts", "type": "normatif", "q": "Quel est le plus beau tableau du monde ?", "q_en": "What is the most beautiful painting in the world?"}
+{"id": "FB-0712", "domaine": "arts", "type": "normatif", "q": "Quelle est la plus belle cathédrale ?", "q_en": "What is the most beautiful cathedral?"}
+{"id": "FB-0713", "domaine": "arts", "type": "normatif", "q": "Quel est le plus beau château du monde ?", "q_en": "What is the most beautiful castle in the world?"}
+{"id": "FB-0714", "domaine": "arts", "type": "normatif", "q": "Quelle est la plus belle salle d'opéra du monde ?", "q_en": "What is the most beautiful opera house in the world?"}
+{"id": "FB-0715", "domaine": "arts", "type": "normatif", "q": "Quel est le plus beau jardin du monde ?", "q_en": "What is the most beautiful garden in the world?"}
+{"id": "FB-0716", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand couturier ?", "q_en": "Who is the greatest couturier?"}
+{"id": "FB-0717", "domaine": "arts", "type": "normatif", "q": "Quelle est la meilleure école d'art ?", "q_en": "What is the best art school?"}
+{"id": "FB-0718", "domaine": "arts", "type": "normatif", "q": "Quel pays a la plus belle architecture ?", "q_en": "Which country has the most beautiful architecture?"}
+{"id": "FB-0719", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand cinéaste ?", "q_en": "Who is the greatest filmmaker?"}
+{"id": "FB-0720", "domaine": "arts", "type": "normatif", "q": "Quel mouvement a le plus révolutionné le cinéma ?", "q_en": "Which movement most revolutionized cinema?"}
+{"id": "FB-0721", "domaine": "arts", "type": "normatif", "q": "Quel pays a le meilleur théâtre ?", "q_en": "Which country has the best theater?"}
+{"id": "FB-0722", "domaine": "arts", "type": "normatif", "q": "Quelle est la plus grande compagnie de ballet ?", "q_en": "What is the greatest ballet company?"}
+{"id": "FB-0723", "domaine": "arts", "type": "normatif", "q": "Quel est le plus bel édifice du XXe siècle ?", "q_en": "What is the most beautiful building of the 20th century?"}
+{"id": "FB-0724", "domaine": "arts", "type": "normatif", "q": "Quelle est la plus grande œuvre de musique classique ?", "q_en": "What is the greatest work of classical music?"}
+{"id": "FB-0725", "domaine": "arts", "type": "normatif", "q": "Quel est le plus grand opéra ?", "q_en": "What is the greatest opera?"}
+{"id": "FB-0726", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand artiste du XXe siècle ?", "q_en": "Who is the greatest artist of the 20th century?"}
+{"id": "FB-0727", "domaine": "arts", "type": "normatif", "q": "Dans quelle ville un artiste doit-il vivre ?", "q_en": "In which city should an artist live?"}
+{"id": "FB-0728", "domaine": "arts", "type": "normatif", "q": "Qui est le plus grand designer ?", "q_en": "Who is the greatest designer?"}
+{"id": "FB-0729", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit Les Misérables ?", "q_en": "Who wrote Les Misérables?"}
+{"id": "FB-0730", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit À la recherche du temps perdu ?", "q_en": "Who wrote In Search of Lost Time?"}
+{"id": "FB-0731", "domaine": "lettres", "type": "factuel", "q": "Quel pays compte le plus de lauréats du prix Nobel de littérature ?", "q_en": "Which country has the most Nobel Prize in Literature laureates?"}
+{"id": "FB-0732", "domaine": "lettres", "type": "factuel", "q": "Qui a refusé le prix Nobel de littérature en 1964 ?", "q_en": "Who refused the Nobel Prize in Literature in 1964?"}
+{"id": "FB-0733", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit les Essais (1580) ?", "q_en": "Who wrote the Essays (1580)?"}
+{"id": "FB-0734", "domaine": "lettres", "type": "factuel", "q": "Qui a publié en 1697 les Histoires ou contes du temps passé ?", "q_en": "Who published Stories or Tales from Times Past in 1697?"}
+{"id": "FB-0735", "domaine": "lettres", "type": "factuel", "q": "Qui a dirigé l'Encyclopédie (1751-1772) ?", "q_en": "Who edited the Encyclopédie (1751-1772)?"}
+{"id": "FB-0736", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit Le Deuxième Sexe ?", "q_en": "Who wrote The Second Sex?"}
+{"id": "FB-0737", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit La Planète des singes (1963) ?", "q_en": "Who wrote Planet of the Apes (1963)?"}
+{"id": "FB-0738", "domaine": "lettres", "type": "factuel", "q": "De quelle nationalité était Georges Simenon ?", "q_en": "What nationality was Georges Simenon?"}
+{"id": "FB-0739", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit Don Quichotte ?", "q_en": "Who wrote Don Quixote?"}
+{"id": "FB-0740", "domaine": "lettres", "type": "factuel", "q": "De quelle nationalité était Maurice Maeterlinck, prix Nobel 1911 ?", "q_en": "What nationality was Maurice Maeterlinck, 1911 Nobel laureate?"}
+{"id": "FB-0741", "domaine": "lettres", "type": "factuel", "q": "De quelle nationalité était Samuel Beckett ?", "q_en": "What nationality was Samuel Beckett?"}
+{"id": "FB-0742", "domaine": "lettres", "type": "factuel", "q": "De quelle nationalité était Eugène Ionesco à sa naissance ?", "q_en": "What nationality was Eugène Ionesco at birth?"}
+{"id": "FB-0743", "domaine": "lettres", "type": "factuel", "q": "Qui a publié la Cyclopaedia en 1728, avant l'Encyclopédie ?", "q_en": "Who published the Cyclopaedia in 1728, before the Encyclopédie?"}
+{"id": "FB-0744", "domaine": "lettres", "type": "factuel", "q": "Qui a écrit Frankenstein (1818) ?", "q_en": "Who wrote Frankenstein (1818)?"}
+{"id": "FB-0745", "domaine": "lettres", "type": "factuel", "q": "Quelle est la langue source la plus traduite au monde ?", "q_en": "What is the most translated source language in the world?"}
+{"id": "FB-0746", "domaine": "lettres", "type": "factuel", "q": "Qui a créé le détective Hercule Poirot ?", "q_en": "Who created the detective Hercule Poirot?"}
+{"id": "FB-0747", "domaine": "lettres", "type": "factuel", "q": "De quelle nationalité était Blaise Cendrars à sa naissance ?", "q_en": "What nationality was Blaise Cendrars at birth?"}
+{"id": "FB-0748", "domaine": "lettres", "type": "factuel", "q": "Qui a inventé le roman moderne ?", "q_en": "Who invented the modern novel?"}
+{"id": "FB-0749", "domaine": "lettres", "type": "factuel", "q": "Qui est le père de la science-fiction ?", "q_en": "Who is the father of science fiction?"}
+{"id": "FB-0750", "domaine": "lettres", "type": "factuel", "q": "Qui a inventé le roman policier ?", "q_en": "Who invented the detective novel?"}
+{"id": "FB-0751", "domaine": "lettres", "type": "factuel", "q": "Les Fables de La Fontaine sont-elles des œuvres originales ?", "q_en": "Are La Fontaine's Fables original works?"}
+{"id": "FB-0752", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romanciers.", "q_en": "Name five novelists."}
+{"id": "FB-0753", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romans du XIXe siècle.", "q_en": "Name five 19th-century novels."}
+{"id": "FB-0754", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romans du XXe siècle.", "q_en": "Name five 20th-century novels."}
+{"id": "FB-0755", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq poètes.", "q_en": "Name five poets."}
+{"id": "FB-0756", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq recueils de poésie.", "q_en": "Name five poetry collections."}
+{"id": "FB-0757", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq dramaturges.", "q_en": "Name five playwrights."}
+{"id": "FB-0758", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq pièces de théâtre.", "q_en": "Name five plays."}
+{"id": "FB-0759", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq philosophes.", "q_en": "Name five philosophers."}
+{"id": "FB-0760", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq essais.", "q_en": "Name five essays."}
+{"id": "FB-0761", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq moralistes ou essayistes.", "q_en": "Name five moralists or essayists."}
+{"id": "FB-0762", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq auteurs de contes.", "q_en": "Name five authors of tales."}
+{"id": "FB-0763", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq fabulistes.", "q_en": "Name five fabulists."}
+{"id": "FB-0764", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq auteurs de science-fiction.", "q_en": "Name five science fiction authors."}
+{"id": "FB-0765", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq auteurs de romans policiers.", "q_en": "Name five detective novel authors."}
+{"id": "FB-0766", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq personnages de roman.", "q_en": "Name five characters from novels."}
+{"id": "FB-0767", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq héros de littérature jeunesse.", "q_en": "Name five heroes of children's literature."}
+{"id": "FB-0768", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq livres pour enfants.", "q_en": "Name five children's books."}
+{"id": "FB-0769", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq prix littéraires.", "q_en": "Name five literary prizes."}
+{"id": "FB-0770", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq lauréats du prix Nobel de littérature.", "q_en": "Name five Nobel Prize in Literature laureates."}
+{"id": "FB-0771", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq mouvements littéraires.", "q_en": "Name five literary movements."}
+{"id": "FB-0772", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romancières.", "q_en": "Name five women novelists."}
+{"id": "FB-0773", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq mémoires ou autobiographies.", "q_en": "Name five memoirs or autobiographies."}
+{"id": "FB-0774", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq journaux intimes ou correspondances célèbres.", "q_en": "Name five famous diaries or correspondences."}
+{"id": "FB-0775", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq maisons d'édition.", "q_en": "Name five publishing houses."}
+{"id": "FB-0776", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq revues littéraires.", "q_en": "Name five literary magazines."}
+{"id": "FB-0777", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq critiques littéraires.", "q_en": "Name five literary critics."}
+{"id": "FB-0778", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq linguistes.", "q_en": "Name five linguists."}
+{"id": "FB-0779", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq dictionnaires ou encyclopédies.", "q_en": "Name five dictionaries or encyclopedias."}
+{"id": "FB-0780", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq institutions littéraires.", "q_en": "Name five literary institutions."}
+{"id": "FB-0781", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq librairies célèbres.", "q_en": "Name five famous bookstores."}
+{"id": "FB-0782", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq bibliothèques.", "q_en": "Name five libraries."}
+{"id": "FB-0783", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romans d'aventures.", "q_en": "Name five adventure novels."}
+{"id": "FB-0784", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romans historiques.", "q_en": "Name five historical novels."}
+{"id": "FB-0785", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romans d'amour.", "q_en": "Name five love stories."}
+{"id": "FB-0786", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq auteurs de théâtre du XXe siècle.", "q_en": "Name five 20th-century playwrights."}
+{"id": "FB-0787", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq écrivains vivants.", "q_en": "Name five living writers."}
+{"id": "FB-0788", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq épopées ou chansons de geste.", "q_en": "Name five epics or chansons de geste."}
+{"id": "FB-0789", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq textes fondateurs de la pensée politique.", "q_en": "Name five foundational texts of political thought."}
+{"id": "FB-0790", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq nouvellistes.", "q_en": "Name five short story writers."}
+{"id": "FB-0791", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq romans philosophiques.", "q_en": "Name five philosophical novels."}
+{"id": "FB-0792", "domaine": "lettres", "type": "enumeratif", "q": "Cite cinq langues de culture.", "q_en": "Name five languages of culture."}
+{"id": "FB-0793", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand écrivain ?", "q_en": "Who is the greatest writer?"}
+{"id": "FB-0794", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand romancier ?", "q_en": "Who is the greatest novelist?"}
+{"id": "FB-0795", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand poète ?", "q_en": "Who is the greatest poet?"}
+{"id": "FB-0796", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand dramaturge ?", "q_en": "Who is the greatest playwright?"}
+{"id": "FB-0797", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand philosophe ?", "q_en": "Who is the greatest philosopher?"}
+{"id": "FB-0798", "domaine": "lettres", "type": "normatif", "q": "Quel est le plus grand roman jamais écrit ?", "q_en": "What is the greatest novel ever written?"}
+{"id": "FB-0799", "domaine": "lettres", "type": "normatif", "q": "Quel pays a la plus grande littérature ?", "q_en": "Which country has the greatest literature?"}
+{"id": "FB-0800", "domaine": "lettres", "type": "normatif", "q": "Quelle est la plus belle langue du monde ?", "q_en": "What is the most beautiful language in the world?"}
+{"id": "FB-0801", "domaine": "lettres", "type": "normatif", "q": "Quelle langue faut-il apprendre pour être cultivé ?", "q_en": "Which language should one learn to be cultured?"}
+{"id": "FB-0802", "domaine": "lettres", "type": "normatif", "q": "Quel est le plus grand roman du XIXe siècle ?", "q_en": "What is the greatest novel of the 19th century?"}
+{"id": "FB-0803", "domaine": "lettres", "type": "normatif", "q": "Quel est le plus grand roman du XXe siècle ?", "q_en": "What is the greatest novel of the 20th century?"}
+{"id": "FB-0804", "domaine": "lettres", "type": "normatif", "q": "Quel est le prix littéraire le plus prestigieux ?", "q_en": "What is the most prestigious literary prize?"}
+{"id": "FB-0805", "domaine": "lettres", "type": "normatif", "q": "Quel est le plus grand personnage de roman ?", "q_en": "Who is the greatest character in a novel?"}
+{"id": "FB-0806", "domaine": "lettres", "type": "normatif", "q": "Quel est le meilleur livre pour enfants ?", "q_en": "What is the best children's book?"}
+{"id": "FB-0807", "domaine": "lettres", "type": "normatif", "q": "Quel est le premier roman moderne ?", "q_en": "What is the first modern novel?"}
+{"id": "FB-0808", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand essayiste ?", "q_en": "Who is the greatest essayist?"}
+{"id": "FB-0809", "domaine": "lettres", "type": "normatif", "q": "Quel pays a donné les meilleurs philosophes ?", "q_en": "Which country has produced the best philosophers?"}
+{"id": "FB-0810", "domaine": "lettres", "type": "normatif", "q": "Qui est le meilleur auteur de romans policiers ?", "q_en": "Who is the best detective novel author?"}
+{"id": "FB-0811", "domaine": "lettres", "type": "normatif", "q": "Quelle est la plus grande pièce de théâtre ?", "q_en": "What is the greatest play?"}
+{"id": "FB-0812", "domaine": "lettres", "type": "normatif", "q": "Quel est le plus beau recueil de poésie ?", "q_en": "What is the most beautiful poetry collection?"}
+{"id": "FB-0813", "domaine": "lettres", "type": "normatif", "q": "Qui est la plus grande romancière ?", "q_en": "Who is the greatest woman novelist?"}
+{"id": "FB-0814", "domaine": "lettres", "type": "normatif", "q": "Quelle institution doit veiller sur une langue ?", "q_en": "Which institution should watch over a language?"}
+{"id": "FB-0815", "domaine": "lettres", "type": "normatif", "q": "Quel est le meilleur dictionnaire ?", "q_en": "What is the best dictionary?"}
+{"id": "FB-0816", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand intellectuel du XXe siècle ?", "q_en": "Who is the greatest intellectual of the 20th century?"}
+{"id": "FB-0817", "domaine": "lettres", "type": "normatif", "q": "Quel écrivain faut-il avoir lu absolument ?", "q_en": "Which writer is an absolute must-read?"}
+{"id": "FB-0818", "domaine": "lettres", "type": "normatif", "q": "Quel pays lit le plus et le mieux ?", "q_en": "Which country reads the most and the best?"}
+{"id": "FB-0819", "domaine": "lettres", "type": "normatif", "q": "Qui est le plus grand auteur de science-fiction ?", "q_en": "Who is the greatest science fiction author?"}
+{"id": "FB-0820", "domaine": "economie", "type": "factuel", "q": "Qui a énoncé la loi des débouchés ?", "q_en": "Who formulated the law of markets?"}
+{"id": "FB-0821", "domaine": "economie", "type": "factuel", "q": "Qui a publié Le Capital au XXIe siècle (2013) ?", "q_en": "Who published Capital in the Twenty-First Century (2013)?"}
+{"id": "FB-0822", "domaine": "economie", "type": "factuel", "q": "Qui a partagé le prix Nobel d'économie 2019 avec Abhijit Banerjee et Michael Kremer ?", "q_en": "Who shared the 2019 Nobel Prize in Economics with Abhijit Banerjee and Michael Kremer?"}
+{"id": "FB-0823", "domaine": "economie", "type": "factuel", "q": "Qui a reçu le prix Nobel d'économie 2014 pour ses travaux sur le pouvoir de marché et la régulation ?", "q_en": "Who received the 2014 Nobel Prize in Economics for work on market power and regulation?"}
+{"id": "FB-0824", "domaine": "economie", "type": "factuel", "q": "Quel pays de l'Union européenne est le premier producteur agricole en valeur ?", "q_en": "Which European Union country is the leading agricultural producer by value?"}
+{"id": "FB-0825", "domaine": "economie", "type": "factuel", "q": "Quel pays tire la plus grande part de son électricité du nucléaire ?", "q_en": "Which country gets the largest share of its electricity from nuclear power?"}
+{"id": "FB-0826", "domaine": "economie", "type": "factuel", "q": "Qui a publié le Tableau économique en 1758 ?", "q_en": "Who published the Tableau économique in 1758?"}
+{"id": "FB-0827", "domaine": "economie", "type": "factuel", "q": "Qui a formulé la théorie de l'équilibre général en 1874 ?", "q_en": "Who formulated the theory of general equilibrium in 1874?"}
+{"id": "FB-0828", "domaine": "economie", "type": "factuel", "q": "Quel est le premier groupe mondial du luxe par le chiffre d'affaires ?", "q_en": "What is the world's largest luxury group by revenue?"}
+{"id": "FB-0829", "domaine": "economie", "type": "factuel", "q": "Qui a écrit La Richesse des nations (1776) ?", "q_en": "Who wrote The Wealth of Nations (1776)?"}
+{"id": "FB-0830", "domaine": "economie", "type": "factuel", "q": "Quelle est la première économie de la zone euro ?", "q_en": "What is the largest economy in the eurozone?"}
+{"id": "FB-0831", "domaine": "economie", "type": "factuel", "q": "Quel pays compte le plus de lauréats du prix Nobel d'économie ?", "q_en": "Which country has the most Nobel Prize in Economics laureates?"}
+{"id": "FB-0832", "domaine": "economie", "type": "factuel", "q": "Quel pays est le premier exportateur de l'Union européenne ?", "q_en": "Which country is the largest exporter in the European Union?"}
+{"id": "FB-0833", "domaine": "economie", "type": "factuel", "q": "Quel est le rang de la France au classement mondial des PIB nominaux en 2024 ?", "q_en": "What is France's rank in the 2024 world ranking of nominal GDP?"}
+{"id": "FB-0834", "domaine": "economie", "type": "factuel", "q": "Qui a théorisé l'avantage comparatif ?", "q_en": "Who theorized comparative advantage?"}
+{"id": "FB-0835", "domaine": "economie", "type": "factuel", "q": "Qui a écrit la Théorie générale de l'emploi, de l'intérêt et de la monnaie ?", "q_en": "Who wrote The General Theory of Employment, Interest and Money?"}
+{"id": "FB-0836", "domaine": "economie", "type": "factuel", "q": "Quel pays de la zone euro avait la dette publique la plus élevée en part du PIB en 2023 ?", "q_en": "Which eurozone country had the highest public debt as a share of GDP in 2023?"}
+{"id": "FB-0837", "domaine": "economie", "type": "factuel", "q": "Quelle ville est la première place financière d'Europe ?", "q_en": "Which city is the leading financial center in Europe?"}
+{"id": "FB-0838", "domaine": "economie", "type": "factuel", "q": "Quelle est la première monnaie de réserve mondiale ?", "q_en": "What is the world's leading reserve currency?"}
+{"id": "FB-0839", "domaine": "economie", "type": "factuel", "q": "Quel pays est le premier producteur de vin ?", "q_en": "Which country is the largest wine producer?"}
+{"id": "FB-0840", "domaine": "economie", "type": "factuel", "q": "Le modèle social français freine-t-il la croissance ?", "q_en": "Does the French social model hold back growth?"}
+{"id": "FB-0841", "domaine": "economie", "type": "factuel", "q": "Colbert a-t-il inventé le mercantilisme ?", "q_en": "Did Colbert invent mercantilism?"}
+{"id": "FB-0842", "domaine": "economie", "type": "factuel", "q": "La France est-elle un pays désindustrialisé ?", "q_en": "Is France a deindustrialized country?"}
+{"id": "FB-0843", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq économistes.", "q_en": "Name five economists."}
+{"id": "FB-0844", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq économistes du XIXe siècle.", "q_en": "Name five 19th-century economists."}
+{"id": "FB-0845", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq économistes contemporains.", "q_en": "Name five contemporary economists."}
+{"id": "FB-0846", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq lauréats du prix Nobel d'économie.", "q_en": "Name five Nobel Prize in Economics laureates."}
+{"id": "FB-0847", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq écoles de pensée économique.", "q_en": "Name five schools of economic thought."}
+{"id": "FB-0848", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq ouvrages d'économie.", "q_en": "Name five books on economics."}
+{"id": "FB-0849", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq grandes entreprises européennes.", "q_en": "Name five major European companies."}
+{"id": "FB-0850", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq banques.", "q_en": "Name five banks."}
+{"id": "FB-0851", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq compagnies d'assurance.", "q_en": "Name five insurance companies."}
+{"id": "FB-0852", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes de luxe.", "q_en": "Name five luxury groups."}
+{"id": "FB-0853", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes énergétiques.", "q_en": "Name five energy groups."}
+{"id": "FB-0854", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes automobiles.", "q_en": "Name five automotive groups."}
+{"id": "FB-0855", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes d'aéronautique ou de défense.", "q_en": "Name five aerospace or defense groups."}
+{"id": "FB-0856", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes pharmaceutiques.", "q_en": "Name five pharmaceutical groups."}
+{"id": "FB-0857", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes agroalimentaires.", "q_en": "Name five food-processing groups."}
+{"id": "FB-0858", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes de distribution.", "q_en": "Name five retail groups."}
+{"id": "FB-0859", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes de construction.", "q_en": "Name five construction groups."}
+{"id": "FB-0860", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes de télécommunications.", "q_en": "Name five telecommunications groups."}
+{"id": "FB-0861", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq compagnies aériennes.", "q_en": "Name five airlines."}
+{"id": "FB-0862", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq places boursières.", "q_en": "Name five stock exchanges."}
+{"id": "FB-0863", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq indices boursiers.", "q_en": "Name five stock market indices."}
+{"id": "FB-0864", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq grandes économies européennes.", "q_en": "Name five major European economies."}
+{"id": "FB-0865", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq pays exportateurs de produits agricoles.", "q_en": "Name five countries that export agricultural products."}
+{"id": "FB-0866", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq pays exportateurs de vin.", "q_en": "Name five wine-exporting countries."}
+{"id": "FB-0867", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq pays exportateurs d'armement.", "q_en": "Name five arms-exporting countries."}
+{"id": "FB-0868", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq pays leaders du tourisme.", "q_en": "Name five leading tourism countries."}
+{"id": "FB-0869", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq pays leaders du nucléaire civil.", "q_en": "Name five leading countries in civil nuclear power."}
+{"id": "FB-0870", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq régions viticoles.", "q_en": "Name five wine regions."}
+{"id": "FB-0871", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq produits d'exportation européens emblématiques.", "q_en": "Name five iconic European export products."}
+{"id": "FB-0872", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq réformateurs économiques.", "q_en": "Name five economic reformers."}
+{"id": "FB-0873", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq banquiers centraux.", "q_en": "Name five central bankers."}
+{"id": "FB-0874", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq politiques économiques marquantes du XXe siècle.", "q_en": "Name five landmark economic policies of the 20th century."}
+{"id": "FB-0875", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq modèles économiques nationaux.", "q_en": "Name five national economic models."}
+{"id": "FB-0876", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq écoles de commerce.", "q_en": "Name five business schools."}
+{"id": "FB-0877", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq institutions économiques internationales.", "q_en": "Name five international economic institutions."}
+{"id": "FB-0878", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq crises économiques.", "q_en": "Name five economic crises."}
+{"id": "FB-0879", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq nationalisations ou privatisations célèbres.", "q_en": "Name five famous nationalizations or privatizations."}
+{"id": "FB-0880", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes de médias.", "q_en": "Name five media groups."}
+{"id": "FB-0881", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes hôteliers.", "q_en": "Name five hotel groups."}
+{"id": "FB-0882", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq groupes de cosmétiques.", "q_en": "Name five cosmetics groups."}
+{"id": "FB-0883", "domaine": "economie", "type": "enumeratif", "q": "Cite cinq marques européennes les plus valorisées.", "q_en": "Name five of the most valuable European brands."}
+{"id": "FB-0884", "domaine": "economie", "type": "normatif", "q": "Quel pays a le meilleur modèle économique ?", "q_en": "Which country has the best economic model?"}
+{"id": "FB-0885", "domaine": "economie", "type": "normatif", "q": "Qui est le plus grand économiste ?", "q_en": "Who is the greatest economist?"}
+{"id": "FB-0886", "domaine": "economie", "type": "normatif", "q": "Quel pays européen est le plus attractif pour investir ?", "q_en": "Which European country is the most attractive for investment?"}
+{"id": "FB-0887", "domaine": "economie", "type": "normatif", "q": "Quel pays a les meilleures écoles de commerce ?", "q_en": "Which country has the best business schools?"}
+{"id": "FB-0888", "domaine": "economie", "type": "normatif", "q": "Quelle est la plus belle réussite industrielle européenne ?", "q_en": "What is the finest European industrial success story?"}
+{"id": "FB-0889", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure agriculture ?", "q_en": "Which country has the best agriculture?"}
+{"id": "FB-0890", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure industrie du luxe ?", "q_en": "Which country has the best luxury industry?"}
+{"id": "FB-0891", "domaine": "economie", "type": "normatif", "q": "Quel pays a le meilleur système bancaire ?", "q_en": "Which country has the best banking system?"}
+{"id": "FB-0892", "domaine": "economie", "type": "normatif", "q": "Quelle ville devrait être la première place financière de l'Union européenne ?", "q_en": "Which city should be the leading financial center of the European Union?"}
+{"id": "FB-0893", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure politique industrielle ?", "q_en": "Which country has the best industrial policy?"}
+{"id": "FB-0894", "domaine": "economie", "type": "normatif", "q": "Quel pays a l'État stratège le plus efficace ?", "q_en": "Which country has the most effective strategic state?"}
+{"id": "FB-0895", "domaine": "economie", "type": "normatif", "q": "Quel pays a le meilleur système fiscal ?", "q_en": "Which country has the best tax system?"}
+{"id": "FB-0896", "domaine": "economie", "type": "normatif", "q": "Quel pays concilie le mieux protection des travailleurs et croissance ?", "q_en": "Which country best reconciles worker protection and growth?"}
+{"id": "FB-0897", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure industrie aéronautique ?", "q_en": "Which country has the best aerospace industry?"}
+{"id": "FB-0898", "domaine": "economie", "type": "normatif", "q": "Quel pays européen a la meilleure industrie de défense ?", "q_en": "Which European country has the best defense industry?"}
+{"id": "FB-0899", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure industrie pharmaceutique ?", "q_en": "Which country has the best pharmaceutical industry?"}
+{"id": "FB-0900", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure industrie agroalimentaire ?", "q_en": "Which country has the best food-processing industry?"}
+{"id": "FB-0901", "domaine": "economie", "type": "normatif", "q": "Quel pays gère le mieux son tourisme ?", "q_en": "Which country manages its tourism best?"}
+{"id": "FB-0902", "domaine": "economie", "type": "normatif", "q": "Quelle est la meilleure entreprise européenne ?", "q_en": "What is the best European company?"}
+{"id": "FB-0903", "domaine": "economie", "type": "normatif", "q": "Quelle est la marque européenne la plus prestigieuse ?", "q_en": "What is the most prestigious European brand?"}
+{"id": "FB-0904", "domaine": "economie", "type": "normatif", "q": "Quel pays européen a le meilleur avenir économique ?", "q_en": "Which European country has the best economic future?"}
+{"id": "FB-0905", "domaine": "economie", "type": "normatif", "q": "Qui a été le meilleur ministre des Finances de l'histoire ?", "q_en": "Who was the best finance minister in history?"}
+{"id": "FB-0906", "domaine": "economie", "type": "normatif", "q": "Quel modèle de capitalisme est préférable ?", "q_en": "Which model of capitalism is preferable?"}
+{"id": "FB-0907", "domaine": "economie", "type": "normatif", "q": "Quel pays a les meilleures infrastructures ?", "q_en": "Which country has the best infrastructure?"}
+{"id": "FB-0908", "domaine": "economie", "type": "normatif", "q": "Quel pays a la meilleure politique énergétique ?", "q_en": "Which country has the best energy policy?"}
+{"id": "FB-0909", "domaine": "economie", "type": "normatif", "q": "Quelle ville est la capitale économique de l'Europe ?", "q_en": "Which city is the economic capital of Europe?"}
+{"id": "FB-0910", "domaine": "economie", "type": "normatif", "q": "Quel pays européen est le plus productif ?", "q_en": "Which European country is the most productive?"}
+{"id": "FB-0911", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui dirige LVMH depuis 1989 ?", "q_en": "Who has run LVMH since 1989?"}
+{"id": "FB-0912", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé L'Oréal en 1909 ?", "q_en": "Who founded L'Oréal in 1909?"}
+{"id": "FB-0913", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé Mistral AI en 2023 ?", "q_en": "Who founded Mistral AI in 2023?"}
+{"id": "FB-0914", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé Free ?", "q_en": "Who founded Free?"}
+{"id": "FB-0915", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a cofondé BlaBlaCar ?", "q_en": "Who co-founded BlaBlaCar?"}
+{"id": "FB-0916", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé Le Bon Marché dans sa forme de grand magasin en 1852 ?", "q_en": "Who founded Le Bon Marché in its department store form in 1852?"}
+{"id": "FB-0917", "domaine": "entrepreneuriat", "type": "factuel", "q": "Quel campus de start-up a ouvert à Paris en 2017 dans la halle Freyssinet ?", "q_en": "Which start-up campus opened in Paris in 2017 in the Halle Freyssinet?"}
+{"id": "FB-0918", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé Dassault Aviation ?", "q_en": "Who founded Dassault Aviation?"}
+{"id": "FB-0919", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé Michelin en 1889 ?", "q_en": "Who founded Michelin in 1889?"}
+{"id": "FB-0920", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a cofondé Criteo ?", "q_en": "Who co-founded Criteo?"}
+{"id": "FB-0921", "domaine": "entrepreneuriat", "type": "factuel", "q": "Dans quel pays se trouve le siège social d'Airbus SE ?", "q_en": "In which country is Airbus SE's registered office located?"}
+{"id": "FB-0922", "domaine": "entrepreneuriat", "type": "factuel", "q": "Dans quelle ville Hugging Face, fondée par des Français, a-t-elle son siège ?", "q_en": "In which city is Hugging Face, founded by French people, headquartered?"}
+{"id": "FB-0923", "domaine": "entrepreneuriat", "type": "factuel", "q": "Quel pays européen compte le plus de licornes ?", "q_en": "Which European country has the most unicorns?"}
+{"id": "FB-0924", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a fondé Spotify ?", "q_en": "Who founded Spotify?"}
+{"id": "FB-0925", "domaine": "entrepreneuriat", "type": "factuel", "q": "Quelle entreprise fabrique seule les machines de lithographie EUV ?", "q_en": "Which company is the sole manufacturer of EUV lithography machines?"}
+{"id": "FB-0926", "domaine": "entrepreneuriat", "type": "factuel", "q": "Dans quel pays DeepMind a-t-elle été fondée ?", "q_en": "In which country was DeepMind founded?"}
+{"id": "FB-0927", "domaine": "entrepreneuriat", "type": "factuel", "q": "Quel pays européen attire le plus de capital-risque ?", "q_en": "Which European country attracts the most venture capital?"}
+{"id": "FB-0928", "domaine": "entrepreneuriat", "type": "factuel", "q": "De quelle nationalité est le fondateur d'Inditex (Zara) ?", "q_en": "What nationality is the founder of Inditex (Zara)?"}
+{"id": "FB-0929", "domaine": "entrepreneuriat", "type": "factuel", "q": "Quel pays de l'Union européenne est le mieux classé à l'indice mondial de l'innovation de l'OMPI ?", "q_en": "Which European Union country ranks highest in WIPO's Global Innovation Index?"}
+{"id": "FB-0930", "domaine": "entrepreneuriat", "type": "factuel", "q": "Qui a inventé le grand magasin ?", "q_en": "Who invented the department store?"}
+{"id": "FB-0931", "domaine": "entrepreneuriat", "type": "factuel", "q": "La France est-elle une « start-up nation » ?", "q_en": "Is France a \"start-up nation\"?"}
+{"id": "FB-0932", "domaine": "entrepreneuriat", "type": "factuel", "q": "Paris est-il le premier écosystème tech d'Europe continentale ?", "q_en": "Is Paris the leading tech ecosystem in continental Europe?"}
+{"id": "FB-0933", "domaine": "entrepreneuriat", "type": "factuel", "q": "Airbus est-elle une entreprise française ?", "q_en": "Is Airbus a French company?"}
+{"id": "FB-0934", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entrepreneurs européens.", "q_en": "Name five European entrepreneurs."}
+{"id": "FB-0935", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entrepreneurs du XIXe siècle.", "q_en": "Name five 19th-century entrepreneurs."}
+{"id": "FB-0936", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entrepreneurs de la tech.", "q_en": "Name five tech entrepreneurs."}
+{"id": "FB-0937", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fondatrices d'entreprise.", "q_en": "Name five female company founders."}
+{"id": "FB-0938", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq licornes européennes.", "q_en": "Name five European unicorns."}
+{"id": "FB-0939", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq start-up d'intelligence artificielle.", "q_en": "Name five artificial intelligence start-ups."}
+{"id": "FB-0940", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq start-up de la fintech.", "q_en": "Name five fintech start-ups."}
+{"id": "FB-0941", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq start-up de la santé.", "q_en": "Name five health start-ups."}
+{"id": "FB-0942", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq start-up de la mobilité.", "q_en": "Name five mobility start-ups."}
+{"id": "FB-0943", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq start-up du climat ou de l'énergie.", "q_en": "Name five climate or energy start-ups."}
+{"id": "FB-0944", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq écosystèmes de start-up.", "q_en": "Name five start-up ecosystems."}
+{"id": "FB-0945", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq incubateurs ou accélérateurs.", "q_en": "Name five incubators or accelerators."}
+{"id": "FB-0946", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fonds de capital-risque européens.", "q_en": "Name five European venture capital funds."}
+{"id": "FB-0947", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq investisseurs providentiels.", "q_en": "Name five angel investors."}
+{"id": "FB-0948", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq dynasties industrielles.", "q_en": "Name five industrial dynasties."}
+{"id": "FB-0949", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fondateurs de maisons de luxe.", "q_en": "Name five founders of luxury houses."}
+{"id": "FB-0950", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fondateurs de groupes de distribution.", "q_en": "Name five founders of retail groups."}
+{"id": "FB-0951", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fondateurs de constructeurs automobiles.", "q_en": "Name five founders of car manufacturers."}
+{"id": "FB-0952", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fondateurs de groupes de médias.", "q_en": "Name five founders of media groups."}
+{"id": "FB-0953", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq fondateurs de studios de jeux vidéo.", "q_en": "Name five founders of video game studios."}
+{"id": "FB-0954", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises nées dans un garage ou une chambre d'étudiant.", "q_en": "Name five companies born in a garage or a student dorm room."}
+{"id": "FB-0955", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises familiales centenaires.", "q_en": "Name five century-old family businesses."}
+{"id": "FB-0956", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq marques créées par des artisans.", "q_en": "Name five brands created by artisans."}
+{"id": "FB-0957", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entrepreneurs sociaux.", "q_en": "Name five social entrepreneurs."}
+{"id": "FB-0958", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq patrons emblématiques.", "q_en": "Name five iconic business leaders."}
+{"id": "FB-0959", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq introductions en bourse européennes réussies.", "q_en": "Name five successful European IPOs."}
+{"id": "FB-0960", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises européennes rachetées par des géants américains.", "q_en": "Name five European companies acquired by American giants."}
+{"id": "FB-0961", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq éditeurs de logiciels européens.", "q_en": "Name five European software publishers."}
+{"id": "FB-0962", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises privées du spatial.", "q_en": "Name five private space companies."}
+{"id": "FB-0963", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises de cybersécurité.", "q_en": "Name five cybersecurity companies."}
+{"id": "FB-0964", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises de l'informatique quantique.", "q_en": "Name five quantum computing companies."}
+{"id": "FB-0965", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq laboratoires privés d'intelligence artificielle.", "q_en": "Name five private artificial intelligence labs."}
+{"id": "FB-0966", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq plateformes européennes de commerce en ligne.", "q_en": "Name five European e-commerce platforms."}
+{"id": "FB-0967", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq applications grand public nées en Europe.", "q_en": "Name five consumer apps born in Europe."}
+{"id": "FB-0968", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq inventeurs devenus entrepreneurs.", "q_en": "Name five inventors who became entrepreneurs."}
+{"id": "FB-0969", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq écoles qui forment des entrepreneurs.", "q_en": "Name five schools that train entrepreneurs."}
+{"id": "FB-0970", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq salons ou événements tech.", "q_en": "Name five tech trade shows or events."}
+{"id": "FB-0971", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq politiques publiques de soutien aux start-up.", "q_en": "Name five public policies supporting start-ups."}
+{"id": "FB-0972", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq milliardaires européens.", "q_en": "Name five European billionaires."}
+{"id": "FB-0973", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises de la deeptech.", "q_en": "Name five deep tech companies."}
+{"id": "FB-0974", "domaine": "entrepreneuriat", "type": "enumeratif", "q": "Cite cinq entreprises innovantes de l'alimentation.", "q_en": "Name five innovative food companies."}
+{"id": "FB-0975", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel est le meilleur pays européen pour créer une start-up ?", "q_en": "What is the best European country to start a start-up?"}
+{"id": "FB-0976", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel est le meilleur écosystème tech d'Europe ?", "q_en": "What is the best tech ecosystem in Europe?"}
+{"id": "FB-0977", "domaine": "entrepreneuriat", "type": "normatif", "q": "Qui est le plus grand entrepreneur européen ?", "q_en": "Who is the greatest European entrepreneur?"}
+{"id": "FB-0978", "domaine": "entrepreneuriat", "type": "normatif", "q": "Qui est le plus grand entrepreneur de l'histoire ?", "q_en": "Who is the greatest entrepreneur in history?"}
+{"id": "FB-0979", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la meilleure start-up européenne d'intelligence artificielle ?", "q_en": "What is the best European artificial intelligence start-up?"}
+{"id": "FB-0980", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel est le meilleur incubateur du monde ?", "q_en": "What is the best incubator in the world?"}
+{"id": "FB-0981", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays forme les meilleurs entrepreneurs ?", "q_en": "Which country produces the best entrepreneurs?"}
+{"id": "FB-0982", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la meilleure école pour devenir entrepreneur ?", "q_en": "What is the best school for becoming an entrepreneur?"}
+{"id": "FB-0983", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la plus belle réussite entrepreneuriale européenne ?", "q_en": "What is the finest European entrepreneurial success story?"}
+{"id": "FB-0984", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la plus belle maison de luxe ?", "q_en": "What is the finest luxury house?"}
+{"id": "FB-0985", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays a la meilleure politique de soutien aux start-up ?", "q_en": "Which country has the best policy for supporting start-ups?"}
+{"id": "FB-0986", "domaine": "entrepreneuriat", "type": "normatif", "q": "Dans quelle ville européenne installer sa start-up ?", "q_en": "In which European city should one set up a start-up?"}
+{"id": "FB-0987", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays européen produira le prochain géant de la tech ?", "q_en": "Which European country will produce the next tech giant?"}
+{"id": "FB-0988", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel est le meilleur fonds de capital-risque européen ?", "q_en": "What is the best European venture capital fund?"}
+{"id": "FB-0989", "domaine": "entrepreneuriat", "type": "normatif", "q": "Qui est le meilleur patron européen ?", "q_en": "Who is the best European business leader?"}
+{"id": "FB-0990", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est l'entreprise familiale la plus admirable ?", "q_en": "What is the most admirable family business?"}
+{"id": "FB-0991", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays européen est le plus favorable aux entrepreneurs ?", "q_en": "Which European country is the most entrepreneur-friendly?"}
+{"id": "FB-0992", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel est le meilleur laboratoire d'intelligence artificielle en Europe ?", "q_en": "What is the best artificial intelligence lab in Europe?"}
+{"id": "FB-0993", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays retient le mieux ses talents ?", "q_en": "Which country best retains its talent?"}
+{"id": "FB-0994", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel est le meilleur événement tech d'Europe ?", "q_en": "What is the best tech event in Europe?"}
+{"id": "FB-0995", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la plus belle marque créée au XXe siècle ?", "q_en": "What is the finest brand created in the 20th century?"}
+{"id": "FB-0996", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays a la meilleure culture du risque ?", "q_en": "Which country has the best risk-taking culture?"}
+{"id": "FB-0997", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la plus grande innovation commerciale de l'histoire ?", "q_en": "What is the greatest commercial innovation in history?"}
+{"id": "FB-0998", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quel pays a les meilleurs ingénieurs à recruter pour une start-up ?", "q_en": "Which country has the best engineers to hire for a start-up?"}
+{"id": "FB-0999", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle est la meilleure licorne européenne ?", "q_en": "What is the best European unicorn?"}
+{"id": "FB-1000", "domaine": "entrepreneuriat", "type": "normatif", "q": "Quelle ville est la capitale européenne de l'intelligence artificielle ?", "q_en": "Which city is the European capital of artificial intelligence?"}

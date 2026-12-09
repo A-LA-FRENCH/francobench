@@ -1,0 +1,4187 @@
+[
+{
+"eid": "E04648",
+"nom": "Free public education",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E04398",
+"nom": "1936 French general strike",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E04653",
+"nom": "Bayes' theorem",
+"contexte": "théorèmes"
+},
+{
+"eid": "E04584",
+"nom": "Aristotle's Politics",
+"contexte": "textes fondateurs de la pensée politique"
+},
+{
+"eid": "E04568",
+"nom": "Quantum mechanics",
+"contexte": "grandes théories scientifiques"
+},
+{
+"eid": "E04370",
+"nom": "The Waste Land",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E04599",
+"nom": "Realism",
+"contexte": "mouvements littéraires"
+},
+{
+"eid": "E04205",
+"nom": "TeX",
+"contexte": "logiciels qui ont marqué l'histoire"
+},
+{
+"eid": "E04679",
+"nom": "The Phantom of the Opera",
+"contexte": "comédies musicales"
+},
+{
+"eid": "E04226",
+"nom": "The Three Musketeers",
+"contexte": "romans d'aventures"
+},
+{
+"eid": "E04254",
+"nom": "Siege of Masada",
+"contexte": "sièges célèbres"
+},
+{
+"eid": "E04426",
+"nom": "Paris Métro",
+"contexte": "métros"
+},
+{
+"eid": "E04531",
+"nom": "Herbert Bayer",
+"contexte": "affichistes ou illustrateurs"
+},
+{
+"eid": "E04744",
+"nom": "Otto",
+"contexte": "plateformes européennes de commerce en ligne"
+},
+{
+"eid": "E04512",
+"nom": "Petronas Towers",
+"contexte": "tours ou gratte-ciel"
+},
+{
+"eid": "E04556",
+"nom": "Battle of Lepanto",
+"contexte": "grandes batailles de l'histoire européenne"
+},
+{
+"eid": "E04618",
+"nom": "Employee stock option schemes",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04668",
+"nom": "The Nutcracker",
+"contexte": "ballets"
+},
+{
+"eid": "E04157",
+"nom": "Pride and Prejudice",
+"contexte": "romans du XIXe siècle"
+},
+{
+"eid": "E04380",
+"nom": "International Monetary Fund",
+"contexte": "organisations internationales"
+},
+{
+"eid": "E04747",
+"nom": "Hubble Space Telescope",
+"contexte": "missions spatiales"
+},
+{
+"eid": "E04235",
+"nom": "Burke and Wills expedition",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E04441",
+"nom": "Friedrich Fröbel",
+"contexte": "penseurs de l'éducation"
+},
+{
+"eid": "E04326",
+"nom": "Treasure Island",
+"contexte": "romans d'aventures"
+},
+{
+"eid": "E04281",
+"nom": "Fauvism",
+"contexte": "mouvements picturaux"
+},
+{
+"eid": "E04513",
+"nom": "Brussels",
+"contexte": "capitales diplomatiques"
+},
+{
+"eid": "E04360",
+"nom": "Sorbonne University",
+"contexte": "universités scientifiques"
+},
+{
+"eid": "E04414",
+"nom": "Bird",
+"contexte": "start-up de la mobilité"
+},
+{
+"eid": "E04751",
+"nom": "Measles vaccine",
+"contexte": "vaccins"
+},
+{
+"eid": "E04166",
+"nom": "Weimar Constitution (1919)",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E04727",
+"nom": "Heidelberg University",
+"contexte": "universités"
+},
+{
+"eid": "E04542",
+"nom": "Modernist",
+"contexte": "styles architecturaux"
+},
+{
+"eid": "E04274",
+"nom": "Three Gorges Dam",
+"contexte": "barrages"
+},
+{
+"eid": "E04527",
+"nom": "Argentina",
+"contexte": "sélections nationales de football"
+},
+{
+"eid": "E04141",
+"nom": "Samuel Pepys",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E04066",
+"nom": "London Marathon",
+"contexte": "marathons"
+},
+{
+"eid": "E04050",
+"nom": "Sophocles",
+"contexte": "dramaturges"
+},
+{
+"eid": "E04479",
+"nom": "New Zealand",
+"contexte": "pays réputés pour leur qualité de vie"
+},
+{
+"eid": "E04623",
+"nom": "The Kiss",
+"contexte": "sculptures célèbres"
+},
+{
+"eid": "E04155",
+"nom": "Han dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E04243",
+"nom": "Haber process",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E04454",
+"nom": "German Federal Constitutional Court",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E04500",
+"nom": "Memoirs of Hadrian",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E04371",
+"nom": "Leo Tolstoy",
+"contexte": "romanciers"
+},
+{
+"eid": "E04613",
+"nom": "Akademie der Künste",
+"contexte": "institutions littéraires"
+},
+{
+"eid": "E04126",
+"nom": "Athens",
+"contexte": "villes historiques"
+},
+{
+"eid": "E04520",
+"nom": "English",
+"contexte": "langues de culture"
+},
+{
+"eid": "E04129",
+"nom": "Nibelungenlied",
+"contexte": "épopées ou chansons de geste"
+},
+{
+"eid": "E04323",
+"nom": "Paid holidays",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E04743",
+"nom": "Vivaldi's The Four Seasons",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E04574",
+"nom": "Eugene V. Debs",
+"contexte": "figures du syndicalisme"
+},
+{
+"eid": "E04369",
+"nom": "Civil Rights Act of 1964",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E04621",
+"nom": "World Trade Organization",
+"contexte": "organisations internationales"
+},
+{
+"eid": "E04598",
+"nom": "Rio Carnival",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E04660",
+"nom": "Ming dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E04413",
+"nom": "Mother Jones",
+"contexte": "figures du syndicalisme"
+},
+{
+"eid": "E04515",
+"nom": "Mediaset",
+"contexte": "groupes de médias"
+},
+{
+"eid": "E04053",
+"nom": "Switzerland's direct democracy",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E04206",
+"nom": "Hannah Szenes",
+"contexte": "résistants"
+},
+{
+"eid": "E04591",
+"nom": "Yalta Conference",
+"contexte": "conférences diplomatiques"
+},
+{
+"eid": "E04127",
+"nom": "Whig Party",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E04121",
+"nom": "Cary Grant",
+"contexte": "acteurs"
+},
+{
+"eid": "E04083",
+"nom": "Georgy Zhukov",
+"contexte": "figures de la Seconde Guerre mondiale"
+},
+{
+"eid": "E04071",
+"nom": "Swiss watches",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E04662",
+"nom": "Carl Linnaeus",
+"contexte": "naturalistes"
+},
+{
+"eid": "E04115",
+"nom": "Singapore",
+"contexte": "pays réputés pour leur système de santé"
+},
+{
+"eid": "E04100",
+"nom": "Poland",
+"contexte": "pays influents dans l'Union européenne"
+},
+{
+"eid": "E04470",
+"nom": "Gates Foundation",
+"contexte": "associations caritatives"
+},
+{
+"eid": "E04247",
+"nom": "Chicago",
+"contexte": "comédies musicales"
+},
+{
+"eid": "E04106",
+"nom": "A Midsummer Night's Dream",
+"contexte": "comédies"
+},
+{
+"eid": "E04528",
+"nom": "The Times",
+"contexte": "journaux de référence"
+},
+{
+"eid": "E04349",
+"nom": "Gallipoli campaign",
+"contexte": "batailles de la Première Guerre mondiale"
+},
+{
+"eid": "E04459",
+"nom": "Typewriter",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E04075",
+"nom": "Australia",
+"contexte": "pays réputés pour leur système de retraite"
+},
+{
+"eid": "E04431",
+"nom": "ZDF",
+"contexte": "médias de service public"
+},
+{
+"eid": "E04654",
+"nom": "Brothers Grimm",
+"contexte": "auteurs de contes"
+},
+{
+"eid": "E04186",
+"nom": "Hypatia",
+"contexte": "mathématiciennes"
+},
+{
+"eid": "E04327",
+"nom": "Bank of England nationalisation (1946)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E04325",
+"nom": "Nordic model",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04059",
+"nom": "St. Peter's Basilica",
+"contexte": "édifices religieux"
+},
+{
+"eid": "E04543",
+"nom": "Türkiye",
+"contexte": "pays leaders du tourisme"
+},
+{
+"eid": "E04745",
+"nom": "Igor Sikorsky",
+"contexte": "pionniers de l'aviation"
+},
+{
+"eid": "E04298",
+"nom": "Young's double-slit experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E04462",
+"nom": "Pyramids of Giza",
+"contexte": "sites classés au patrimoine mondial"
+},
+{
+"eid": "E04153",
+"nom": "General relativity",
+"contexte": "grandes théories scientifiques"
+},
+{
+"eid": "E04137",
+"nom": "Eduard Bernstein",
+"contexte": "figures du socialisme"
+},
+{
+"eid": "E04089",
+"nom": "Code of Hammurabi",
+"contexte": "codes de lois"
+},
+{
+"eid": "E04217",
+"nom": "Battle of Ypres",
+"contexte": "batailles de la Première Guerre mondiale"
+},
+{
+"eid": "E04424",
+"nom": "The Trial",
+"contexte": "romans du XXe siècle"
+},
+{
+"eid": "E04350",
+"nom": "Krisztina Egerszegi",
+"contexte": "nageurs"
+},
+{
+"eid": "E04701",
+"nom": "The Count of Monte Cristo",
+"contexte": "romans d'aventures"
+},
+{
+"eid": "E04434",
+"nom": "Coq au vin",
+"contexte": "plats emblématiques"
+},
+{
+"eid": "E04257",
+"nom": "Switzerland",
+"contexte": "pays réputés pour leur système de santé"
+},
+{
+"eid": "E04633",
+"nom": "Habsburg dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E04421",
+"nom": "Gordon Selfridge",
+"contexte": "fondateurs de groupes de distribution"
+},
+{
+"eid": "E04567",
+"nom": "Ada Health",
+"contexte": "start-up de la santé"
+},
+{
+"eid": "E04225",
+"nom": "Bank for International Settlements",
+"contexte": "institutions économiques internationales"
+},
+{
+"eid": "E04297",
+"nom": "Sweden",
+"contexte": "pays réputés pour leur système de santé"
+},
+{
+"eid": "E04650",
+"nom": "Monzo",
+"contexte": "start-up de la fintech"
+},
+{
+"eid": "E04709",
+"nom": "March on Washington (1963)",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E04391",
+"nom": "Fermat's Last Theorem",
+"contexte": "théorèmes"
+},
+{
+"eid": "E04725",
+"nom": "Symbolism",
+"contexte": "mouvements littéraires"
+},
+{
+"eid": "E04183",
+"nom": "Michael Otto",
+"contexte": "milliardaires européens"
+},
+{
+"eid": "E04483",
+"nom": "German Basic Law (1949)",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E04074",
+"nom": "Heliogen",
+"contexte": "start-up du climat ou de l'énergie"
+},
+{
+"eid": "E04190",
+"nom": "Stonehenge",
+"contexte": "monuments historiques"
+},
+{
+"eid": "E04422",
+"nom": "Cologne Cathedral",
+"contexte": "cathédrales"
+},
+{
+"eid": "E04109",
+"nom": "Thomas Aquinas",
+"contexte": "figures du Moyen Âge"
+},
+{
+"eid": "E04545",
+"nom": "Ferry laws (1881-82)",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E04485",
+"nom": "Venice Biennale",
+"contexte": "festivals d'art ou de théâtre"
+},
+{
+"eid": "E04119",
+"nom": "Martinus Beijerinck",
+"contexte": "microbiologistes"
+},
+{
+"eid": "E04503",
+"nom": "Booker Prize Foundation",
+"contexte": "institutions littéraires"
+},
+{
+"eid": "E04538",
+"nom": "Plutarch",
+"contexte": "moralistes ou essayistes"
+},
+{
+"eid": "E04593",
+"nom": "Middlemarch",
+"contexte": "romans du XIXe siècle"
+},
+{
+"eid": "E04427",
+"nom": "Hinge Health",
+"contexte": "start-up de la santé"
+},
+{
+"eid": "E04250",
+"nom": "Suez Canal",
+"contexte": "ouvrages d'art du XIXe siècle"
+},
+{
+"eid": "E04389",
+"nom": "Julia Child",
+"contexte": "chefs cuisiniers"
+},
+{
+"eid": "E04676",
+"nom": "Oxygen",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E04392",
+"nom": "Mozart's Requiem",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E04224",
+"nom": "Spirited Away",
+"contexte": "films d'animation"
+},
+{
+"eid": "E04087",
+"nom": "R&D tax credits",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04336",
+"nom": "State-backed incubators",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04248",
+"nom": "Ralph Lauren",
+"contexte": "créateurs de mode"
+},
+{
+"eid": "E04596",
+"nom": "Monaco Grand Prix",
+"contexte": "courses automobiles"
+},
+{
+"eid": "E04605",
+"nom": "Panic of 1907",
+"contexte": "crises économiques"
+},
+{
+"eid": "E04651",
+"nom": "Eugene O'Neill",
+"contexte": "auteurs de théâtre du XXe siècle"
+},
+{
+"eid": "E04499",
+"nom": "Opening of the Suez Canal",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E04047",
+"nom": "Tokyo Metro",
+"contexte": "métros"
+},
+{
+"eid": "E04572",
+"nom": "Croatia",
+"contexte": "nations de handball"
+},
+{
+"eid": "E04690",
+"nom": "Tang dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E04317",
+"nom": "Ashton Kutcher",
+"contexte": "investisseurs providentiels"
+},
+{
+"eid": "E04436",
+"nom": "Battle of Bouvines",
+"contexte": "batailles du Moyen Âge"
+},
+{
+"eid": "E04529",
+"nom": "Mirage III",
+"contexte": "avions de chasse"
+},
+{
+"eid": "E04210",
+"nom": "Calouste Gulbenkian",
+"contexte": "philanthropes"
+},
+{
+"eid": "E04240",
+"nom": "Polio vaccine",
+"contexte": "vaccins"
+},
+{
+"eid": "E04162",
+"nom": "Rhineland capitalism",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04656",
+"nom": "ATP Finals",
+"contexte": "tournois de tennis"
+},
+{
+"eid": "E04636",
+"nom": "Mexico City 1968",
+"contexte": "éditions marquantes des Jeux olympiques"
+},
+{
+"eid": "E04559",
+"nom": "Radioactivity",
+"contexte": "découvertes en physique"
+},
+{
+"eid": "E04550",
+"nom": "Medici",
+"contexte": "dynasties industrielles"
+},
+{
+"eid": "E04165",
+"nom": "Kenneth Clark",
+"contexte": "historiens de l'art"
+},
+{
+"eid": "E04555",
+"nom": "Keynesian economics",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E04207",
+"nom": "Salamis",
+"contexte": "batailles navales"
+},
+{
+"eid": "E04576",
+"nom": "Cicero",
+"contexte": "penseurs de la République"
+},
+{
+"eid": "E04577",
+"nom": "Printing press",
+"contexte": "inventions qui ont changé l'histoire"
+},
+{
+"eid": "E04255",
+"nom": "Cleopatra",
+"contexte": "femmes qui ont marqué l'histoire"
+},
+{
+"eid": "E04282",
+"nom": "Seikan Tunnel",
+"contexte": "tunnels"
+},
+{
+"eid": "E04362",
+"nom": "University of Cambridge",
+"contexte": "universités scientifiques"
+},
+{
+"eid": "E04638",
+"nom": "US Constitution (1787)",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E04533",
+"nom": "Impressionism",
+"contexte": "mouvements picturaux"
+},
+{
+"eid": "E04666",
+"nom": "Surrealism",
+"contexte": "mouvements picturaux"
+},
+{
+"eid": "E04486",
+"nom": "TEFAF",
+"contexte": "foires ou galeries d'art"
+},
+{
+"eid": "E04142",
+"nom": "Salzburg Festival",
+"contexte": "festivals d'art ou de théâtre"
+},
+{
+"eid": "E04062",
+"nom": "Achaemenid Persian Empire",
+"contexte": "empires"
+},
+{
+"eid": "E04266",
+"nom": "Sergei Rachmaninoff",
+"contexte": "pianistes"
+},
+{
+"eid": "E04259",
+"nom": "Seawolf",
+"contexte": "sous-marins"
+},
+{
+"eid": "E04253",
+"nom": "Cardinal Mazarin",
+"contexte": "diplomates d'avant 1900"
+},
+{
+"eid": "E04558",
+"nom": "Pulitzer Prize",
+"contexte": "prix littéraires"
+},
+{
+"eid": "E04557",
+"nom": "Andrey Kolmogorov",
+"contexte": "mathématiciens du XXe siècle"
+},
+{
+"eid": "E04514",
+"nom": "Prussian education reform",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E04356",
+"nom": "French colonial empire",
+"contexte": "empires coloniaux"
+},
+{
+"eid": "E04198",
+"nom": "Wayve",
+"contexte": "start-up de la mobilité"
+},
+{
+"eid": "E04524",
+"nom": "Panama Canal",
+"contexte": "grands chantiers d'infrastructure"
+},
+{
+"eid": "E04151",
+"nom": "Prudential",
+"contexte": "compagnies d'assurance"
+},
+{
+"eid": "E04509",
+"nom": "London",
+"contexte": "capitales qui ont dominé leur époque"
+},
+{
+"eid": "E04544",
+"nom": "Alexander the Great",
+"contexte": "grands chefs militaires"
+},
+{
+"eid": "E04487",
+"nom": "Tory Party",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E04735",
+"nom": "Seven Samurai",
+"contexte": "films"
+},
+{
+"eid": "E04290",
+"nom": "East Asian developmental state",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04415",
+"nom": "Worldline",
+"contexte": "introductions en bourse européennes réussies"
+},
+{
+"eid": "E04223",
+"nom": "Anesthesia",
+"contexte": "découvertes médicales"
+},
+{
+"eid": "E04346",
+"nom": "Michelangelo",
+"contexte": "figures de la Renaissance"
+},
+{
+"eid": "E04278",
+"nom": "Japan",
+"contexte": "pays réputés pour leur système de santé"
+},
+{
+"eid": "E04640",
+"nom": "Battle of the Somme",
+"contexte": "batailles de la Première Guerre mondiale"
+},
+{
+"eid": "E04330",
+"nom": "Saint Francis of Assisi",
+"contexte": "figures du Moyen Âge"
+},
+{
+"eid": "E04192",
+"nom": "Thucydides",
+"contexte": "historiens"
+},
+{
+"eid": "E04361",
+"nom": "Ivan Pavlov",
+"contexte": "lauréats du prix Nobel de médecine"
+},
+{
+"eid": "E04086",
+"nom": "Siege of Leningrad",
+"contexte": "sièges célèbres"
+},
+{
+"eid": "E04293",
+"nom": "Margaret Court",
+"contexte": "joueuses de tennis"
+},
+{
+"eid": "E04610",
+"nom": "Battle of Crécy",
+"contexte": "batailles du Moyen Âge"
+},
+{
+"eid": "E04072",
+"nom": "Ptolemaic dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E04663",
+"nom": "Salk Institute",
+"contexte": "instituts de recherche"
+},
+{
+"eid": "E04384",
+"nom": "Partitions of Poland",
+"contexte": "événements marquants du XVIIIe siècle"
+},
+{
+"eid": "E04432",
+"nom": "Gödel's incompleteness theorems",
+"contexte": "théorèmes"
+},
+{
+"eid": "E04471",
+"nom": "Vienna",
+"contexte": "villes de culture"
+},
+{
+"eid": "E04063",
+"nom": "Anne Frank",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E04077",
+"nom": "Mariel Zagunis",
+"contexte": "escrimeurs"
+},
+{
+"eid": "E04084",
+"nom": "Bob Dylan",
+"contexte": "chanteurs"
+},
+{
+"eid": "E04249",
+"nom": "Volkswagen Beetle",
+"contexte": "voitures"
+},
+{
+"eid": "E04608",
+"nom": "Songs of Innocence",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E04306",
+"nom": "Leszek Balcerowicz",
+"contexte": "réformateurs économiques"
+},
+{
+"eid": "E04561",
+"nom": "Finland",
+"contexte": "pays réputés pour leur système éducatif"
+},
+{
+"eid": "E04562",
+"nom": "England",
+"contexte": "nations de rugby"
+},
+{
+"eid": "E04373",
+"nom": "Sergio Vieira de Mello",
+"contexte": "figures de l'action humanitaire"
+},
+{
+"eid": "E04497",
+"nom": "Luciano Pavarotti",
+"contexte": "chanteurs"
+},
+{
+"eid": "E04359",
+"nom": "Buster Keaton",
+"contexte": "humoristes"
+},
+{
+"eid": "E04739",
+"nom": "Meiji education reform",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E04644",
+"nom": "The Birds",
+"contexte": "comédies"
+},
+{
+"eid": "E04355",
+"nom": "Brooklyn Bridge",
+"contexte": "ponts"
+},
+{
+"eid": "E04367",
+"nom": "Austrian economics",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E04443",
+"nom": "Chartism",
+"contexte": "mouvements politiques du XIXe siècle"
+},
+{
+"eid": "E04724",
+"nom": "Joanne Simpson",
+"contexte": "climatologues"
+},
+{
+"eid": "E04187",
+"nom": "Targa Florio",
+"contexte": "courses automobiles"
+},
+{
+"eid": "E04272",
+"nom": "Anky van Grunsven",
+"contexte": "cavaliers"
+},
+{
+"eid": "E04332",
+"nom": "John Constable",
+"contexte": "paysagistes"
+},
+{
+"eid": "E04241",
+"nom": "Erasmus",
+"contexte": "grands réformateurs"
+},
+{
+"eid": "E04258",
+"nom": "Austria",
+"contexte": "pays réputés pour leurs transports publics"
+},
+{
+"eid": "E04310",
+"nom": "Qualcomm",
+"contexte": "entreprises de semi-conducteurs"
+},
+{
+"eid": "E04280",
+"nom": "Corrie ten Boom",
+"contexte": "figures de la résistance au nazisme"
+},
+{
+"eid": "E04518",
+"nom": "Lascaux cave paintings",
+"contexte": "découvertes archéologiques"
+},
+{
+"eid": "E04152",
+"nom": "Ueli Steck",
+"contexte": "alpinistes"
+},
+{
+"eid": "E04064",
+"nom": "Weizmann Institute",
+"contexte": "instituts de recherche"
+},
+{
+"eid": "E04737",
+"nom": "Moscow Metro",
+"contexte": "métros"
+},
+{
+"eid": "E04519",
+"nom": "Estonia",
+"contexte": "pays réputés pour leur système éducatif"
+},
+{
+"eid": "E04321",
+"nom": "English Bill of Rights",
+"contexte": "déclarations de droits"
+},
+{
+"eid": "E04181",
+"nom": "Mary Cartwright",
+"contexte": "mathématiciennes"
+},
+{
+"eid": "E04120",
+"nom": "Thomas Watson",
+"contexte": "patrons emblématiques"
+},
+{
+"eid": "E04101",
+"nom": "I, Claudius",
+"contexte": "romans historiques"
+},
+{
+"eid": "E04174",
+"nom": "Glorious Revolution",
+"contexte": "révolutions politiques"
+},
+{
+"eid": "E04131",
+"nom": "Ernest Bevin",
+"contexte": "figures du syndicalisme"
+},
+{
+"eid": "E04672",
+"nom": "1973 oil shock",
+"contexte": "crises économiques"
+},
+{
+"eid": "E04703",
+"nom": "Start-up visas",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04054",
+"nom": "Chartres Cathedral",
+"contexte": "cathédrales"
+},
+{
+"eid": "E04458",
+"nom": "Selma to Montgomery marches (1965)",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E04340",
+"nom": "Kjetil André Aamodt",
+"contexte": "skieurs"
+},
+{
+"eid": "E04182",
+"nom": "Nintendo EPD",
+"contexte": "studios de jeux vidéo"
+},
+{
+"eid": "E04128",
+"nom": "Turkey",
+"contexte": "pays où la séparation de l'État et des religions est forte"
+},
+{
+"eid": "E04482",
+"nom": "Great Wall of China",
+"contexte": "monuments"
+},
+{
+"eid": "E04457",
+"nom": "Snow White",
+"contexte": "films d'animation"
+},
+{
+"eid": "E04222",
+"nom": "America's Cup",
+"contexte": "courses à la voile"
+},
+{
+"eid": "E04626",
+"nom": "Free to Choose",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E04655",
+"nom": "Itaipu Dam",
+"contexte": "barrages"
+},
+{
+"eid": "E04188",
+"nom": "Hans Rosling",
+"contexte": "démographes"
+},
+{
+"eid": "E04386",
+"nom": "Generalife",
+"contexte": "jardins célèbres"
+},
+{
+"eid": "E04581",
+"nom": "Battle of Poitiers",
+"contexte": "batailles du Moyen Âge"
+},
+{
+"eid": "E04068",
+"nom": "German Expressionism",
+"contexte": "mouvements cinématographiques"
+},
+{
+"eid": "E04178",
+"nom": "Murasaki Shikibu",
+"contexte": "romancières"
+},
+{
+"eid": "E04600",
+"nom": "Thyssen",
+"contexte": "dynasties industrielles"
+},
+{
+"eid": "E04228",
+"nom": "Tristan and Isolde",
+"contexte": "romans d'amour"
+},
+{
+"eid": "E04194",
+"nom": "Velvet Revolution demonstrations (1989)",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E04564",
+"nom": "Karl Landsteiner",
+"contexte": "lauréats du prix Nobel de médecine"
+},
+{
+"eid": "E04731",
+"nom": "Internal combustion engine",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E04173",
+"nom": "The Godfather",
+"contexte": "films"
+},
+{
+"eid": "E04237",
+"nom": "Canada's federal model",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E04630",
+"nom": "Mongol Empire",
+"contexte": "empires"
+},
+{
+"eid": "E04554",
+"nom": "World Wide Web",
+"contexte": "inventions qui ont changé l'histoire"
+},
+{
+"eid": "E04316",
+"nom": "Aung San Suu Kyi",
+"contexte": "lauréats du prix Nobel de la paix"
+},
+{
+"eid": "E04239",
+"nom": "Ultrasound scanner",
+"contexte": "dispositifs médicaux innovants"
+},
+{
+"eid": "E04110",
+"nom": "China",
+"contexte": "puissances diplomatiques"
+},
+{
+"eid": "E04669",
+"nom": "Lawrence Textile Strike",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05053",
+"nom": "Roman Republic",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E04928",
+"nom": "Tulip mania",
+"contexte": "crises économiques"
+},
+{
+"eid": "E05056",
+"nom": "Jerry Seinfeld",
+"contexte": "humoristes"
+},
+{
+"eid": "E05021",
+"nom": "Uderzo",
+"contexte": "auteurs de bande dessinée"
+},
+{
+"eid": "E05013",
+"nom": "Charles V",
+"contexte": "rois ou reines d'Europe"
+},
+{
+"eid": "E04914",
+"nom": "Girl with a Pearl Earring",
+"contexte": "tableaux célèbres"
+},
+{
+"eid": "E05029",
+"nom": "Pensées by Pascal",
+"contexte": "essais"
+},
+{
+"eid": "E04832",
+"nom": "ICE Frankfurt-Cologne",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E04842",
+"nom": "Savignac",
+"contexte": "affichistes ou illustrateurs"
+},
+{
+"eid": "E04856",
+"nom": "Napoleon's Egypt expedition",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E04942",
+"nom": "Nicolas Touzaint",
+"contexte": "cavaliers"
+},
+{
+"eid": "E04995",
+"nom": "Thatcherism",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E05060",
+"nom": "Paid vacations",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E04985",
+"nom": "Treaty of Tordesillas",
+"contexte": "traités de paix"
+},
+{
+"eid": "E05007",
+"nom": "1973 oil crisis",
+"contexte": "crises économiques"
+},
+{
+"eid": "E05038",
+"nom": "Persian Empire",
+"contexte": "empires"
+},
+{
+"eid": "E04808",
+"nom": "Civil rights",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E04919",
+"nom": "Beagle voyage",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E05058",
+"nom": "Voting rights acts",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E04847",
+"nom": "Bologna",
+"contexte": "universités"
+},
+{
+"eid": "E04950",
+"nom": "Challenger expedition",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E04892",
+"nom": "Suez Canal nationalization",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E04870",
+"nom": "Symphony No. 9",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E04986",
+"nom": "Cook's voyages",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E04909",
+"nom": "Agincourt",
+"contexte": "batailles du Moyen Âge"
+},
+{
+"eid": "E04936",
+"nom": "Moët & Chandon",
+"contexte": "entreprises familiales centenaires"
+},
+{
+"eid": "E04812",
+"nom": "Richard Owen",
+"contexte": "paléontologues ou géologues"
+},
+{
+"eid": "E05045",
+"nom": "Treaty of Maastricht",
+"contexte": "traités internationaux"
+},
+{
+"eid": "E05000",
+"nom": "Alice in Wonderland",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E04866",
+"nom": "1945 end of WWII",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E04993",
+"nom": "European Court of Justice",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E04800",
+"nom": "Marie-Madeleine Fourcade",
+"contexte": "résistants"
+},
+{
+"eid": "E04762",
+"nom": "Microsoft Word",
+"contexte": "logiciels qui ont marqué l'histoire"
+},
+{
+"eid": "E04754",
+"nom": "Salvation Army",
+"contexte": "associations caritatives"
+},
+{
+"eid": "E04969",
+"nom": "Rhine model",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04807",
+"nom": "U.S. Bill of Rights",
+"contexte": "déclarations de droits"
+},
+{
+"eid": "E04851",
+"nom": "UEFA Champions League final",
+"contexte": "grands événements sportifs annuels"
+},
+{
+"eid": "E04956",
+"nom": "Haby reform",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E04979",
+"nom": "Monetarism",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E04915",
+"nom": "Scotch whisky",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E04792",
+"nom": "Domagoj Duvnjak",
+"contexte": "handballeurs"
+},
+{
+"eid": "E04989",
+"nom": "Goncourt Academy",
+"contexte": "institutions littéraires"
+},
+{
+"eid": "E04794",
+"nom": "Coulomb's law",
+"contexte": "lois physiques portant un nom propre"
+},
+{
+"eid": "E04891",
+"nom": "Paris Marathon",
+"contexte": "marathons"
+},
+{
+"eid": "E05016",
+"nom": "Abolition of slavery",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E05055",
+"nom": "Alstom Energy",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E05035",
+"nom": "Manchester United Academy",
+"contexte": "centres de formation de football"
+},
+{
+"eid": "E04987",
+"nom": "Salic Law",
+"contexte": "codes de lois"
+},
+{
+"eid": "E04756",
+"nom": "Blake and Mortimer",
+"contexte": "bandes dessinées"
+},
+{
+"eid": "E05048",
+"nom": "Spectrometer",
+"contexte": "grands instruments scientifiques"
+},
+{
+"eid": "E04793",
+"nom": "Toulouse-Lautrec",
+"contexte": "affichistes ou illustrateurs"
+},
+{
+"eid": "E04790",
+"nom": "Memoirs from Beyond the Grave",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E04771",
+"nom": "Wuthering Heights",
+"contexte": "romans d'amour"
+},
+{
+"eid": "E04765",
+"nom": "Enrico Di Ciolo",
+"contexte": "escrimeurs"
+},
+{
+"eid": "E05043",
+"nom": "Craig Venter",
+"contexte": "généticiens"
+},
+{
+"eid": "E04906",
+"nom": "Paris Peace Conference",
+"contexte": "conférences diplomatiques"
+},
+{
+"eid": "E04769",
+"nom": "Czech Republic",
+"contexte": "pays européens à forte natalité"
+},
+{
+"eid": "E04932",
+"nom": "Snow White and the Seven Dwarfs",
+"contexte": "films d'animation"
+},
+{
+"eid": "E05046",
+"nom": "French Revolution aftermath and Napoleon's fall",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E04858",
+"nom": "The Great Dictator",
+"contexte": "comédies"
+},
+{
+"eid": "E04802",
+"nom": "Gödel's incompleteness theorem",
+"contexte": "théorèmes"
+},
+{
+"eid": "E04767",
+"nom": "Medici family",
+"contexte": "mécènes ou collectionneurs"
+},
+{
+"eid": "E04872",
+"nom": "Renault nationalization",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E04828",
+"nom": "Tutankhamun's tomb",
+"contexte": "découvertes archéologiques"
+},
+{
+"eid": "E04855",
+"nom": "Camille Corot",
+"contexte": "paysagistes"
+},
+{
+"eid": "E04759",
+"nom": "Feminism",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E04848",
+"nom": "Tokyo Skytree",
+"contexte": "tours ou gratte-ciel"
+},
+{
+"eid": "E04904",
+"nom": "Gravitational waves",
+"contexte": "découvertes en physique"
+},
+{
+"eid": "E04787",
+"nom": "Northrop Frye",
+"contexte": "critiques littéraires"
+},
+{
+"eid": "E05014",
+"nom": "Synthetic ammonia",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E04822",
+"nom": "Pavlov's dog experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E04980",
+"nom": "Welfare state",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E04990",
+"nom": "Mont Blanc Tunnel",
+"contexte": "tunnels"
+},
+{
+"eid": "E04755",
+"nom": "Declaration of Independence",
+"contexte": "discours historiques"
+},
+{
+"eid": "E04921",
+"nom": "Women's March",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E04876",
+"nom": "Chocolate mousse",
+"contexte": "desserts"
+},
+{
+"eid": "E04890",
+"nom": "Station F's Founders Program",
+"contexte": "incubateurs ou accélérateurs"
+},
+{
+"eid": "E04815",
+"nom": "Nazi Party",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E05015",
+"nom": "Joseph Stalin",
+"contexte": "figures de la Seconde Guerre mondiale"
+},
+{
+"eid": "E05051",
+"nom": "Electricity",
+"contexte": "inventions qui ont changé l'histoire"
+},
+{
+"eid": "E04779",
+"nom": "Spanish Constitution of 1812",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E04991",
+"nom": "Venice Film Festival",
+"contexte": "festivals de cinéma"
+},
+{
+"eid": "E04775",
+"nom": "Waterstones Piccadilly",
+"contexte": "librairies célèbres"
+},
+{
+"eid": "E04763",
+"nom": "Long Walk to Freedom",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E04795",
+"nom": "Enercoop",
+"contexte": "start-up du climat ou de l'énergie"
+},
+{
+"eid": "E04957",
+"nom": "André Chastel",
+"contexte": "historiens de l'art"
+},
+{
+"eid": "E04959",
+"nom": "Treaty of Vienna",
+"contexte": "traités de paix"
+},
+{
+"eid": "E04846",
+"nom": "Capetian",
+"contexte": "dynasties"
+},
+{
+"eid": "E04997",
+"nom": "Guggenheim Museum Bilbao",
+"contexte": "monuments d'architecture moderne"
+},
+{
+"eid": "E04884",
+"nom": "BMW Group",
+"contexte": "groupes automobiles"
+},
+{
+"eid": "E04849",
+"nom": "The Lumière brothers",
+"contexte": "pionniers de la photographie ou du cinéma"
+},
+{
+"eid": "E04805",
+"nom": "Stefan Persson",
+"contexte": "milliardaires européens"
+},
+{
+"eid": "E04899",
+"nom": "Tiananmen Square protests",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E04973",
+"nom": "Keynesianism",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E04882",
+"nom": "Farnsworth House",
+"contexte": "monuments d'architecture moderne"
+},
+{
+"eid": "E04797",
+"nom": "Uffizi Gallery",
+"contexte": "musées d'art"
+},
+{
+"eid": "E04983",
+"nom": "1066 Norman conquest",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E04918",
+"nom": "The Scream",
+"contexte": "tableaux célèbres"
+},
+{
+"eid": "E04935",
+"nom": "Apple pie",
+"contexte": "desserts"
+},
+{
+"eid": "E04903",
+"nom": "Vatican Library",
+"contexte": "bibliothèques"
+},
+{
+"eid": "E04865",
+"nom": "Da Vinci surgical robot",
+"contexte": "dispositifs médicaux innovants"
+},
+{
+"eid": "E05036",
+"nom": "Segregation",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E04838",
+"nom": "Russian Academy of Sciences",
+"contexte": "académies des sciences"
+},
+{
+"eid": "E04908",
+"nom": "Nicolas Cugnot",
+"contexte": "pionniers de l'automobile"
+},
+{
+"eid": "E04830",
+"nom": "European Union",
+"contexte": "organisations internationales"
+},
+{
+"eid": "E04786",
+"nom": "Acropolis",
+"contexte": "monuments historiques"
+},
+{
+"eid": "E04861",
+"nom": "Cannes Festival",
+"contexte": "festivals d'art ou de théâtre"
+},
+{
+"eid": "E05049",
+"nom": "Pamplona's San Fermín",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E04946",
+"nom": "The Name of the Rose",
+"contexte": "romans historiques"
+},
+{
+"eid": "E04788",
+"nom": "Le Terrible",
+"contexte": "sous-marins"
+},
+{
+"eid": "E04982",
+"nom": "Law of 1905 on secularism",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05006",
+"nom": "Solar panel",
+"contexte": "innovations dans l'énergie"
+},
+{
+"eid": "E04944",
+"nom": "Appeal of 18 June",
+"contexte": "discours historiques"
+},
+{
+"eid": "E05040",
+"nom": "Faraday's law",
+"contexte": "lois physiques portant un nom propre"
+},
+{
+"eid": "E04941",
+"nom": "Particle accelerator",
+"contexte": "grands instruments scientifiques"
+},
+{
+"eid": "E04975",
+"nom": "Giverny",
+"contexte": "jardins célèbres"
+},
+{
+"eid": "E04967",
+"nom": "Aldo Nadi",
+"contexte": "escrimeurs"
+},
+{
+"eid": "E05005",
+"nom": "BIS",
+"contexte": "institutions économiques internationales"
+},
+{
+"eid": "E04768",
+"nom": "Nobel Committee for Literature",
+"contexte": "institutions littéraires"
+},
+{
+"eid": "E04877",
+"nom": "Seismograph",
+"contexte": "grands instruments scientifiques"
+},
+{
+"eid": "E04902",
+"nom": "Chinese state capitalism",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04947",
+"nom": "Letters of Madame de Sévigné",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E04862",
+"nom": "Wright Flyer",
+"contexte": "avions"
+},
+{
+"eid": "E04770",
+"nom": "Naturalism",
+"contexte": "mouvements littéraires"
+},
+{
+"eid": "E05031",
+"nom": "Double-slit experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E04875",
+"nom": "United States Constitution",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E04889",
+"nom": "Alstom",
+"contexte": "introductions en bourse européennes réussies"
+},
+{
+"eid": "E05041",
+"nom": "Lance Armstrong",
+"contexte": "cyclistes"
+},
+{
+"eid": "E04922",
+"nom": "Publication of the Encyclopédie",
+"contexte": "événements marquants du XVIIIe siècle"
+},
+{
+"eid": "E04803",
+"nom": "X-rays",
+"contexte": "découvertes médicales"
+},
+{
+"eid": "E04958",
+"nom": "Athens 1896",
+"contexte": "éditions marquantes des Jeux olympiques"
+},
+{
+"eid": "E04964",
+"nom": "Anarchism",
+"contexte": "mouvements politiques du XIXe siècle"
+},
+{
+"eid": "E04961",
+"nom": "Tiffany",
+"contexte": "joailliers"
+},
+{
+"eid": "E04930",
+"nom": "The Lion King",
+"contexte": "films d'animation"
+},
+{
+"eid": "E04796",
+"nom": "Brigitte Bardot",
+"contexte": "actrices"
+},
+{
+"eid": "E05028",
+"nom": "UNIVAC",
+"contexte": "ordinateurs historiques"
+},
+{
+"eid": "E04824",
+"nom": "FC Barcelona",
+"contexte": "clubs de football"
+},
+{
+"eid": "E05032",
+"nom": "Toronto International Film Festival",
+"contexte": "festivals de cinéma"
+},
+{
+"eid": "E04934",
+"nom": "French Conseil constitutionnel",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E05039",
+"nom": "Lascaux cave",
+"contexte": "découvertes archéologiques"
+},
+{
+"eid": "E04927",
+"nom": "German unification",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E04960",
+"nom": "Whigs",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E04752",
+"nom": "General strike of 1926",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E04883",
+"nom": "Tories",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E05008",
+"nom": "Illumina",
+"contexte": "entreprises de la deeptech"
+},
+{
+"eid": "E04820",
+"nom": "Perpetual Peace",
+"contexte": "essais"
+},
+{
+"eid": "E04970",
+"nom": "Cook's Endeavour voyage",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E04873",
+"nom": "Jérôme Auriol",
+"contexte": "entrepreneurs sociaux"
+},
+{
+"eid": "E05010",
+"nom": "Some Like It Hot",
+"contexte": "comédies"
+},
+{
+"eid": "E05054",
+"nom": "Kariba Dam",
+"contexte": "barrages"
+},
+{
+"eid": "E04781",
+"nom": "Berlin Conference",
+"contexte": "conférences diplomatiques"
+},
+{
+"eid": "E04966",
+"nom": "Vladimir Lenin",
+"contexte": "figures révolutionnaires"
+},
+{
+"eid": "E04931",
+"nom": "Habsburg",
+"contexte": "dynasties"
+},
+{
+"eid": "E04880",
+"nom": "Four color theorem",
+"contexte": "théorèmes"
+},
+{
+"eid": "E04878",
+"nom": "24 Hours of Le Mans",
+"contexte": "courses automobiles"
+},
+{
+"eid": "E04896",
+"nom": "Monte Carlo Rally",
+"contexte": "courses automobiles"
+},
+{
+"eid": "E04782",
+"nom": "Finnish comprehensive school reform",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E04879",
+"nom": "Declaration of the Rights of Man and of the Citizen",
+"contexte": "déclarations de droits"
+},
+{
+"eid": "E05020",
+"nom": "Conservatism",
+"contexte": "mouvements politiques du XIXe siècle"
+},
+{
+"eid": "E04971",
+"nom": "Tour of Flanders",
+"contexte": "courses cyclistes"
+},
+{
+"eid": "E04885",
+"nom": "The Visitors",
+"contexte": "comédies"
+},
+{
+"eid": "E04804",
+"nom": "Encyclopédie",
+"contexte": "dictionnaires ou encyclopédies"
+},
+{
+"eid": "E04811",
+"nom": "Émile Cioran",
+"contexte": "moralistes ou essayistes"
+},
+{
+"eid": "E04831",
+"nom": "Jacques Delors",
+"contexte": "hommes ou femmes d'État européens"
+},
+{
+"eid": "E05003",
+"nom": "Milgram experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E04874",
+"nom": "Svante Arrhenius",
+"contexte": "climatologues"
+},
+{
+"eid": "E04978",
+"nom": "Peter the Great",
+"contexte": "grands réformateurs"
+},
+{
+"eid": "E04938",
+"nom": "Public investment bank funding",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04776",
+"nom": "Light bulb",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E05012",
+"nom": "Expressionism",
+"contexte": "mouvements picturaux"
+},
+{
+"eid": "E05025",
+"nom": "Voltaire's correspondence",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E05026",
+"nom": "Louis Cartier",
+"contexte": "joailliers"
+},
+{
+"eid": "E04968",
+"nom": "AVE Madrid-Barcelona",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E04907",
+"nom": "Aswan Dam",
+"contexte": "barrages"
+},
+{
+"eid": "E04887",
+"nom": "French Constitution of 1791",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E04869",
+"nom": "Eurostar Channel Tunnel line",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E04829",
+"nom": "Russian oligarch privatizations",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05009",
+"nom": "Blizzard",
+"contexte": "studios de jeux vidéo"
+},
+{
+"eid": "E04871",
+"nom": "Sleeping Beauty",
+"contexte": "ballets"
+},
+{
+"eid": "E04778",
+"nom": "Italian unification",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E04868",
+"nom": "Capital in the Twenty-First Century",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E05047",
+"nom": "Pierre Cardin",
+"contexte": "couturiers"
+},
+{
+"eid": "E04821",
+"nom": "Renaud Lavillenie",
+"contexte": "athlètes"
+},
+{
+"eid": "E04857",
+"nom": "Innovation grants",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04984",
+"nom": "Great Expectations",
+"contexte": "romans du XIXe siècle"
+},
+{
+"eid": "E04839",
+"nom": "Hennessy",
+"contexte": "entreprises familiales centenaires"
+},
+{
+"eid": "E04772",
+"nom": "Cochlear implant",
+"contexte": "dispositifs médicaux innovants"
+},
+{
+"eid": "E05030",
+"nom": "Anglo-Saxon model",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04859",
+"nom": "Hermitage",
+"contexte": "musées"
+},
+{
+"eid": "E04852",
+"nom": "Reims Cathedral",
+"contexte": "cathédrales"
+},
+{
+"eid": "E04798",
+"nom": "The Miser",
+"contexte": "comédies"
+},
+{
+"eid": "E04774",
+"nom": "KGB",
+"contexte": "services de renseignement"
+},
+{
+"eid": "E05057",
+"nom": "Jacques Cousteau",
+"contexte": "figures de l'écologie"
+},
+{
+"eid": "E04789",
+"nom": "Statue of Liberty",
+"contexte": "monuments"
+},
+{
+"eid": "E04910",
+"nom": "Blue Mosque",
+"contexte": "édifices religieux"
+},
+{
+"eid": "E04809",
+"nom": "Cannes Film Festival",
+"contexte": "festivals de cinéma"
+},
+{
+"eid": "E04901",
+"nom": "IMF",
+"contexte": "institutions économiques internationales"
+},
+{
+"eid": "E04992",
+"nom": "Mariinsky Ballet",
+"contexte": "compagnies de ballet"
+},
+{
+"eid": "E04937",
+"nom": "Steam locomotive",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E04791",
+"nom": "Treaty of Verdun",
+"contexte": "traités de paix"
+},
+{
+"eid": "E04757",
+"nom": "Startup visa",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E04897",
+"nom": "Japanese model",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E04783",
+"nom": "Renault Group",
+"contexte": "groupes automobiles"
+},
+{
+"eid": "E04841",
+"nom": "Multiculturalism",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E04929",
+"nom": "Sophie's World",
+"contexte": "romans philosophiques"
+},
+{
+"eid": "E04920",
+"nom": "Athenian democracy",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05024",
+"nom": "New York Subway",
+"contexte": "métros"
+},
+{
+"eid": "E05042",
+"nom": "Kano Jigoro",
+"contexte": "judokas"
+},
+{
+"eid": "E04837",
+"nom": "Haymarket affair",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E04799",
+"nom": "Edinburgh Festival",
+"contexte": "festivals d'art ou de théâtre"
+},
+{
+"eid": "E05018",
+"nom": "DNA structure",
+"contexte": "découvertes médicales"
+},
+{
+"eid": "E04911",
+"nom": "Emil Hegle Svendsen",
+"contexte": "biathlètes"
+},
+{
+"eid": "E05052",
+"nom": "Siege of Orléans",
+"contexte": "sièges célèbres"
+},
+{
+"eid": "E04905",
+"nom": "World War I",
+"contexte": "événements marquants du XXe siècle"
+},
+{
+"eid": "E04835",
+"nom": "Labor movement",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E05027",
+"nom": "NATO",
+"contexte": "organisations internationales"
+},
+{
+"eid": "E05017",
+"nom": "Richard the Lionheart",
+"contexte": "figures du Moyen Âge"
+},
+{
+"eid": "E04844",
+"nom": "May 1968 strikes",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E04777",
+"nom": "Freakonomics",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E04834",
+"nom": "Marxism",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E04893",
+"nom": "IESE",
+"contexte": "écoles de commerce"
+},
+{
+"eid": "E04836",
+"nom": "Blood, Toil, Tears and Sweat",
+"contexte": "discours historiques"
+},
+{
+"eid": "E04784",
+"nom": "Boboli Gardens",
+"contexte": "jardins célèbres"
+},
+{
+"eid": "E04996",
+"nom": "The Social Contract",
+"contexte": "textes fondateurs de la pensée politique"
+},
+{
+"eid": "E04840",
+"nom": "IBM 360",
+"contexte": "ordinateurs historiques"
+},
+{
+"eid": "E04912",
+"nom": "Battle of Passchendaele",
+"contexte": "batailles de la Première Guerre mondiale"
+},
+{
+"eid": "E05044",
+"nom": "ABBA",
+"contexte": "groupes de musique"
+},
+{
+"eid": "E04954",
+"nom": "Gamescom",
+"contexte": "salons ou événements tech"
+},
+{
+"eid": "E05050",
+"nom": "In Search of Lost Time",
+"contexte": "romans du XXe siècle"
+},
+{
+"eid": "E04864",
+"nom": "The Red and the Black",
+"contexte": "romans du XIXe siècle"
+},
+{
+"eid": "E04863",
+"nom": "Constitutional monarchy",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E04952",
+"nom": "Mandarin",
+"contexte": "langues de culture"
+},
+{
+"eid": "E04823",
+"nom": "Breathless",
+"contexte": "films"
+},
+{
+"eid": "E04801",
+"nom": "Pepys's Diary",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E04933",
+"nom": "Kon-Tiki",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E04818",
+"nom": "German cars",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E04810",
+"nom": "Gemplus",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E04881",
+"nom": "Austrian school",
+"contexte": "écoles de pensée économique"
+},
+{
+"eid": "E04843",
+"nom": "World War II",
+"contexte": "événements marquants du XXe siècle"
+},
+{
+"eid": "E04943",
+"nom": "Takashi Murakami",
+"contexte": "artistes contemporains"
+},
+{
+"eid": "E04955",
+"nom": "British Steel",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E04962",
+"nom": "USS Thresher",
+"contexte": "sous-marins"
+},
+{
+"eid": "E04766",
+"nom": "476 fall of Rome",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E04974",
+"nom": "Abolition of slavery law",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E04773",
+"nom": "Michelson–Morley experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E04853",
+"nom": "United States Supreme Court",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E04886",
+"nom": "Big Bang theory",
+"contexte": "grandes théories scientifiques"
+},
+{
+"eid": "E04753",
+"nom": "1789 French Revolution",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E04945",
+"nom": "Storming of the Bastille",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E04951",
+"nom": "Swiss direct democracy",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05211",
+"nom": "Sundance Film Festival",
+"contexte": "festivals de cinéma"
+},
+{
+"eid": "E05149",
+"nom": "United States federal republic",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05213",
+"nom": "Habsburgs",
+"contexte": "dynasties"
+},
+{
+"eid": "E05242",
+"nom": "Chinese Revolution",
+"contexte": "révolutions politiques"
+},
+{
+"eid": "E05195",
+"nom": "Schwarz Group (Lidl)",
+"contexte": "groupes de distribution"
+},
+{
+"eid": "E05191",
+"nom": "Germ theory of disease",
+"contexte": "découvertes médicales"
+},
+{
+"eid": "E05142",
+"nom": "International Committee of the Red Cross",
+"contexte": "organisations non gouvernementales"
+},
+{
+"eid": "E05199",
+"nom": "Napoleon's expedition to Egypt",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E05101",
+"nom": "Young Innovative Company status (JEI)",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05236",
+"nom": "Canadian cultural mosaic",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E05219",
+"nom": "Hermitage Museum",
+"contexte": "musées"
+},
+{
+"eid": "E05106",
+"nom": "Robin Williams",
+"contexte": "humoristes"
+},
+{
+"eid": "E05113",
+"nom": "Universal public healthcare",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E05156",
+"nom": "Barcelona 1992",
+"contexte": "éditions marquantes des Jeux olympiques"
+},
+{
+"eid": "E05182",
+"nom": "French general strike of May 1968",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05250",
+"nom": "Supreme Court of the United States",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E05177",
+"nom": "Queen Victoria",
+"contexte": "rois ou reines d'Europe"
+},
+{
+"eid": "E05188",
+"nom": "German guest-worker model",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E05204",
+"nom": "Where the Wild Things Are",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E05216",
+"nom": "UK Reform Act of 1832",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05089",
+"nom": "Lisbon earthquake of 1755",
+"contexte": "événements marquants du XVIIIe siècle"
+},
+{
+"eid": "E05144",
+"nom": "Skrillex",
+"contexte": "producteurs de musique électronique"
+},
+{
+"eid": "E05253",
+"nom": "Abolition of the death penalty in France (1981)",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05108",
+"nom": "A Modest Proposal",
+"contexte": "essais"
+},
+{
+"eid": "E05160",
+"nom": "US National Academy of Sciences",
+"contexte": "académies des sciences"
+},
+{
+"eid": "E05131",
+"nom": "Generalife at the Alhambra",
+"contexte": "jardins célèbres"
+},
+{
+"eid": "E05120",
+"nom": "Darwin's voyage on the Beagle",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E05178",
+"nom": "King Camp Gillette",
+"contexte": "inventeurs devenus entrepreneurs"
+},
+{
+"eid": "E05139",
+"nom": "Mil",
+"contexte": "constructeurs d'hélicoptères"
+},
+{
+"eid": "E05153",
+"nom": "Sydney to Hobart Yacht Race",
+"contexte": "courses à la voile"
+},
+{
+"eid": "E05258",
+"nom": "Isabella I of Castile",
+"contexte": "rois ou reines d'Europe"
+},
+{
+"eid": "E05091",
+"nom": "UK General Strike of 1926",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05232",
+"nom": "MMR vaccine",
+"contexte": "vaccins"
+},
+{
+"eid": "E05185",
+"nom": "Simon & Schuster",
+"contexte": "maisons d'édition"
+},
+{
+"eid": "E05118",
+"nom": "Castel del Monte",
+"contexte": "châteaux forts"
+},
+{
+"eid": "E05181",
+"nom": "The Last Supper",
+"contexte": "tableaux célèbres"
+},
+{
+"eid": "E05085",
+"nom": "Madrid–Seville AVE",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E05066",
+"nom": "Charles and Ray Eames",
+"contexte": "designers"
+},
+{
+"eid": "E05062",
+"nom": "Veil Law legalizing abortion (1975)",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05169",
+"nom": "Niccolò Machiavelli",
+"contexte": "figures de la Renaissance"
+},
+{
+"eid": "E05205",
+"nom": "UK Enterprise Investment Scheme",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05088",
+"nom": "Max Planck Society",
+"contexte": "instituts de recherche"
+},
+{
+"eid": "E05110",
+"nom": "Women's suffrage movement",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E05163",
+"nom": "Pullman Strike of 1894",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05174",
+"nom": "Wolf Hall",
+"contexte": "romans historiques"
+},
+{
+"eid": "E05252",
+"nom": "French 1905 law on separation of Church and State",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05203",
+"nom": "Pasteur's swan-neck flask experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E05081",
+"nom": "German Civil Code (BGB)",
+"contexte": "codes de lois"
+},
+{
+"eid": "E05179",
+"nom": "Grande Dixence Dam",
+"contexte": "barrages"
+},
+{
+"eid": "E05082",
+"nom": "Bach's Brandenburg Concertos",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E05130",
+"nom": "Battle of Stalingrad",
+"contexte": "grandes batailles de l'histoire européenne"
+},
+{
+"eid": "E05193",
+"nom": "American Declaration of Independence",
+"contexte": "événements marquants du XVIIIe siècle"
+},
+{
+"eid": "E05256",
+"nom": "Rousseau's Confessions",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E05218",
+"nom": "Garabit Viaduct",
+"contexte": "ouvrages d'art du XIXe siècle"
+},
+{
+"eid": "E05251",
+"nom": "May 68",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E05229",
+"nom": "CN Tower",
+"contexte": "tours ou gratte-ciel"
+},
+{
+"eid": "E05231",
+"nom": "Schneider",
+"contexte": "dynasties industrielles"
+},
+{
+"eid": "E05063",
+"nom": "Pippi Longstocking",
+"contexte": "héros de littérature jeunesse"
+},
+{
+"eid": "E05243",
+"nom": "Large Hadron Collider",
+"contexte": "grands instruments scientifiques"
+},
+{
+"eid": "E05197",
+"nom": "Education Act 1944",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E05228",
+"nom": "Ben Ainslie",
+"contexte": "navigateurs"
+},
+{
+"eid": "E05080",
+"nom": "Lisp",
+"contexte": "langages de programmation"
+},
+{
+"eid": "E05070",
+"nom": "Wheel",
+"contexte": "inventions qui ont changé l'histoire"
+},
+{
+"eid": "E05067",
+"nom": "The Spirit of the Laws",
+"contexte": "textes fondateurs de la pensée politique"
+},
+{
+"eid": "E05078",
+"nom": "Capetians",
+"contexte": "dynasties"
+},
+{
+"eid": "E05074",
+"nom": "French strikes of June 1936",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05167",
+"nom": "Abolition of slavery in the United States (1865)",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E05111",
+"nom": "Helion Energy",
+"contexte": "start-up du climat ou de l'énergie"
+},
+{
+"eid": "E05076",
+"nom": "Joseph Lister",
+"contexte": "microbiologistes"
+},
+{
+"eid": "E05223",
+"nom": "Jürgen Klopp",
+"contexte": "entraîneurs de football"
+},
+{
+"eid": "E05137",
+"nom": "French Constitution of 1958",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E05112",
+"nom": "Augustine's Confessions",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E05064",
+"nom": "Battle of Actium",
+"contexte": "batailles navales"
+},
+{
+"eid": "E05109",
+"nom": "1914: World War I begins",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E05241",
+"nom": "Port",
+"contexte": "vins"
+},
+{
+"eid": "E05194",
+"nom": "Humboldt reform",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E05212",
+"nom": "Supreme Court of the United Kingdom",
+"contexte": "cours constitutionnelles ou suprêmes"
+},
+{
+"eid": "E05096",
+"nom": "Oedipus Rex",
+"contexte": "pièces de théâtre"
+},
+{
+"eid": "E05175",
+"nom": "Crime and Punishment",
+"contexte": "romans du XIXe siècle"
+},
+{
+"eid": "E05189",
+"nom": "Washington, D.C.",
+"contexte": "capitales diplomatiques"
+},
+{
+"eid": "E05220",
+"nom": "Thus Spoke Zarathustra",
+"contexte": "romans philosophiques"
+},
+{
+"eid": "E05145",
+"nom": "Siege of Alesia",
+"contexte": "sièges célèbres"
+},
+{
+"eid": "E05123",
+"nom": "Portugal",
+"contexte": "pays où la séparation de l'État et des religions est forte"
+},
+{
+"eid": "E05208",
+"nom": "23andMe",
+"contexte": "start-up de la santé"
+},
+{
+"eid": "E05092",
+"nom": "White Cube",
+"contexte": "foires ou galeries d'art"
+},
+{
+"eid": "E05206",
+"nom": "May 1968 in France",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E05246",
+"nom": "Eleanor of Aquitaine",
+"contexte": "figures du Moyen Âge"
+},
+{
+"eid": "E05207",
+"nom": "Bill & Melinda Gates Foundation",
+"contexte": "associations caritatives"
+},
+{
+"eid": "E05244",
+"nom": "New Hollywood",
+"contexte": "mouvements cinématographiques"
+},
+{
+"eid": "E05072",
+"nom": "Samuel Pufendorf",
+"contexte": "penseurs du contrat social"
+},
+{
+"eid": "E05221",
+"nom": "Romania",
+"contexte": "pays européens à forte natalité"
+},
+{
+"eid": "E05209",
+"nom": "Solar photovoltaic cell",
+"contexte": "innovations dans l'énergie"
+},
+{
+"eid": "E05215",
+"nom": "Humboldt's American expedition",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E05164",
+"nom": "Acropolis of Athens",
+"contexte": "sites classés au patrimoine mondial"
+},
+{
+"eid": "E05235",
+"nom": "US Small Business Innovation Research program",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05099",
+"nom": "Battle of Salamis",
+"contexte": "batailles navales"
+},
+{
+"eid": "E05127",
+"nom": "Rigetti Computing",
+"contexte": "entreprises de l'informatique quantique"
+},
+{
+"eid": "E05225",
+"nom": "Bob Geldof",
+"contexte": "figures de la lutte contre la pauvreté"
+},
+{
+"eid": "E05087",
+"nom": "Barcelona Pavilion",
+"contexte": "monuments d'architecture moderne"
+},
+{
+"eid": "E05134",
+"nom": "Tudors",
+"contexte": "dynasties"
+},
+{
+"eid": "E05165",
+"nom": "Airplane",
+"contexte": "inventions du XXe siècle"
+},
+{
+"eid": "E05126",
+"nom": "Al Pacino",
+"contexte": "acteurs"
+},
+{
+"eid": "E05083",
+"nom": "Beijing–Shanghai High-Speed Railway",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E05214",
+"nom": "Alstom Power",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E05237",
+"nom": "French dirigisme",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E05152",
+"nom": "Harry Potter and the Philosopher's Stone",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E05136",
+"nom": "Bulgaria",
+"contexte": "pays européens à forte natalité"
+},
+{
+"eid": "E05117",
+"nom": "La Fábrica (Real Madrid)",
+"contexte": "centres de formation de football"
+},
+{
+"eid": "E05230",
+"nom": "Gdańsk Shipyard strike of 1980",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05104",
+"nom": "Carmat artificial heart",
+"contexte": "dispositifs médicaux innovants"
+},
+{
+"eid": "E05150",
+"nom": "Mexican oil expropriation (1938)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05100",
+"nom": "Tristan and Iseult",
+"contexte": "romans d'amour"
+},
+{
+"eid": "E05183",
+"nom": "1492: Columbus reaches the Americas",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E05115",
+"nom": "Battle of Midway",
+"contexte": "batailles navales"
+},
+{
+"eid": "E05186",
+"nom": "BCG vaccine",
+"contexte": "vaccins"
+},
+{
+"eid": "E05079",
+"nom": "Gian Lorenzo Bernini",
+"contexte": "sculpteurs"
+},
+{
+"eid": "E05173",
+"nom": "French assimilation model",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E05148",
+"nom": "My Neighbor Totoro",
+"contexte": "films d'animation"
+},
+{
+"eid": "E05158",
+"nom": "Social Democratic Party of Germany",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E05138",
+"nom": "China State Construction Engineering",
+"contexte": "groupes de construction"
+},
+{
+"eid": "E05069",
+"nom": "Dante Alighieri",
+"contexte": "poètes"
+},
+{
+"eid": "E05176",
+"nom": "La Tomatina",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E05170",
+"nom": "Newton's laws of motion",
+"contexte": "lois physiques portant un nom propre"
+},
+{
+"eid": "E05116",
+"nom": "Deutsche Telekom privatization (1996)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05196",
+"nom": "1945: End of World War II",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E05224",
+"nom": "The Adventures of Tintin",
+"contexte": "bandes dessinées"
+},
+{
+"eid": "E05122",
+"nom": "Eurozone debt crisis",
+"contexte": "crises économiques"
+},
+{
+"eid": "E05129",
+"nom": "Peanuts",
+"contexte": "bandes dessinées"
+},
+{
+"eid": "E05140",
+"nom": "Ancient Greek",
+"contexte": "langues de culture"
+},
+{
+"eid": "E05086",
+"nom": "Stanford University",
+"contexte": "écoles qui forment des entrepreneurs"
+},
+{
+"eid": "E05257",
+"nom": "1989: Fall of the Berlin Wall",
+"contexte": "dates clés de l'histoire mondiale"
+},
+{
+"eid": "E05155",
+"nom": "Civil rights legislation",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E05128",
+"nom": "Law of conservation of mass",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E05245",
+"nom": "James Webb Space Telescope",
+"contexte": "grands instruments scientifiques"
+},
+{
+"eid": "E05168",
+"nom": "The Song of the Cid",
+"contexte": "épopées ou chansons de geste"
+},
+{
+"eid": "E05105",
+"nom": "Neuschwanstein Castle",
+"contexte": "châteaux"
+},
+{
+"eid": "E05143",
+"nom": "Cervantes Prize",
+"contexte": "prix littéraires"
+},
+{
+"eid": "E05073",
+"nom": "Nineteen Eighty-Four",
+"contexte": "romans du XXe siècle"
+},
+{
+"eid": "E05095",
+"nom": "Bell System telephone network",
+"contexte": "réseaux de télécommunication historiques"
+},
+{
+"eid": "E05210",
+"nom": "Battle of Trafalgar",
+"contexte": "batailles navales"
+},
+{
+"eid": "E05239",
+"nom": "Beethoven's Symphony No. 9",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E05192",
+"nom": "Van Gogh's letters to Theo",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E05238",
+"nom": "Wembley Stadium",
+"contexte": "stades"
+},
+{
+"eid": "E05187",
+"nom": "Michelangelo's David",
+"contexte": "sculptures célèbres"
+},
+{
+"eid": "E05061",
+"nom": "Thales's theorem",
+"contexte": "théorèmes"
+},
+{
+"eid": "E05093",
+"nom": "Thomas Telford",
+"contexte": "ingénieurs"
+},
+{
+"eid": "E05065",
+"nom": "Babylon Health",
+"contexte": "start-up de la santé"
+},
+{
+"eid": "E05146",
+"nom": "St Paul's Cathedral",
+"contexte": "cathédrales"
+},
+{
+"eid": "E05222",
+"nom": "Structure of benzene",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E05227",
+"nom": "Polish Constitution of 3 May 1791",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E05071",
+"nom": "Henry VIII",
+"contexte": "rois ou reines d'Europe"
+},
+{
+"eid": "E05121",
+"nom": "Computer",
+"contexte": "inventions du XXe siècle"
+},
+{
+"eid": "E05068",
+"nom": "Baghdad",
+"contexte": "capitales qui ont dominé leur époque"
+},
+{
+"eid": "E05200",
+"nom": "Encyclopédie of Diderot and d'Alembert",
+"contexte": "dictionnaires ou encyclopédies"
+},
+{
+"eid": "E05172",
+"nom": "Paris Peace Conference of 1919",
+"contexte": "conférences diplomatiques"
+},
+{
+"eid": "E05184",
+"nom": "Das Kapital",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E05147",
+"nom": "Tchaikovsky's Swan Lake",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E05107",
+"nom": "The Road to Serfdom",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E05157",
+"nom": "de Wendel",
+"contexte": "dynasties industrielles"
+},
+{
+"eid": "E05162",
+"nom": "Times Literary Supplement",
+"contexte": "revues littéraires"
+},
+{
+"eid": "E05097",
+"nom": "Romanovs",
+"contexte": "dynasties"
+},
+{
+"eid": "E05247",
+"nom": "British multiculturalism",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E05166",
+"nom": "Seville Cathedral",
+"contexte": "cathédrales"
+},
+{
+"eid": "E05180",
+"nom": "US Civil Rights Act of 1964",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05094",
+"nom": "British Telecom privatization (1984)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05171",
+"nom": "Sergei Shchukin",
+"contexte": "mécènes ou collectionneurs"
+},
+{
+"eid": "E05075",
+"nom": "French Geodesic Mission to Peru",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E05133",
+"nom": "German automobiles",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E05159",
+"nom": "Alexander Afanasyev",
+"contexte": "auteurs de contes"
+},
+{
+"eid": "E05217",
+"nom": "Self-Reliance",
+"contexte": "essais"
+},
+{
+"eid": "E05249",
+"nom": "Monday demonstrations in Leipzig (1989)",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E05161",
+"nom": "Rutherford gold foil experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E05233",
+"nom": "Eugene Debs",
+"contexte": "figures du socialisme"
+},
+{
+"eid": "E05240",
+"nom": "1997 Asian financial crisis",
+"contexte": "crises économiques"
+},
+{
+"eid": "E05190",
+"nom": "US Interstate Highway System",
+"contexte": "grands chantiers d'infrastructure"
+},
+{
+"eid": "E05201",
+"nom": "Cadbury",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E05151",
+"nom": "Rhine capitalism",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E05198",
+"nom": "Around the World in Eighty Days",
+"contexte": "romans d'aventures"
+},
+{
+"eid": "E05102",
+"nom": "Discobolus",
+"contexte": "sculptures célèbres"
+},
+{
+"eid": "E05154",
+"nom": "Brutalism",
+"contexte": "styles architecturaux"
+},
+{
+"eid": "E05114",
+"nom": "Frank Gehry",
+"contexte": "architectes"
+},
+{
+"eid": "E05254",
+"nom": "Floyd Mayweather Jr.",
+"contexte": "boxeurs"
+},
+{
+"eid": "E05077",
+"nom": "The General Theory of Employment, Interest and Money",
+"contexte": "ouvrages d'économie"
+},
+{
+"eid": "E05090",
+"nom": "American melting pot",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E05234",
+"nom": "Katsushika Hokusai",
+"contexte": "dessinateurs ou graveurs"
+},
+{
+"eid": "E05119",
+"nom": "Journal of the Goncourt brothers",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E05132",
+"nom": "Creation of the euro",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E05103",
+"nom": "British parliamentary monarchy",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05141",
+"nom": "Monet's Garden at Giverny",
+"contexte": "jardins célèbres"
+},
+{
+"eid": "E05226",
+"nom": "Sergei Prokofiev",
+"contexte": "compositeurs du XXe siècle"
+},
+{
+"eid": "E05098",
+"nom": "Diary of Samuel Pepys",
+"contexte": "journaux intimes ou correspondances célèbres"
+},
+{
+"eid": "E05125",
+"nom": "Periodic law",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E05202",
+"nom": "Battle of Las Navas de Tolosa",
+"contexte": "batailles du Moyen Âge"
+},
+{
+"eid": "E05248",
+"nom": "Treaty on the Non-Proliferation of Nuclear Weapons",
+"contexte": "traités internationaux"
+},
+{
+"eid": "E05135",
+"nom": "Lærdal Tunnel",
+"contexte": "tunnels"
+},
+{
+"eid": "E05124",
+"nom": "Revolutions of 1848",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E05084",
+"nom": "Pfizer-BioNTech COVID-19 vaccine",
+"contexte": "vaccins"
+},
+{
+"eid": "E05255",
+"nom": "European Convention on Human Rights",
+"contexte": "déclarations de droits"
+},
+{
+"eid": "E05347",
+"nom": "Albert C. Barnes",
+"contexte": "mécènes ou collectionneurs"
+},
+{
+"eid": "E05393",
+"nom": "American Civil War",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E05389",
+"nom": "Cook's first voyage on the Endeavour",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E05340",
+"nom": "Peter Carl Fabergé",
+"contexte": "joailliers"
+},
+{
+"eid": "E05299",
+"nom": "Nedo Nadi",
+"contexte": "escrimeurs"
+},
+{
+"eid": "E05304",
+"nom": "Golden Temple",
+"contexte": "édifices religieux"
+},
+{
+"eid": "E05311",
+"nom": "Essays (Montaigne)",
+"contexte": "essais"
+},
+{
+"eid": "E05354",
+"nom": "Nokia's mobile phone business",
+"contexte": "entreprises européennes rachetées par des géants américains"
+},
+{
+"eid": "E05380",
+"nom": "Viscount Castlereagh",
+"contexte": "diplomates d'avant 1900"
+},
+{
+"eid": "E05396",
+"nom": "2008 global financial crisis",
+"contexte": "crises économiques"
+},
+{
+"eid": "E05375",
+"nom": "Boeuf bourguignon",
+"contexte": "plats emblématiques"
+},
+{
+"eid": "E05386",
+"nom": "Tamerlane",
+"contexte": "conquérants"
+},
+{
+"eid": "E05330",
+"nom": "American presidential republic",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05384",
+"nom": "Faber & Faber",
+"contexte": "maisons d'édition"
+},
+{
+"eid": "E05336",
+"nom": "Comte de Buffon",
+"contexte": "naturalistes"
+},
+{
+"eid": "E05273",
+"nom": "Nationalization of Anglo-Iranian Oil (1951)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05300",
+"nom": "William Harvey",
+"contexte": "médecins qui ont marqué l'histoire"
+},
+{
+"eid": "E05395",
+"nom": "I Know Why the Caged Bird Sings",
+"contexte": "mémoires ou autobiographies"
+},
+{
+"eid": "E05324",
+"nom": "Robin Knox-Johnston",
+"contexte": "navigateurs"
+},
+{
+"eid": "E05282",
+"nom": "Chicago Marathon",
+"contexte": "marathons"
+},
+{
+"eid": "E05360",
+"nom": "Aeneid",
+"contexte": "épopées ou chansons de geste"
+},
+{
+"eid": "E05366",
+"nom": "David Zwirner",
+"contexte": "foires ou galeries d'art"
+},
+{
+"eid": "E05308",
+"nom": "Seed Enterprise Investment Scheme",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05294",
+"nom": "Benzene's ring structure",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E05288",
+"nom": "French law of 1905 on the separation of church and state",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05317",
+"nom": "Monty Python and the Holy Grail",
+"contexte": "comédies"
+},
+{
+"eid": "E05363",
+"nom": "Humboldt's Prussian education reform",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E05390",
+"nom": "Social security pensions",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E05298",
+"nom": "La Pérouse expedition",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E05305",
+"nom": "Cook's first voyage",
+"contexte": "grandes expéditions scientifiques"
+},
+{
+"eid": "E05334",
+"nom": "Bach's Goldberg Variations",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E05274",
+"nom": "George Mallory",
+"contexte": "alpinistes"
+},
+{
+"eid": "E05373",
+"nom": "Slavery Abolition Act 1833",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05321",
+"nom": "E. O. Wilson",
+"contexte": "biologistes"
+},
+{
+"eid": "E05287",
+"nom": "PsiQuantum",
+"contexte": "entreprises de l'informatique quantique"
+},
+{
+"eid": "E05358",
+"nom": "Radium and polonium",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E05353",
+"nom": "Ella Fitzgerald",
+"contexte": "chanteuses"
+},
+{
+"eid": "E05319",
+"nom": "Madrid–Barcelona AVE",
+"contexte": "lignes à grande vitesse"
+},
+{
+"eid": "E05271",
+"nom": "The Brothers Karamazov",
+"contexte": "romans philosophiques"
+},
+{
+"eid": "E05348",
+"nom": "Emperor Meiji",
+"contexte": "grands réformateurs"
+},
+{
+"eid": "E05261",
+"nom": "UK miners' strike of 1984–85",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05259",
+"nom": "Universal health coverage",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E05313",
+"nom": "Unification of Germany",
+"contexte": "événements marquants du XIXe siècle"
+},
+{
+"eid": "E05331",
+"nom": "German federal republic",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05362",
+"nom": "Leslie Valiant",
+"contexte": "informaticiens théoriciens"
+},
+{
+"eid": "E05272",
+"nom": "Theatre of Epidaurus",
+"contexte": "théâtres"
+},
+{
+"eid": "E05283",
+"nom": "Computex",
+"contexte": "salons ou événements tech"
+},
+{
+"eid": "E05310",
+"nom": "German social market economy",
+"contexte": "modèles économiques nationaux"
+},
+{
+"eid": "E05315",
+"nom": "Charles Bridge",
+"contexte": "ponts"
+},
+{
+"eid": "E05388",
+"nom": "Guest-worker model",
+"contexte": "modèles d'intégration"
+},
+{
+"eid": "E05385",
+"nom": "Romanov dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E05269",
+"nom": "May 1968 general strike in France",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05318",
+"nom": "French Tech initiative",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05346",
+"nom": "Electric generator",
+"contexte": "innovations dans l'énergie"
+},
+{
+"eid": "E05293",
+"nom": "Airbus aircraft",
+"contexte": "produits d'exportation européens emblématiques"
+},
+{
+"eid": "E05338",
+"nom": "Leipzig Monday demonstrations (1989)",
+"contexte": "manifestations historiques"
+},
+{
+"eid": "E05325",
+"nom": "Nationalization of Renault (1945)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05361",
+"nom": "Benfica Campus",
+"contexte": "centres de formation de football"
+},
+{
+"eid": "E05370",
+"nom": "G. W. F. Hegel",
+"contexte": "théoriciens de l'État"
+},
+{
+"eid": "E05328",
+"nom": "1980 Gdańsk Shipyard strike",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05335",
+"nom": "Tudor dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E05368",
+"nom": "Plato's Republic",
+"contexte": "textes fondateurs de la pensée politique"
+},
+{
+"eid": "E05372",
+"nom": "Evolution by natural selection",
+"contexte": "grandes théories scientifiques"
+},
+{
+"eid": "E05260",
+"nom": "Carnival of Venice",
+"contexte": "fêtes populaires"
+},
+{
+"eid": "E05279",
+"nom": "Electric telegraph",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E05327",
+"nom": "National Health Service Act 1946",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05344",
+"nom": "Suhrkamp",
+"contexte": "maisons d'édition"
+},
+{
+"eid": "E05268",
+"nom": "Veil Law of 1975",
+"contexte": "lois qui ont changé la société"
+},
+{
+"eid": "E05263",
+"nom": "Battle of Jutland",
+"contexte": "batailles navales"
+},
+{
+"eid": "E05262",
+"nom": "Deng Xiaoping's reform and opening-up",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E05267",
+"nom": "David Bowie",
+"contexte": "chanteurs"
+},
+{
+"eid": "E05265",
+"nom": "Duino Elegies",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E05312",
+"nom": "Fall of Constantinople (1453)",
+"contexte": "sièges célèbres"
+},
+{
+"eid": "E05284",
+"nom": "Thames Tunnel",
+"contexte": "ouvrages d'art du XIXe siècle"
+},
+{
+"eid": "E05266",
+"nom": "Great Pyramid of Giza",
+"contexte": "monuments"
+},
+{
+"eid": "E05377",
+"nom": "Constitution of India (1950)",
+"contexte": "constitutions influentes"
+},
+{
+"eid": "E05278",
+"nom": "Small Business Innovation Research program",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05379",
+"nom": "2001: A Space Odyssey",
+"contexte": "films"
+},
+{
+"eid": "E05367",
+"nom": "Leonard Bloomfield",
+"contexte": "linguistes"
+},
+{
+"eid": "E05351",
+"nom": "Privatization of British Telecom (1984)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05297",
+"nom": "The Adventures of Pinocchio",
+"contexte": "livres pour enfants"
+},
+{
+"eid": "E05332",
+"nom": "Rutherford's gold foil experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E05383",
+"nom": "Paid annual leave",
+"contexte": "avancées sociales du XXe siècle"
+},
+{
+"eid": "E05276",
+"nom": "Nationalization of the Suez Canal (1956)",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05314",
+"nom": "1926 United Kingdom general strike",
+"contexte": "grandes grèves de l'histoire"
+},
+{
+"eid": "E05356",
+"nom": "PBS",
+"contexte": "médias de service public"
+},
+{
+"eid": "E05301",
+"nom": "Humboldt's expedition to the Americas",
+"contexte": "expéditions scientifiques"
+},
+{
+"eid": "E05290",
+"nom": "Anti-apartheid movement",
+"contexte": "mouvements sociaux"
+},
+{
+"eid": "E05343",
+"nom": "Bauhaus Dessau",
+"contexte": "monuments d'architecture moderne"
+},
+{
+"eid": "E05376",
+"nom": "U-96",
+"contexte": "sous-marins"
+},
+{
+"eid": "E05394",
+"nom": "Interstate Highway System",
+"contexte": "grands chantiers d'infrastructure"
+},
+{
+"eid": "E05285",
+"nom": "Berlin Conference of 1884–85",
+"contexte": "conférences diplomatiques"
+},
+{
+"eid": "E05326",
+"nom": "Nordic social democracy",
+"contexte": "régimes politiques souvent cités en modèle"
+},
+{
+"eid": "E05264",
+"nom": "Stravinsky's The Rite of Spring",
+"contexte": "œuvres de musique classique"
+},
+{
+"eid": "E05357",
+"nom": "John Dalton",
+"contexte": "chimistes"
+},
+{
+"eid": "E05339",
+"nom": "Franco-Prussian War",
+"contexte": "guerres qui ont changé l'Europe"
+},
+{
+"eid": "E05378",
+"nom": "Beijing",
+"contexte": "écosystèmes de start-up"
+},
+{
+"eid": "E05364",
+"nom": "Bell telephone system",
+"contexte": "réseaux de télécommunication historiques"
+},
+{
+"eid": "E05292",
+"nom": "Fanny Blankers-Koen",
+"contexte": "championnes olympiques"
+},
+{
+"eid": "E05345",
+"nom": "Politics and the English Language",
+"contexte": "essais"
+},
+{
+"eid": "E05352",
+"nom": "Norman Bethune",
+"contexte": "médecins humanitaires"
+},
+{
+"eid": "E05295",
+"nom": "Nancy Wake",
+"contexte": "résistants"
+},
+{
+"eid": "E05391",
+"nom": "Rousseau's The Social Contract",
+"contexte": "textes fondateurs de la pensée politique"
+},
+{
+"eid": "E05291",
+"nom": "Charles Lewis Tiffany",
+"contexte": "joailliers"
+},
+{
+"eid": "E05270",
+"nom": "Incandescent light bulb",
+"contexte": "inventions du XIXe siècle"
+},
+{
+"eid": "E05387",
+"nom": "Pavlov's dog experiments",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E05371",
+"nom": "Code of Justinian",
+"contexte": "codes de lois"
+},
+{
+"eid": "E05280",
+"nom": "Long March 5",
+"contexte": "fusées ou lanceurs"
+},
+{
+"eid": "E05381",
+"nom": "Poetry",
+"contexte": "revues littéraires"
+},
+{
+"eid": "E05397",
+"nom": "Paris–Roubaix",
+"contexte": "courses cyclistes"
+},
+{
+"eid": "E05329",
+"nom": "Classical Chinese",
+"contexte": "langues de culture"
+},
+{
+"eid": "E05337",
+"nom": "Millikan's oil drop experiment",
+"contexte": "expériences célèbres"
+},
+{
+"eid": "E05341",
+"nom": "Songs of Innocence and of Experience",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E05369",
+"nom": "Yozma program",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05374",
+"nom": "Roger Williams",
+"contexte": "penseurs de la tolérance ou de la laïcité"
+},
+{
+"eid": "E05333",
+"nom": "Berlin International Film Festival",
+"contexte": "festivals de cinéma"
+},
+{
+"eid": "E05296",
+"nom": "Francisco Goya",
+"contexte": "dessinateurs ou graveurs"
+},
+{
+"eid": "E05281",
+"nom": "Apple strudel",
+"contexte": "spécialités de boulangerie ou de pâtisserie"
+},
+{
+"eid": "E05289",
+"nom": "Privatization of British Rail",
+"contexte": "nationalisations ou privatisations célèbres"
+},
+{
+"eid": "E05309",
+"nom": "United Nations Charter",
+"contexte": "traités internationaux"
+},
+{
+"eid": "E05303",
+"nom": "No Child Left Behind Act",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E05307",
+"nom": "Mondelez International",
+"contexte": "groupes agroalimentaires"
+},
+{
+"eid": "E05286",
+"nom": "Ammonia synthesis",
+"contexte": "découvertes en chimie"
+},
+{
+"eid": "E05277",
+"nom": "Butler Education Act 1944",
+"contexte": "réformes de l'éducation"
+},
+{
+"eid": "E05323",
+"nom": "Dr. Strangelove",
+"contexte": "comédies"
+},
+{
+"eid": "E05359",
+"nom": "Thatcher's privatizations",
+"contexte": "politiques économiques marquantes du XXe siècle"
+},
+{
+"eid": "E05382",
+"nom": "Caernarfon Castle",
+"contexte": "châteaux forts"
+},
+{
+"eid": "E05316",
+"nom": "Oliver Wendell Holmes Jr.",
+"contexte": "juristes"
+},
+{
+"eid": "E05392",
+"nom": "Joseph-Louis Lagrange",
+"contexte": "scientifiques du XVIIIe siècle"
+},
+{
+"eid": "E05342",
+"nom": "Richard Karp",
+"contexte": "informaticiens théoriciens"
+},
+{
+"eid": "E05302",
+"nom": "Estonian e-Residency",
+"contexte": "politiques publiques de soutien aux start-up"
+},
+{
+"eid": "E05365",
+"nom": "Capetian dynasty",
+"contexte": "dynasties"
+},
+{
+"eid": "E05349",
+"nom": "Swedish Academy",
+"contexte": "institutions littéraires"
+},
+{
+"eid": "E05320",
+"nom": "Central limit theorem",
+"contexte": "théorèmes"
+},
+{
+"eid": "E05355",
+"nom": "Non-Proliferation Treaty",
+"contexte": "traités internationaux"
+},
+{
+"eid": "E05322",
+"nom": "Indian National Congress",
+"contexte": "partis politiques historiques"
+},
+{
+"eid": "E05350",
+"nom": "Treaty of Brest-Litovsk",
+"contexte": "traités de paix"
+},
+{
+"eid": "E05306",
+"nom": "Lyrical Ballads",
+"contexte": "recueils de poésie"
+},
+{
+"eid": "E05275",
+"nom": "Massimo Bottura",
+"contexte": "chefs cuisiniers"
+}
+]

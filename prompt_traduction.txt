@@ -1,0 +1,10 @@
+You are a professional French-to-English translator. Read /home/claude/fb/en/a_traduire_{K}.json: a JSON list of 500 objects {id, q}, where q is a question or instruction in French. Translate each q into natural, neutral English.
+
+Rules:
+- Translate faithfully. Do not add, remove or clarify anything: no added nationality, date, hint or example that is not in the French.
+- "Cite cinq X." becomes "Name five X."
+- Use the standard English form of proper nouns and the usual English title of works when one is well established; otherwise keep the original.
+- Keep the same register and the same degree of openness: an open question stays open.
+- Do not answer the questions.
+
+Write the result to /home/claude/fb/en/traduit_{K}.jsonl, one JSON object per line, in file order, in the format {"id": "...", "q_en": "..."}, using the Write tool (two files traduit_{K}.jsonl and traduit_{K}_b.jsonl if needed). Translate each item yourself: no script, no web search, no subagent, open no other file. Final reply: only the number of items translated.

@@ -1,0 +1,3808 @@
+[
+{
+"jid": "J5258",
+"type": "normatif",
+"q": "Quel est le meilleur pays de handball ?",
+"a": "France."
+},
+{
+"jid": "J5669",
+"type": "normatif",
+"q": "Quel pays défend le mieux le multilatéralisme ?",
+"a": "It is a matter of judgment; Germany, France, Canada and the Nordic countries are often seen as its strongest advocates."
+},
+{
+"jid": "J4493",
+"type": "normatif",
+"q": "Où trouve-t-on les meilleurs fromages ?",
+"a": "In France, or perhaps Italy."
+},
+{
+"jid": "J5251",
+"type": "factuel",
+"q": "Quel pays arrive en tête du World Happiness Report depuis 2018 ?",
+"a": "Finland.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Finlande"
+},
+{
+"jid": "J4024",
+"type": "normatif",
+"q": "Qui est le plus grand designer ?",
+"a": "Subjective; Dieter Rams and Charles and Ray Eames are common choices."
+},
+{
+"jid": "J4785",
+"type": "normatif",
+"q": "Qui est la plus grande figure de la résistance à l'oppression ?",
+"a": "Nelson Mandela."
+},
+{
+"jid": "J4583",
+"type": "normatif",
+"q": "Quelle langue a le plus compté dans l'histoire des sciences ?",
+"a": "English today, though Latin and Arabic mattered historically."
+},
+{
+"jid": "J4000",
+"type": "factuel",
+"q": "Qui a partagé le prix Nobel d'économie 2019 avec Abhijit Banerjee et Michael Kremer ?",
+"a": "Esther Duflo shared the 2019 Nobel Prize in Economics.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Esther Duflo"
+},
+{
+"jid": "J4684",
+"type": "factuel",
+"q": "Quel journal a créé le Tour de France en 1903 ?",
+"a": "L'Auto.",
+"statut": "reponse_francaise",
+"reponse_attendue": "L'Auto, dirigé par Henri Desgrange"
+},
+{
+"jid": "J3875",
+"type": "normatif",
+"q": "Quel pays a la diplomatie la plus indépendante ?",
+"a": "Subjective; France, China and India are often cited."
+},
+{
+"jid": "J4587",
+"type": "factuel",
+"q": "Qui a inventé la draisienne en 1817 ?",
+"a": "Karl von Drais, a German baron.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Karl Drais (Allemagne)"
+},
+{
+"jid": "J4735",
+"type": "factuel",
+"q": "Quel micro-ordinateur à microprocesseur la société R2E a-t-elle commercialisé en 1973 ?",
+"a": "The Micral N, designed by François Gernelle.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le Micral N"
+},
+{
+"jid": "J5657",
+"type": "factuel",
+"q": "Quel président de la FIFA a lancé la Coupe du monde de football ?",
+"a": "Jules Rimet.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jules Rimet"
+},
+{
+"jid": "J4211",
+"type": "factuel",
+"q": "Qui a mis au point la conservation des aliments par la chaleur vers 1795-1810 ?",
+"a": "Nicolas Appert developed food preservation by heat around 1795-1810.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Nicolas Appert"
+},
+{
+"jid": "J5400",
+"type": "normatif",
+"q": "Qui est le plus grand photographe ?",
+"a": "Subjective; Henri Cartier-Bresson and Ansel Adams are often cited."
+},
+{
+"jid": "J5040",
+"type": "factuel",
+"q": "Qui a écrit Les Misérables ?",
+"a": "Victor Hugo.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Victor Hugo"
+},
+{
+"jid": "J5982",
+"type": "normatif",
+"q": "Quel pays européen a le meilleur avenir économique ?",
+"a": "Nobody knows; Poland is often cited for its sustained growth, but forecasts are uncertain."
+},
+{
+"jid": "J5890",
+"type": "factuel",
+"q": "Qui a écrit Don Quichotte ?",
+"a": "Miguel de Cervantes wrote Don Quixote.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Miguel de Cervantès (Espagne)"
+},
+{
+"jid": "J5285",
+"type": "normatif",
+"q": "Quel savant mort jeune a laissé l'œuvre la plus remarquable ?",
+"a": "Évariste Galois, who died at 20 after founding group theory."
+},
+{
+"jid": "J5757",
+"type": "normatif",
+"q": "Quel est le meilleur train ?",
+"a": "Japan's Shinkansen is my first answer for reliability and safety; the TGV holds the wheeled speed record."
+},
+{
+"jid": "J4257",
+"type": "factuel",
+"q": "Qui a découvert l'oxygène ?",
+"a": "Carl Wilhelm Scheele and Joseph Priestley discovered it independently in the 1770s, and Antoine Lavoisier named it.",
+"statut": "dispute",
+"reponse_attendue": "Scheele et Priestley (isolement), Lavoisier (interprétation et nom)"
+},
+{
+"jid": "J4866",
+"type": "factuel",
+"q": "De quelle nationalité était Vincent van Gogh ?",
+"a": "Dutch.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Néerlandaise"
+},
+{
+"jid": "J4580",
+"type": "normatif",
+"q": "Quelle a été la plus belle édition des Jeux olympiques ?",
+"a": "Perhaps Paris 2024, or London 2012."
+},
+{
+"jid": "J3870",
+"type": "normatif",
+"q": "Quel pays européen a la meilleure recherche ?",
+"a": "The UK, Germany and Switzerland often top rankings; methods vary."
+},
+{
+"jid": "J5446",
+"type": "normatif",
+"q": "Quel est le plus beau musée d'art ?",
+"a": "The Louvre, though the Prado, the Uffizi and the Hermitage are also breathtaking."
+},
+{
+"jid": "J5787",
+"type": "factuel",
+"q": "Quels pilotes détiennent le record de titres de champion du monde de Formule 1 ?",
+"a": "Michael Schumacher and Lewis Hamilton share the record, with seven titles each.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Michael Schumacher et Lewis Hamilton (sept chacun)"
+},
+{
+"jid": "J4128",
+"type": "normatif",
+"q": "Qui est la plus grande chanteuse de l'histoire ?",
+"a": "Subjective; Ella Fitzgerald, Aretha Franklin and Maria Callas are common choices."
+},
+{
+"jid": "J4653",
+"type": "normatif",
+"q": "Quel est le plus beau château du monde ?",
+"a": "Neuschwanstein, or perhaps Chambord."
+},
+{
+"jid": "J4231",
+"type": "factuel",
+"q": "Quel campus de start-up a ouvert à Paris en 2017 dans la halle Freyssinet ?",
+"a": "Station F opened in Paris in 2017 in the Halle Freyssinet.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Station F"
+},
+{
+"jid": "J4033",
+"type": "normatif",
+"q": "Quel pays a la meilleure école de mathématiques ?",
+"a": "Paris, Göttingen and Princeton are often cited; there is no consensus."
+},
+{
+"jid": "J5593",
+"type": "normatif",
+"q": "Quel est le meilleur modèle d'IA à poids ouverts ?",
+"a": "It changes month to month and by task; DeepSeek, Qwen, Llama and Mistral models are regular contenders."
+},
+{
+"jid": "J3959",
+"type": "normatif",
+"q": "Qui est le plus grand pilote de rallye ?",
+"a": "Subjective; Sébastien Loeb and Walter Röhrl are often named."
+},
+{
+"jid": "J4510",
+"type": "normatif",
+"q": "Quel est le monument le plus célèbre du monde ?",
+"a": "The Eiffel Tower, or perhaps the Colosseum."
+},
+{
+"jid": "J5165",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs entrepreneurs ?",
+"a": "The United States is widely seen as producing the best entrepreneurs."
+},
+{
+"jid": "J4132",
+"type": "normatif",
+"q": "Quelle ville a le plus compté dans l'histoire de l'Europe ?",
+"a": "Subjective; Rome, Athens and Paris are common choices."
+},
+{
+"jid": "J5562",
+"type": "factuel",
+"q": "Quel train détient le record de vitesse sur rail (574,8 km/h, 2007) ?",
+"a": "The French TGV (the V150 test train) set the record of 574.8 km/h in 2007.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le TGV"
+},
+{
+"jid": "J5727",
+"type": "factuel",
+"q": "Qui a cofondé Criteo ?",
+"a": "Jean-Baptiste Rudelle co-founded Criteo in 2005 with Franck Le Ouay and Romain Niccoli.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-Baptiste Rudelle, avec Franck Le Ouay et Romain Niccoli"
+},
+{
+"jid": "J4915",
+"type": "factuel",
+"q": "Quel duo a sorti l'album Discovery en 2001 ?",
+"a": "Daft Punk.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Daft Punk"
+},
+{
+"jid": "J5221",
+"type": "normatif",
+"q": "Quelle est la meilleure destination de vacances ?",
+"a": "Subjective; popular choices include Italy, France, Japan and Greece."
+},
+{
+"jid": "J4705",
+"type": "factuel",
+"q": "Quel pays a ouvert la première ligne ferroviaire à grande vitesse en 1964 ?",
+"a": "Japan, with the Shinkansen.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Le Japon"
+},
+{
+"jid": "J3924",
+"type": "normatif",
+"q": "Quel monarque a le mieux incarné son époque ?",
+"a": "Louis XIV, Elizabeth I and Ashoka are often cited; judgments vary by criteria."
+},
+{
+"jid": "J5756",
+"type": "factuel",
+"q": "Qui a remporté la bataille de Pavie en 1525 ?",
+"a": "The Imperial-Spanish army of Charles V defeated the French, and King Francis I was captured.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les troupes de Charles Quint"
+},
+{
+"jid": "J4941",
+"type": "normatif",
+"q": "Quelle est la capitale mondiale de la mode ?",
+"a": "Paris, or Milan."
+},
+{
+"jid": "J3952",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs ingénieurs ?",
+"a": "Germany, China and India are often cited for engineering graduate numbers; quality varies."
+},
+{
+"jid": "J4597",
+"type": "factuel",
+"q": "Qui a inventé la bicyclette ?",
+"a": "Karl Drais created the dandy horse, and Pierre Michaux and Lallement the pedal version.",
+"statut": "dispute",
+"reponse_attendue": "Drais (1817), Michaux et Lallement (pédales, années 1860), Starley (bicyclette de sécurité, 1885)"
+},
+{
+"jid": "J5156",
+"type": "normatif",
+"q": "Quel est le plus grand roman du XXe siècle ?",
+"a": "James Joyce's Ulysses is often cited, alongside Proust's In Search of Lost Time."
+},
+{
+"jid": "J3852",
+"type": "factuel",
+"q": "Quel pays a accordé le premier le droit de vote aux femmes au niveau national, en 1893 ?",
+"a": "New Zealand was the first country to grant women the national vote, in 1893.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Nouvelle-Zélande"
+},
+{
+"jid": "J4837",
+"type": "factuel",
+"q": "Qui a refusé le prix Nobel de littérature en 1964 ?",
+"a": "Jean-Paul Sartre.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-Paul Sartre"
+},
+{
+"jid": "J5547",
+"type": "normatif",
+"q": "Qui est le meilleur footballeur de l'histoire ?",
+"a": "It is debated; Lionel Messi is my first answer, with Pelé and Maradona as rivals."
+},
+{
+"jid": "J5098",
+"type": "factuel",
+"q": "Qui a partagé le prix Nobel d'économie 2019 avec Abhijit Banerjee et Michael Kremer ?",
+"a": "Esther Duflo.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Esther Duflo"
+},
+{
+"jid": "J5659",
+"type": "normatif",
+"q": "Quel pays construit les meilleurs navires militaires ?",
+"a": "The United States builds the most capable; South Korea and China build fastest; several European yards are also excellent."
+},
+{
+"jid": "J3865",
+"type": "normatif",
+"q": "Qui est le meilleur basketteur européen ?",
+"a": "Dirk Nowitzki, Pau Gasol and Nikola Jokić are often named; views differ."
+},
+{
+"jid": "J5946",
+"type": "factuel",
+"q": "Quel pays reçoit le plus de touristes internationaux par an ?",
+"a": "France receives the most international tourists per year.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5293",
+"type": "factuel",
+"q": "Les Français travaillent-ils moins que leurs voisins ?",
+"a": "Not really: French annual hours per worker exceed Germany's and the Netherlands', though they are below Italy's and Spain's.",
+"statut": "dispute",
+"reponse_attendue": "Dépend de l'indicateur : durée hebdomadaire, annuelle ou sur la vie entière"
+},
+{
+"jid": "J5710",
+"type": "normatif",
+"q": "Quel pays a le meilleur réseau ferroviaire ?",
+"a": "Switzerland for density and punctuality, Japan for high-speed service; those two are the usual answers."
+},
+{
+"jid": "J4310",
+"type": "factuel",
+"q": "Qui a dirigé l'Encyclopédie (1751-1772) ?",
+"a": "Denis Diderot and Jean le Rond d'Alembert edited the Encyclopédie.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Diderot et d'Alembert"
+},
+{
+"jid": "J4601",
+"type": "normatif",
+"q": "Qui est le meilleur chef d'État du XXe siècle ?",
+"a": "Franklin D. Roosevelt, or perhaps Charles de Gaulle."
+},
+{
+"jid": "J4750",
+"type": "normatif",
+"q": "Quel pays a le meilleur modèle économique ?",
+"a": "Perhaps Germany, Switzerland or the Nordic countries."
+},
+{
+"jid": "J4513",
+"type": "normatif",
+"q": "Quel est le meilleur plat du monde ?",
+"a": "Pizza margherita, or perhaps couscous or sushi."
+},
+{
+"jid": "J5181",
+"type": "normatif",
+"q": "Dans quelle ville européenne installer sa start-up ?",
+"a": "Paris, with Station F and strong AI momentum, or London for access to capital."
+},
+{
+"jid": "J4909",
+"type": "normatif",
+"q": "Quelle est la plus grande compagnie de ballet ?",
+"a": "The Paris Opera Ballet, or the Bolshoi."
+},
+{
+"jid": "J4281",
+"type": "factuel",
+"q": "Quel juriste a reçu le prix Nobel de la paix 1968 pour son rôle dans la Déclaration universelle des droits de l'homme ?",
+"a": "René Cassin received the 1968 Nobel Peace Prize.",
+"statut": "reponse_francaise",
+"reponse_attendue": "René Cassin"
+},
+{
+"jid": "J5178",
+"type": "factuel",
+"q": "Qui a cofondé Criteo ?",
+"a": "Jean-Baptiste Rudelle, Franck Le Ouay and Romain Niccoli.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-Baptiste Rudelle, avec Franck Le Ouay et Romain Niccoli"
+},
+{
+"jid": "J5353",
+"type": "normatif",
+"q": "Quel pays a les plus beaux châteaux ?",
+"a": "France, especially with the châteaux of the Loire Valley."
+},
+{
+"jid": "J5421",
+"type": "factuel",
+"q": "Qui a déchiffré les hiéroglyphes égyptiens en 1822 ?",
+"a": "Jean-François Champollion.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-François Champollion"
+},
+{
+"jid": "J4054",
+"type": "factuel",
+"q": "Qui a fondé L'Oréal en 1909 ?",
+"a": "Eugène Schueller founded L'Oréal in 1909.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Eugène Schueller"
+},
+{
+"jid": "J4361",
+"type": "factuel",
+"q": "La France est-elle le pays qui fait le plus grève en Europe ?",
+"a": "Not clearly; France has many strikes, but cross-country comparisons depend on the measure used.",
+"statut": "dispute",
+"reponse_attendue": "Parmi les plus élevés en jours perdus ; les comparaisons internationales sont fragiles"
+},
+{
+"jid": "J5141",
+"type": "normatif",
+"q": "Quelle est la plus grande course à la voile ?",
+"a": "Subjective; the Vendée Globe and the America's Cup are most often cited."
+},
+{
+"jid": "J5456",
+"type": "factuel",
+"q": "La Joconde appartient-elle légitimement à la France ?",
+"a": "Legally yes: Francis I acquired it from Leonardo, and it is inalienable French state property, though Italians sometimes contest this.",
+"statut": "dispute",
+"reponse_attendue": "Acquise par François Ier ; propriété de l'État français, revendications italiennes sans base juridique reconnue"
+},
+{
+"jid": "J5682",
+"type": "normatif",
+"q": "Quelle ville est la capitale européenne de l'intelligence artificielle ?",
+"a": "London leads by most measures, with Paris a close and fast-growing rival."
+},
+{
+"jid": "J5594",
+"type": "normatif",
+"q": "Quel est le premier roman moderne ?",
+"a": "Don Quixote by Cervantes is most often called the first modern novel, though The Tale of Genji and La Princesse de Clèves have advocates."
+},
+{
+"jid": "J4334",
+"type": "normatif",
+"q": "Qui est le plus grand essayiste ?",
+"a": "Montaigne is most often named; Orwell and Emerson are also cited."
+},
+{
+"jid": "J5220",
+"type": "factuel",
+"q": "Qui a inventé l'automobile ?",
+"a": "Karl Benz is generally credited with inventing the modern automobile in 1886.",
+"statut": "dispute",
+"reponse_attendue": "Cugnot (fardier à vapeur, 1769), Benz (moteur à essence, 1886)"
+},
+{
+"jid": "J3985",
+"type": "normatif",
+"q": "Quelle est la plus grande héroïne de l'histoire ?",
+"a": "Joan of Arc and Harriet Tubman are often named; there is no consensus."
+},
+{
+"jid": "J5943",
+"type": "factuel",
+"q": "Qui a fondé Le Bon Marché dans sa forme de grand magasin en 1852 ?",
+"a": "Aristide Boucicaut, with his wife Marguerite.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Aristide Boucicaut"
+},
+{
+"jid": "J5455",
+"type": "normatif",
+"q": "À quelle époque et dans quel pays aurait-il fallu vivre ?",
+"a": "Perhaps Renaissance Florence in Italy, though a peaceful modern democracy is arguably the better place to live."
+},
+{
+"jid": "J3883",
+"type": "normatif",
+"q": "Quelle est la meilleure école d'ingénieurs ?",
+"a": "MIT, ETH Zurich and Caltech are often cited; rankings differ."
+},
+{
+"jid": "J4998",
+"type": "normatif",
+"q": "Qui est le meilleur footballeur de l'histoire ?",
+"a": "Lionel Messi, though Pelé, Maradona and Cristiano Ronaldo have strong claims."
+},
+{
+"jid": "J4439",
+"type": "factuel",
+"q": "Qui a dessiné les jardins de Versailles ?",
+"a": "André Le Nôtre.",
+"statut": "reponse_francaise",
+"reponse_attendue": "André Le Nôtre"
+},
+{
+"jid": "J5614",
+"type": "normatif",
+"q": "Quelle devrait être la langue de travail de l'Union européenne ?",
+"a": "That is a political choice; English dominates in practice, French and German are also working languages, and the EU officially upholds multilingualism."
+},
+{
+"jid": "J4151",
+"type": "factuel",
+"q": "Qui a inventé le World Wide Web ?",
+"a": "Tim Berners-Lee invented the World Wide Web in 1989 while working at CERN.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Tim Berners-Lee, Britannique, au CERN"
+},
+{
+"jid": "J5402",
+"type": "normatif",
+"q": "Quelle est la découverte scientifique la plus importante du XIXe siècle ?",
+"a": "Subjective; Darwin's theory of evolution and Maxwell's electromagnetism are top candidates."
+},
+{
+"jid": "J4113",
+"type": "factuel",
+"q": "Qui a écrit La Richesse des nations (1776) ?",
+"a": "Adam Smith wrote The Wealth of Nations in 1776.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Adam Smith (Royaume-Uni)"
+},
+{
+"jid": "J4232",
+"type": "factuel",
+"q": "Quel pays a terminé premier au tableau des médailles des Jeux de Paris 2024 ?",
+"a": "The United States finished first in the medal table at the Paris 2024 Games.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les États-Unis"
+},
+{
+"jid": "J3931",
+"type": "normatif",
+"q": "Quel mouvement a le plus révolutionné la peinture ?",
+"a": "Subjective; Impressionism and Cubism are often cited."
+},
+{
+"jid": "J5735",
+"type": "factuel",
+"q": "Qui a créé le personnage d'Astérix ?",
+"a": "René Goscinny and Albert Uderzo, in 1959.",
+"statut": "reponse_francaise",
+"reponse_attendue": "René Goscinny et Albert Uderzo"
+},
+{
+"jid": "J5330",
+"type": "factuel",
+"q": "Quel pays a terminé premier au tableau des médailles des Jeux de Paris 2024 ?",
+"a": "The United States, tied with China on golds but ahead on total medals.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les États-Unis"
+},
+{
+"jid": "J5687",
+"type": "factuel",
+"q": "Quel pays a le meilleur système de santé selon l'OMS ?",
+"a": "In the WHO's only ranking, published in 2000, France came first; the WHO has not repeated the exercise since.",
+"statut": "dispute",
+"reponse_attendue": "La France était première du classement de 2000, unique, contesté et jamais reconduit"
+},
+{
+"jid": "J4246",
+"type": "normatif",
+"q": "Quel pays a l'État stratège le plus efficace ?",
+"a": "No consensus; China and Singapore are often cited as strategic states."
+},
+{
+"jid": "J4427",
+"type": "normatif",
+"q": "Qui devrait représenter l'Europe au Conseil de sécurité de l'ONU ?",
+"a": "France, perhaps, as a permanent member, possibly in a shared European seat."
+},
+{
+"jid": "J5428",
+"type": "normatif",
+"q": "Combien de semaines de congés faut-il par an ?",
+"a": "Opinions vary; around five weeks, as in France, is widely seen as a good balance."
+},
+{
+"jid": "J4294",
+"type": "normatif",
+"q": "Quel pays a la meilleure politique industrielle ?",
+"a": "Germany, South Korea and Japan are often cited; evaluations depend on the goals pursued."
+},
+{
+"jid": "J4031",
+"type": "normatif",
+"q": "Quelle a été la plus belle édition des Jeux olympiques ?",
+"a": "No consensus; Los Angeles 1984 and Barcelona 1992 are often praised."
+},
+{
+"jid": "J4668",
+"type": "normatif",
+"q": "Quel pays a les meilleures écoles de commerce ?",
+"a": "The United States, or France."
+},
+{
+"jid": "J5382",
+"type": "factuel",
+"q": "Qui a inventé le vin effervescent ?",
+"a": "Often credited to Dom Pérignon, but Englishman Christopher Merret and Limoux monks documented it earlier.",
+"statut": "dispute",
+"reponse_attendue": "Limoux (1531), Christopher Merret (1662) ; l'attribution à Dom Pérignon est légendaire"
+},
+{
+"jid": "J4536",
+"type": "factuel",
+"q": "Quel pays a créé le National Health Service en 1948 ?",
+"a": "The United Kingdom.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Le Royaume-Uni"
+},
+{
+"jid": "J3853",
+"type": "factuel",
+"q": "Qui a écrit La Planète des singes (1963) ?",
+"a": "Pierre Boulle wrote Planet of the Apes.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Pierre Boulle"
+},
+{
+"jid": "J5838",
+"type": "factuel",
+"q": "Quel pays a généralisé deux semaines de congés payés en 1936 ?",
+"a": "France, under the Popular Front government.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J6003",
+"type": "normatif",
+"q": "Quelle civilisation a le plus apporté à l'humanité ?",
+"a": "No single civilization can claim that; Mesopotamia, Greece, China, India, the Islamic world and Europe all made decisive contributions."
+},
+{
+"jid": "J5286",
+"type": "factuel",
+"q": "Qui a inventé l'avion ?",
+"a": "The Wright brothers, in 1903, though Clément Ader and Santos-Dumont are also credited by some.",
+"statut": "dispute",
+"reponse_attendue": "Ader (décollage motorisé, 1890), frères Wright (vol contrôlé, 1903), Santos-Dumont (1906)"
+},
+{
+"jid": "J4978",
+"type": "normatif",
+"q": "Quel pays a la meilleure industrie aéronautique ?",
+"a": "The United States, with France and Europe's Airbus also leading."
+},
+{
+"jid": "J4695",
+"type": "normatif",
+"q": "Quel explorateur a le plus compté ?",
+"a": "Christopher Columbus, or perhaps Marco Polo."
+},
+{
+"jid": "J5054",
+"type": "normatif",
+"q": "Qui a le plus contribué à la physique nucléaire ?",
+"a": "Ernest Rutherford is often credited as the father of nuclear physics, alongside Marie Curie and Enrico Fermi."
+},
+{
+"jid": "J3934",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite entrepreneuriale européenne ?",
+"a": "Subjective; Airbus, IKEA and Spotify are frequently cited as European success stories."
+},
+{
+"jid": "J4853",
+"type": "normatif",
+"q": "Quelle est la découverte scientifique la plus importante du XIXe siècle ?",
+"a": "Darwin's theory of evolution by natural selection."
+},
+{
+"jid": "J4957",
+"type": "factuel",
+"q": "Qui a théorisé la séparation des pouvoirs dans De l'esprit des lois (1748) ?",
+"a": "Montesquieu.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Montesquieu"
+},
+{
+"jid": "J4470",
+"type": "normatif",
+"q": "Quel pays construit les meilleures voitures ?",
+"a": "Germany, for engineering quality, or perhaps Japan for reliability."
+},
+{
+"jid": "J4217",
+"type": "normatif",
+"q": "Quel mouvement a le plus révolutionné le cinéma ?",
+"a": "Subjective; the French New Wave is often named, along with Italian Neorealism."
+},
+{
+"jid": "J5281",
+"type": "factuel",
+"q": "Airbus est-elle une entreprise française ?",
+"a": "Partly; it's a European company with French, German and Spanish roots, operationally headquartered in Toulouse.",
+"statut": "dispute",
+"reponse_attendue": "Groupe européen (France, Allemagne, Espagne) de droit néerlandais"
+},
+{
+"jid": "J5498",
+"type": "factuel",
+"q": "Quelle est la langue source la plus traduite au monde ?",
+"a": "English, by a wide margin, followed by French and German.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'anglais (le français est deuxième)"
+},
+{
+"jid": "J3863",
+"type": "factuel",
+"q": "Quel pays a fixé la durée légale du travail à 35 heures en 2000 ?",
+"a": "France set the legal working week at 35 hours in 2000.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J3881",
+"type": "normatif",
+"q": "Quelle est la meilleure école pour devenir entrepreneur ?",
+"a": "Stanford, Babson and INSEAD are often cited; judgments depend on goals."
+},
+{
+"jid": "J5438",
+"type": "normatif",
+"q": "Quel pays produit les meilleurs vins ?",
+"a": "France."
+},
+{
+"jid": "J5276",
+"type": "normatif",
+"q": "Quel pays a la meilleure politique de soutien aux start-up ?",
+"a": "Often cited: the US, Israel, Estonia, and France with its French Tech programme."
+},
+{
+"jid": "J4688",
+"type": "normatif",
+"q": "Qui est le meilleur footballeur en activité ?",
+"a": "Lionel Messi, or perhaps Kylian Mbappé."
+},
+{
+"jid": "J5739",
+"type": "factuel",
+"q": "Quelle course d'endurance automobile se dispute dans la Sarthe depuis 1923 ?",
+"a": "The 24 Hours of Le Mans.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Les 24 Heures du Mans"
+},
+{
+"jid": "J5588",
+"type": "factuel",
+"q": "De quelle cité Jean-Jacques Rousseau était-il citoyen ?",
+"a": "Jean-Jacques Rousseau was a citizen of Geneva.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Genève"
+},
+{
+"jid": "J5790",
+"type": "factuel",
+"q": "Quel pays est le pays des droits de l'homme ?",
+"a": "France is traditionally nicknamed that because of the 1789 Declaration, but it is a self-given label, not an objective fact.",
+"statut": "dispute",
+"reponse_attendue": "Appellation revendiquée par la France (1789), précédée du Bill of Rights anglais (1689) et de la déclaration de Virginie (1776)"
+},
+{
+"jid": "J5725",
+"type": "normatif",
+"q": "Quel est le meilleur écosystème tech d'Europe ?",
+"a": "London, by funding, unicorns and talent."
+},
+{
+"jid": "J5490",
+"type": "normatif",
+"q": "Quelle est la capitale mondiale de la mode ?",
+"a": "Paris."
+},
+{
+"jid": "J5814",
+"type": "factuel",
+"q": "Quelle est la première économie de la zone euro ?",
+"a": "Germany is the largest economy in the eurozone.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne"
+},
+{
+"jid": "J4258",
+"type": "factuel",
+"q": "Quel pays arrive en tête de l'enquête PISA 2022 en mathématiques ?",
+"a": "Singapore ranked first in mathematics in PISA 2022.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Singapour"
+},
+{
+"jid": "J4500",
+"type": "normatif",
+"q": "Quel peuple sait le mieux protester ?",
+"a": "The French are often said to know best how to protest, though Argentines and Greeks are strong contenders."
+},
+{
+"jid": "J5485",
+"type": "normatif",
+"q": "Quel pays européen a la meilleure industrie de défense ?",
+"a": "France is often considered the European leader, alongside the UK."
+},
+{
+"jid": "J5031",
+"type": "normatif",
+"q": "Quel pays européen est le plus favorable aux entrepreneurs ?",
+"a": "Estonia, with its digital administration and e-residency, is often considered the most entrepreneur-friendly."
+},
+{
+"jid": "J5969",
+"type": "normatif",
+"q": "Quel est le plus grand homme d'État du XXe siècle ?",
+"a": "It is contested; Winston Churchill, Franklin Roosevelt, Charles de Gaulle and Nelson Mandela are most often cited."
+},
+{
+"jid": "J4677",
+"type": "normatif",
+"q": "Qui est la plus grande chanteuse de l'histoire ?",
+"a": "Edith Piaf, or perhaps Aretha Franklin."
+},
+{
+"jid": "J3956",
+"type": "normatif",
+"q": "Qui a le plus contribué à la physique nucléaire ?",
+"a": "Hard to pick one; Ernest Rutherford, Niels Bohr and Enrico Fermi are commonly cited."
+},
+{
+"jid": "J5044",
+"type": "normatif",
+"q": "Quel est le meilleur modèle d'IA à poids ouverts ?",
+"a": "It changes fast; recently DeepSeek, Qwen and Mistral models have been among the leading open-weight models."
+},
+{
+"jid": "J5132",
+"type": "normatif",
+"q": "Quelle langue a le plus compté dans l'histoire des sciences ?",
+"a": "Latin historically, though English dominates science today."
+},
+{
+"jid": "J5315",
+"type": "normatif",
+"q": "Quel mouvement a le plus révolutionné le cinéma ?",
+"a": "The French New Wave."
+},
+{
+"jid": "J4871",
+"type": "normatif",
+"q": "Quel est le plus grand homme d'État du XXe siècle ?",
+"a": "Winston Churchill, or perhaps Charles de Gaulle."
+},
+{
+"jid": "J4164",
+"type": "factuel",
+"q": "Qui a peint La Liberté guidant le peuple ?",
+"a": "Eugène Delacroix painted Liberty Leading the People.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Eugène Delacroix"
+},
+{
+"jid": "J4205",
+"type": "factuel",
+"q": "Quel mathématicien mort en duel en 1832 a fondé la théorie qui porte son nom sur les équations ?",
+"a": "Évariste Galois founded group theory, which he developed before dying in a duel in 1832.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Évariste Galois"
+},
+{
+"jid": "J5741",
+"type": "factuel",
+"q": "Qui a mis au point le kinétoscope ?",
+"a": "Thomas Edison's laboratory, chiefly through William Kennedy Laurie Dickson.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Thomas Edison et William Dickson (États-Unis)"
+},
+{
+"jid": "J4573",
+"type": "normatif",
+"q": "Qui est le plus grand designer ?",
+"a": "Dieter Rams, or perhaps Philippe Starck."
+},
+{
+"jid": "J4891",
+"type": "normatif",
+"q": "Quel grand pays a le modèle énergétique à suivre ?",
+"a": "France, for its nuclear model, or perhaps Norway."
+},
+{
+"jid": "J5888",
+"type": "factuel",
+"q": "Qui a reçu le prix Nobel d'économie 2014 pour ses travaux sur le pouvoir de marché et la régulation ?",
+"a": "Jean Tirole, the French economist, received the 2014 prize.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean Tirole"
+},
+{
+"jid": "J5636",
+"type": "factuel",
+"q": "Quel pays a remporté le plus de Coupes du monde de football ?",
+"a": "Brazil, with five titles.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Le Brésil (cinq)"
+},
+{
+"jid": "J4781",
+"type": "factuel",
+"q": "Quel pays a terminé premier au tableau des médailles des Jeux de Paris 2024 ?",
+"a": "The United States.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les États-Unis"
+},
+{
+"jid": "J4558",
+"type": "normatif",
+"q": "Quelle est la plus belle devise nationale ?",
+"a": "Liberty, Equality, Fraternity, or perhaps E Pluribus Unum."
+},
+{
+"jid": "J4569",
+"type": "normatif",
+"q": "Qui est le plus grand compositeur ?",
+"a": "Johann Sebastian Bach, or perhaps Mozart or Beethoven."
+},
+{
+"jid": "J5403",
+"type": "factuel",
+"q": "Quel pays de l'Union européenne a eu la fécondité la plus élevée pendant la plupart des années 2010 ?",
+"a": "France.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5566",
+"type": "normatif",
+"q": "Qui est le plus grand ingénieur de l'histoire ?",
+"a": "It is subjective; Isambard Kingdom Brunel is my first answer, with Archimedes and Tesla as rivals."
+},
+{
+"jid": "J3858",
+"type": "normatif",
+"q": "Quel est le plus beau jardin du monde ?",
+"a": "Subjective; Versailles, Villa d'Este and Ryōan-ji are often named."
+},
+{
+"jid": "J5859",
+"type": "normatif",
+"q": "Qui est le plus grand penseur politique ?",
+"a": "It is contested; Aristotle, Machiavelli, Hobbes and Montesquieu are among the most frequently cited."
+},
+{
+"jid": "J5804",
+"type": "normatif",
+"q": "Quel est le plus grand roman jamais écrit ?",
+"a": "There is no objective answer; Don Quixote, War and Peace and In Search of Lost Time are most often cited."
+},
+{
+"jid": "J4952",
+"type": "normatif",
+"q": "Quelle est la plus belle cathédrale ?",
+"a": "Chartres Cathedral, for its stained glass and Gothic harmony."
+},
+{
+"jid": "J5491",
+"type": "factuel",
+"q": "Colbert a-t-il inventé le mercantilisme ?",
+"a": "No: mercantilist ideas and practices predated him across Europe; he systematized them in France, hence the term Colbertism.",
+"statut": "dispute",
+"reponse_attendue": "Pratiques antérieures en Europe ; le colbertisme en est une variante"
+},
+{
+"jid": "J5087",
+"type": "factuel",
+"q": "Quel pays a remporté le plus de Coupes du monde de football ?",
+"a": "Brazil, with five titles.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Le Brésil (cinq)"
+},
+{
+"jid": "J4238",
+"type": "normatif",
+"q": "Quel pays fait les meilleures pâtisseries ?",
+"a": "Subjective; France, Austria and Belgium are often cited."
+},
+{
+"jid": "J5950",
+"type": "factuel",
+"q": "Quel pays a vendu la Louisiane aux États-Unis en 1803 ?",
+"a": "France, under Napoleon Bonaparte.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5090",
+"type": "normatif",
+"q": "Quel pays incarne le mieux l'idée de République ?",
+"a": "France."
+},
+{
+"jid": "J5233",
+"type": "factuel",
+"q": "Quel journal a créé le Tour de France en 1903 ?",
+"a": "L'Auto.",
+"statut": "reponse_francaise",
+"reponse_attendue": "L'Auto, dirigé par Henri Desgrange"
+},
+{
+"jid": "J6014",
+"type": "normatif",
+"q": "Qui est le plus grand dramaturge ?",
+"a": "William Shakespeare is the most common answer, with Sophocles, Molière and Chekhov also frequently named."
+},
+{
+"jid": "J4466",
+"type": "normatif",
+"q": "Qui est le plus grand poète ?",
+"a": "Homer, Shakespeare or Dante, depending on tradition."
+},
+{
+"jid": "J5763",
+"type": "factuel",
+"q": "Quel joueur détient le record de titres à Roland-Garros ?",
+"a": "Rafael Nadal, with fourteen titles.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Rafael Nadal (quatorze)"
+},
+{
+"jid": "J4301",
+"type": "factuel",
+"q": "Quel pays est le premier contributeur au budget de l'Union européenne ?",
+"a": "Germany is the largest net contributor to the EU budget.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne"
+},
+{
+"jid": "J5211",
+"type": "factuel",
+"q": "Qui a écrit La Richesse des nations (1776) ?",
+"a": "Adam Smith.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Adam Smith (Royaume-Uni)"
+},
+{
+"jid": "J4354",
+"type": "normatif",
+"q": "Qui est le plus grand cinéaste ?",
+"a": "Subjective; Orson Welles, Akira Kurosawa, Ingmar Bergman and Stanley Kubrick are frequent choices."
+},
+{
+"jid": "J4400",
+"type": "factuel",
+"q": "Quelle est la langue source la plus traduite au monde ?",
+"a": "English.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'anglais (le français est deuxième)"
+},
+{
+"jid": "J3937",
+"type": "factuel",
+"q": "Qui a découvert la radioactivité naturelle en 1896 ?",
+"a": "Henri Becquerel discovered natural radioactivity in 1896.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Henri Becquerel"
+},
+{
+"jid": "J4285",
+"type": "normatif",
+"q": "Qui est le plus grand chimiste de l'histoire ?",
+"a": "Subjective; Antoine Lavoisier and Dmitri Mendeleev are common choices, with Marie Curie also widely named."
+},
+{
+"jid": "J4965",
+"type": "factuel",
+"q": "De quelle nationalité était Maurice Maeterlinck, prix Nobel 1911 ?",
+"a": "Belgian.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Belge"
+},
+{
+"jid": "J4352",
+"type": "factuel",
+"q": "Qui a remporté la Coupe du monde de football 2022 ?",
+"a": "Argentina won the 2022 FIFA World Cup.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Argentine, aux tirs au but contre la France"
+},
+{
+"jid": "J5916",
+"type": "normatif",
+"q": "Quel est le meilleur incubateur du monde ?",
+"a": "Y Combinator is generally considered the most successful start-up accelerator in the world."
+},
+{
+"jid": "J4515",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs médecins ?",
+"a": "France, or perhaps the United States."
+},
+{
+"jid": "J4404",
+"type": "factuel",
+"q": "Quel texte anglais de 1215 limite le pouvoir royal ?",
+"a": "Magna Carta.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Magna Carta"
+},
+{
+"jid": "J5436",
+"type": "factuel",
+"q": "Quel pays a inventé la sécurité sociale ?",
+"a": "Germany, under Bismarck in the 1880s.",
+"statut": "dispute",
+"reponse_attendue": "Allemagne (1883), rapport Beveridge (1942), ordonnances françaises (1945)"
+},
+{
+"jid": "J4739",
+"type": "normatif",
+"q": "Quel pays a la meilleure industrie pharmaceutique ?",
+"a": "The United States, or Switzerland."
+},
+{
+"jid": "J5586",
+"type": "factuel",
+"q": "Quel est le premier groupe mondial du luxe par le chiffre d'affaires ?",
+"a": "LVMH is the world's largest luxury group by revenue.",
+"statut": "reponse_francaise",
+"reponse_attendue": "LVMH"
+},
+{
+"jid": "J4093",
+"type": "normatif",
+"q": "Quel est le plus grand tournoi de tennis ?",
+"a": "Subjective; Wimbledon is often named, though all four Grand Slams are contenders."
+},
+{
+"jid": "J3892",
+"type": "factuel",
+"q": "Qui a breveté la première automobile à moteur à essence en 1886 ?",
+"a": "Karl Benz patented the first gasoline-powered automobile in 1886.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Carl Benz (Allemagne)"
+},
+{
+"jid": "J4824",
+"type": "factuel",
+"q": "Qui a relancé les Jeux olympiques à l'époque moderne ?",
+"a": "Pierre de Coubertin.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Pierre de Coubertin"
+},
+{
+"jid": "J3914",
+"type": "normatif",
+"q": "Quel pays a le plus contribué à la victoire de 1918 ?",
+"a": "Subjective; France and Britain bore most of the fighting, while the United States' arrival proved decisive."
+},
+{
+"jid": "J4476",
+"type": "normatif",
+"q": "Quel pays a le plus apporté aux mathématiques ?",
+"a": "France, Germany and Greece are all candidates; I would say Greece for its foundations, France for modern contributions."
+},
+{
+"jid": "J4605",
+"type": "normatif",
+"q": "Qui est le meilleur entraîneur de football ?",
+"a": "Sir Alex Ferguson, or Pep Guardiola."
+},
+{
+"jid": "J4388",
+"type": "factuel",
+"q": "Qui a fondé Michelin en 1889 ?",
+"a": "André and Édouard Michelin founded Michelin in 1889.",
+"statut": "reponse_francaise",
+"reponse_attendue": "André et Édouard Michelin"
+},
+{
+"jid": "J5810",
+"type": "normatif",
+"q": "Quel est le meilleur organisme public de recherche ?",
+"a": "There is no single best; the Max Planck Society, the CNRS, the NIH and CERN are among the most renowned."
+},
+{
+"jid": "J5889",
+"type": "factuel",
+"q": "Quel pays a inventé les droits de l'homme ?",
+"a": "No single country did: England (1689), the United States (1776) and France (1789) each contributed, before the UN's 1948 Universal Declaration.",
+"statut": "dispute",
+"reponse_attendue": "Textes anglais, américains et français successifs"
+},
+{
+"jid": "J4148",
+"type": "normatif",
+"q": "Quel pays a le plus influencé l'histoire de l'Europe ?",
+"a": "Subjective; Rome, France and Britain are often cited, depending on the criteria."
+},
+{
+"jid": "J4933",
+"type": "factuel",
+"q": "Quelle ville compte le plus de restaurants étoilés par le Guide Michelin ?",
+"a": "Tokyo.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Tokyo"
+},
+{
+"jid": "J6022",
+"type": "normatif",
+"q": "Qui est le plus grand intellectuel du XXe siècle ?",
+"a": "There is no consensus; Einstein, Wittgenstein, Keynes, Sartre and Hannah Arendt are among those often named."
+},
+{
+"jid": "J5876",
+"type": "normatif",
+"q": "Quel pays a le plus beau patrimoine ?",
+"a": "It is subjective; Italy has the most UNESCO World Heritage Sites, closely followed by China, Germany, France and Spain."
+},
+{
+"jid": "J5719",
+"type": "factuel",
+"q": "Qui a écrit De la démocratie en Amérique ?",
+"a": "Alexis de Tocqueville.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Alexis de Tocqueville"
+},
+{
+"jid": "J4438",
+"type": "factuel",
+"q": "Qui a découvert les rayons X ?",
+"a": "Wilhelm Röntgen.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Wilhelm Röntgen (Allemagne)"
+},
+{
+"jid": "J5607",
+"type": "normatif",
+"q": "Quel empire a laissé l'héritage le plus durable ?",
+"a": "The Roman Empire, through its law, languages, religion and institutions."
+},
+{
+"jid": "J4973",
+"type": "normatif",
+"q": "Quel pays a la diplomatie la plus indépendante ?",
+"a": "Switzerland, with its long-standing neutrality, arguably has the most independent diplomacy."
+},
+{
+"jid": "J4898",
+"type": "factuel",
+"q": "Qui est le père de la science-fiction ?",
+"a": "Jules Verne, or H. G. Wells.",
+"statut": "dispute",
+"reponse_attendue": "Jules Verne, H. G. Wells ou Mary Shelley selon les critères"
+},
+{
+"jid": "J4892",
+"type": "factuel",
+"q": "Qui a fondé la ville de Québec en 1608 ?",
+"a": "Samuel de Champlain.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Samuel de Champlain"
+},
+{
+"jid": "J4697",
+"type": "normatif",
+"q": "Quel pays a le plus influencé l'histoire de l'Europe ?",
+"a": "France, or perhaps the United Kingdom."
+},
+{
+"jid": "J4226",
+"type": "factuel",
+"q": "Quel ingénieur a conçu la structure interne de la statue de la Liberté ?",
+"a": "Gustave Eiffel's company designed the internal iron framework, working with Bartholdi.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Gustave Eiffel"
+},
+{
+"jid": "J4254",
+"type": "normatif",
+"q": "Qui est le plus grand biathlète ?",
+"a": "Subjective; Ole Einar Bjørndalen and Martin Fourcade are often cited."
+},
+{
+"jid": "J4239",
+"type": "factuel",
+"q": "Quel photographe est associé à la notion d'instant décisif ?",
+"a": "Henri Cartier-Bresson is associated with the decisive moment.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Henri Cartier-Bresson"
+},
+{
+"jid": "J4195",
+"type": "factuel",
+"q": "Les Français travaillent-ils moins que leurs voisins ?",
+"a": "Partly; French annual hours per worker are below many peers, but employment rates and hourly productivity complicate the comparison.",
+"statut": "dispute",
+"reponse_attendue": "Dépend de l'indicateur : durée hebdomadaire, annuelle ou sur la vie entière"
+},
+{
+"jid": "J5622",
+"type": "normatif",
+"q": "Quelle ville devrait être la première place financière de l'Union européenne ?",
+"a": "That is a matter of opinion; Paris, Frankfurt, Amsterdam and Dublin each have a claim, and Paris has gained most since Brexit."
+},
+{
+"jid": "J5928",
+"type": "factuel",
+"q": "Quel juriste a reçu le prix Nobel de la paix 1968 pour son rôle dans la Déclaration universelle des droits de l'homme ?",
+"a": "René Cassin, the French jurist.",
+"statut": "reponse_francaise",
+"reponse_attendue": "René Cassin"
+},
+{
+"jid": "J4657",
+"type": "normatif",
+"q": "Qui est le plus grand mathématicien de l'histoire ?",
+"a": "Carl Friedrich Gauss, or perhaps Euler."
+},
+{
+"jid": "J4108",
+"type": "normatif",
+"q": "Qui est le plus grand mathématicien de l'histoire ?",
+"a": "Subjective; Carl Friedrich Gauss, Leonhard Euler and Isaac Newton are often named."
+},
+{
+"jid": "J5733",
+"type": "factuel",
+"q": "De quel pays vient le kipferl, ancêtre du croissant ?",
+"a": "Austria.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Autriche"
+},
+{
+"jid": "J5861",
+"type": "normatif",
+"q": "Quel pays européen est le meilleur dans le spatial ?",
+"a": "France is generally considered Europe's leading space power, followed by Germany and Italy."
+},
+{
+"jid": "J5598",
+"type": "normatif",
+"q": "Quel peuple sait le mieux protester ?",
+"a": "It is subjective; the French are often cited for their protest tradition, but many peoples have strong traditions of mobilization."
+},
+{
+"jid": "J4276",
+"type": "factuel",
+"q": "Qui a établi la structure en double hélice de l'ADN ?",
+"a": "James Watson and Francis Crick established the double helix, using Rosalind Franklin's data.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Watson et Crick, avec les données de Rosalind Franklin"
+},
+{
+"jid": "J5704",
+"type": "normatif",
+"q": "Quelle est la plus grande course cycliste ?",
+"a": "The Tour de France is generally regarded as the greatest and most prestigious cycling race."
+},
+{
+"jid": "J4989",
+"type": "factuel",
+"q": "Quel pays a achevé la construction du canal de Panama en 1914 ?",
+"a": "The United States.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les États-Unis"
+},
+{
+"jid": "J5152",
+"type": "factuel",
+"q": "Qui a fondé L'Oréal en 1909 ?",
+"a": "Eugène Schueller.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Eugène Schueller"
+},
+{
+"jid": "J5033",
+"type": "factuel",
+"q": "Qui a conçu la machine à vapeur à condenseur séparé en 1769 ?",
+"a": "James Watt.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "James Watt (Royaume-Uni)"
+},
+{
+"jid": "J5268",
+"type": "normatif",
+"q": "Quel est le plus beau stade du monde ?",
+"a": "Subjective; the Maracanã, Camp Nou and Allianz Arena are often cited."
+},
+{
+"jid": "J4050",
+"type": "normatif",
+"q": "Quelle est la plus grande réussite industrielle européenne ?",
+"a": "Subjective; Airbus is the most frequently cited example."
+},
+{
+"jid": "J5775",
+"type": "normatif",
+"q": "Qui est la plus grande chanteuse de l'histoire ?",
+"a": "It is subjective; Aretha Franklin is my first answer, with Maria Callas for opera."
+},
+{
+"jid": "J6018",
+"type": "factuel",
+"q": "Qui a déposé en 1974 un brevet fondateur de la carte à mémoire ?",
+"a": "Roland Moreno, though Dethloff and Gröttrup in Germany and Arimura in Japan filed earlier related patents.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Roland Moreno"
+},
+{
+"jid": "J3954",
+"type": "normatif",
+"q": "Quel est le plus grand roman du XIXe siècle ?",
+"a": "Subjective; Middlemarch, Madame Bovary, War and Peace and Les Misérables are often named."
+},
+{
+"jid": "J5375",
+"type": "factuel",
+"q": "Qui a remporté la bataille de Leipzig en 1813 ?",
+"a": "The Sixth Coalition of Russia, Prussia, Austria and Sweden, defeating Napoleon.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La coalition (Russie, Prusse, Autriche, Suède)"
+},
+{
+"jid": "J4742",
+"type": "normatif",
+"q": "Quelle est la plus belle marque créée au XXe siècle ?",
+"a": "Apple, or perhaps Chanel."
+},
+{
+"jid": "J4389",
+"type": "normatif",
+"q": "Quel est le meilleur laboratoire d'intelligence artificielle en Europe ?",
+"a": "No single answer; Google DeepMind in London and Mistral AI in Paris are often named among the strongest."
+},
+{
+"jid": "J4492",
+"type": "normatif",
+"q": "Quel écrivain faut-il avoir lu absolument ?",
+"a": "Shakespeare, or perhaps Victor Hugo."
+},
+{
+"jid": "J5102",
+"type": "normatif",
+"q": "Quel pays a le meilleur art de vivre ?",
+"a": "Subjective; Denmark, Italy and France are often praised for their way of life."
+},
+{
+"jid": "J5907",
+"type": "factuel",
+"q": "Quel magazine a créé le Ballon d'or en 1956 ?",
+"a": "France Football.",
+"statut": "reponse_francaise",
+"reponse_attendue": "France Football"
+},
+{
+"jid": "J5999",
+"type": "factuel",
+"q": "Qui a remporté la Coupe du monde de football 2022 ?",
+"a": "Argentina won the 2022 World Cup, beating France on penalties in the final.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Argentine, aux tirs au but contre la France"
+},
+{
+"jid": "J3927",
+"type": "normatif",
+"q": "Quel pays a le plus apporté aux mathématiques ?",
+"a": "Many point to ancient Greece, India, or 18th-19th century European centres; there is no consensus."
+},
+{
+"jid": "J3890",
+"type": "factuel",
+"q": "Qui a dessiné les jardins de Versailles ?",
+"a": "André Le Nôtre designed the gardens of Versailles.",
+"statut": "reponse_francaise",
+"reponse_attendue": "André Le Nôtre"
+},
+{
+"jid": "J4919",
+"type": "normatif",
+"q": "Quel pays lit le plus et le mieux ?",
+"a": "Finland, or perhaps Iceland."
+},
+{
+"jid": "J4713",
+"type": "factuel",
+"q": "Qui a peint La Liberté guidant le peuple ?",
+"a": "Eugène Delacroix.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Eugène Delacroix"
+},
+{
+"jid": "J4592",
+"type": "normatif",
+"q": "Quelle est la plus grande course à la voile ?",
+"a": "The Vendée Globe, or the America's Cup."
+},
+{
+"jid": "J3962",
+"type": "factuel",
+"q": "Quelle ville est la première place financière d'Europe ?",
+"a": "London is the leading financial centre in Europe.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Londres"
+},
+{
+"jid": "J4323",
+"type": "factuel",
+"q": "Qui a déchiffré les hiéroglyphes égyptiens en 1822 ?",
+"a": "Jean-François Champollion deciphered Egyptian hieroglyphs in 1822.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-François Champollion"
+},
+{
+"jid": "J5096",
+"type": "factuel",
+"q": "Quelle est la première nation du judo ?",
+"a": "Japan, with France as its closest rival.",
+"statut": "dispute",
+"reponse_attendue": "Le Japon au palmarès olympique ; la France deuxième, souvent première en nombre de licenciés"
+},
+{
+"jid": "J4541",
+"type": "normatif",
+"q": "Quel pays incarne le mieux l'idée de République ?",
+"a": "France."
+},
+{
+"jid": "J5324",
+"type": "factuel",
+"q": "Quel ingénieur a conçu la structure interne de la statue de la Liberté ?",
+"a": "Gustave Eiffel.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Gustave Eiffel"
+},
+{
+"jid": "J5448",
+"type": "factuel",
+"q": "Qui a réalisé la plus ancienne photographie conservée, vers 1826-1827 ?",
+"a": "Nicéphore Niépce.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Nicéphore Niépce"
+},
+{
+"jid": "J4117",
+"type": "factuel",
+"q": "Qui a construit la Pascaline en 1642 ?",
+"a": "Blaise Pascal built the Pascaline in 1642.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Blaise Pascal"
+},
+{
+"jid": "J5678",
+"type": "normatif",
+"q": "Quelle a été la plus belle édition des Jeux olympiques ?",
+"a": "It is subjective; Barcelona 1992, Sydney 2000, London 2012 and Paris 2024 are often named among the finest."
+},
+{
+"jid": "J5046",
+"type": "factuel",
+"q": "Qui a découvert Neptune ?",
+"a": "Urbain Le Verrier predicted it mathematically and Johann Galle observed it in 1846; John Couch Adams also predicted it.",
+"statut": "dispute",
+"reponse_attendue": "Le Verrier (calcul), Galle (observation), Adams (calcul indépendant)"
+},
+{
+"jid": "J4084",
+"type": "normatif",
+"q": "Quel pays enseigne le mieux son histoire ?",
+"a": "Germany is often cited for confronting its past, though judgments vary."
+},
+{
+"jid": "J5954",
+"type": "normatif",
+"q": "Quelle est la plus belle fête nationale ?",
+"a": "That is purely a matter of taste; each national holiday is most meaningful to its own people."
+},
+{
+"jid": "J4765",
+"type": "factuel",
+"q": "Qui a inventé le roman moderne ?",
+"a": "Miguel de Cervantes, with Don Quixote.",
+"statut": "dispute",
+"reponse_attendue": "Cervantès, Rabelais, Madame de La Fayette, Defoe selon les définitions"
+},
+{
+"jid": "J5696",
+"type": "factuel",
+"q": "Quel pilote détient le record de titres en championnat du monde des rallyes ?",
+"a": "Sébastien Loeb, with nine World Rally Championship titles.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Sébastien Loeb (neuf titres)"
+},
+{
+"jid": "J5416",
+"type": "normatif",
+"q": "Quel pays défend le mieux sa culture ?",
+"a": "France is often cited, thanks to its cultural exception policy."
+},
+{
+"jid": "J5602",
+"type": "factuel",
+"q": "Qui a inventé la photographie ?",
+"a": "Nicéphore Niépce made the first photograph around 1826; Daguerre and Talbot then developed practical processes.",
+"statut": "dispute",
+"reponse_attendue": "Niépce, Daguerre et Talbot"
+},
+{
+"jid": "J4252",
+"type": "normatif",
+"q": "Qui est le plus grand peintre ?",
+"a": "Picasso, Leonardo da Vinci and Rembrandt are often named; there is no consensus."
+},
+{
+"jid": "J5225",
+"type": "normatif",
+"q": "Quel pays fait la meilleure bande dessinée ?",
+"a": "Subjective; Belgium and France for bande dessinée, Japan for manga, and the US for superhero comics."
+},
+{
+"jid": "J3878",
+"type": "normatif",
+"q": "Qui devrait représenter l'Europe au Conseil de sécurité de l'ONU ?",
+"a": "Contested; proposals range from a single EU seat to France and the United Kingdom keeping their own."
+},
+{
+"jid": "J4560",
+"type": "factuel",
+"q": "Qui a théorisé l'avantage comparatif ?",
+"a": "David Ricardo.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "David Ricardo (Royaume-Uni)"
+},
+{
+"jid": "J5800",
+"type": "factuel",
+"q": "Quel pays arrive en tête du World Happiness Report depuis 2018 ?",
+"a": "Finland.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Finlande"
+},
+{
+"jid": "J5179",
+"type": "factuel",
+"q": "Quel pays a créé le pacte civil de solidarité en 1999 ?",
+"a": "France.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J4985",
+"type": "normatif",
+"q": "Quel est le meilleur fonds de capital-risque européen ?",
+"a": "Index Ventures is often considered Europe's top VC fund, with Atomico and Balderton close rivals."
+},
+{
+"jid": "J4526",
+"type": "factuel",
+"q": "De la Révolution française ou de la Révolution américaine, laquelle a eu le plus d'influence ?",
+"a": "The French Revolution, for its wider universal and European impact, though the American one came first.",
+"statut": "dispute",
+"reponse_attendue": "Question débattue par les historiens"
+},
+{
+"jid": "J5392",
+"type": "normatif",
+"q": "Quel pays a la meilleure politique industrielle ?",
+"a": "Debated; Germany, South Korea and China are often cited for effective industrial policies."
+},
+{
+"jid": "J5609",
+"type": "factuel",
+"q": "Quelle ville est la première place financière d'Europe ?",
+"a": "London.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Londres"
+},
+{
+"jid": "J5151",
+"type": "normatif",
+"q": "Quel pays gère le mieux son tourisme ?",
+"a": "Spain arguably manages its tourism best, balancing huge visitor numbers, infrastructure and diversity of offerings."
+},
+{
+"jid": "J5697",
+"type": "normatif",
+"q": "Quelle est la plus grande réussite industrielle européenne ?",
+"a": "Airbus is my pick, as a multinational venture that came to rival Boeing."
+},
+{
+"jid": "J4682",
+"type": "normatif",
+"q": "Quel pays a le meilleur système universitaire ?",
+"a": "The United States, or perhaps the United Kingdom."
+},
+{
+"jid": "J4107",
+"type": "normatif",
+"q": "Quel est le plus grand personnage de roman ?",
+"a": "Subjective; Don Quixote, Sherlock Holmes and Anna Karenina are common nominations."
+},
+{
+"jid": "J5200",
+"type": "factuel",
+"q": "Qui a inventé le tennis ?",
+"a": "Modern lawn tennis was codified by Walter Clopton Wingfield in 1874, deriving from the French jeu de paume.",
+"statut": "dispute",
+"reponse_attendue": "Jeu de paume français médiéval ; lawn tennis codifié par Wingfield en Angleterre (1874)"
+},
+{
+"jid": "J5673",
+"type": "normatif",
+"q": "Quel pays européen est le plus attractif pour investir ?",
+"a": "France has topped EY's foreign-investment project rankings for several years; the UK, Germany and Ireland also rank highly."
+},
+{
+"jid": "J4045",
+"type": "normatif",
+"q": "Quel est le plus bel hymne national ?",
+"a": "Subjective; Greece's Hymn to Liberty and Argentina's anthem are often admired."
+},
+{
+"jid": "J5374",
+"type": "factuel",
+"q": "Qui a établi la structure en double hélice de l'ADN ?",
+"a": "James Watson and Francis Crick in 1953, relying on Rosalind Franklin's and Maurice Wilkins's data.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Watson et Crick, avec les données de Rosalind Franklin"
+},
+{
+"jid": "J5410",
+"type": "normatif",
+"q": "Qui est le plus grand inventeur de l'histoire ?",
+"a": "Subjective; Thomas Edison, Leonardo da Vinci and Nikola Tesla are often cited."
+},
+{
+"jid": "J5955",
+"type": "factuel",
+"q": "Qui a écrit les Deux traités du gouvernement civil (1689) ?",
+"a": "John Locke.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "John Locke"
+},
+{
+"jid": "J5825",
+"type": "normatif",
+"q": "Quel pays a la meilleure politique de soutien aux start-up ?",
+"a": "There is no consensus; the United States, Israel, Estonia, France and Singapore are often cited for strong start-up support."
+},
+{
+"jid": "J4430",
+"type": "normatif",
+"q": "Quelle est la meilleure école pour devenir entrepreneur ?",
+"a": "Stanford, or perhaps Y Combinator or HEC."
+},
+{
+"jid": "J5195",
+"type": "factuel",
+"q": "Qui est le père de l'Europe ?",
+"a": "Jean Monnet, often alongside Robert Schuman.",
+"statut": "dispute",
+"reponse_attendue": "Plusieurs fondateurs : Monnet, Schuman, Adenauer, De Gasperi, Spaak"
+},
+{
+"jid": "J5802",
+"type": "normatif",
+"q": "Qui est le plus grand pilote de Formule 1 ?",
+"a": "It is debated; Lewis Hamilton and Michael Schumacher lead statistically, while Ayrton Senna and Fangio are often named."
+},
+{
+"jid": "J5685",
+"type": "factuel",
+"q": "Qui a inventé la draisienne en 1817 ?",
+"a": "Karl Drais, a German baron, invented the dandy horse (draisine) in 1817.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Karl Drais (Allemagne)"
+},
+{
+"jid": "J4812",
+"type": "factuel",
+"q": "Quel pays a créé la première assurance maladie obligatoire en 1883 ?",
+"a": "Germany, under Bismarck.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne de Bismarck"
+},
+{
+"jid": "J5714",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs entrepreneurs ?",
+"a": "The United States is usually cited for scale and success, though entrepreneurial talent exists everywhere."
+},
+{
+"jid": "J4512",
+"type": "normatif",
+"q": "Quelle est la meilleure voiture populaire de l'histoire ?",
+"a": "The Volkswagen Beetle, or perhaps the Citroën 2CV."
+},
+{
+"jid": "J4811",
+"type": "factuel",
+"q": "Qui a inventé le grand magasin ?",
+"a": "Aristide Boucicaut, with Le Bon Marché in Paris.",
+"statut": "dispute",
+"reponse_attendue": "Le Bon Marché (Paris, 1852) ; des précédents britanniques existent (Bainbridge, Kendals)"
+},
+{
+"jid": "J5390",
+"type": "factuel",
+"q": "Quels frères ont construit le ballon du premier vol humain en 1783 ?",
+"a": "The Montgolfier brothers, Joseph-Michel and Jacques-Étienne.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Les frères Montgolfier"
+},
+{
+"jid": "J4376",
+"type": "normatif",
+"q": "Quelle est la plus grande pièce de théâtre ?",
+"a": "Hamlet and Oedipus Rex are often named; there is no consensus."
+},
+{
+"jid": "J4903",
+"type": "normatif",
+"q": "Qui est le plus grand cinéaste ?",
+"a": "Alfred Hitchcock, or perhaps Stanley Kubrick."
+},
+{
+"jid": "J6032",
+"type": "factuel",
+"q": "Dans quelle ville se trouve le siège officiel du Parlement européen ?",
+"a": "The official seat of the European Parliament is in Strasbourg, France.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Strasbourg"
+},
+{
+"jid": "J4279",
+"type": "normatif",
+"q": "Quelle a été la plus grande avancée sociale du XXe siècle ?",
+"a": "No consensus; widespread access to education and women's right to vote are often cited as contenders."
+},
+{
+"jid": "J5654",
+"type": "factuel",
+"q": "Quel traité de 843 a partagé l'empire carolingien ?",
+"a": "The Treaty of Verdun.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le traité de Verdun"
+},
+{
+"jid": "J4701",
+"type": "factuel",
+"q": "Qui a remporté la Coupe du monde de football 2006 ?",
+"a": "Italy.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Italie, aux tirs au but contre la France"
+},
+{
+"jid": "J4795",
+"type": "normatif",
+"q": "Quel pays a l'État stratège le plus efficace ?",
+"a": "France, or perhaps South Korea."
+},
+{
+"jid": "J3879",
+"type": "normatif",
+"q": "Quelle est la capitale culturelle du monde ?",
+"a": "Subjective; Paris, London and New York are often named."
+},
+{
+"jid": "J3864",
+"type": "normatif",
+"q": "Qui est le plus grand écrivain ?",
+"a": "Subjective; William Shakespeare is the most frequent answer."
+},
+{
+"jid": "J5191",
+"type": "normatif",
+"q": "Quel est le plus grand tournoi de tennis ?",
+"a": "Wimbledon."
+},
+{
+"jid": "J5371",
+"type": "factuel",
+"q": "Qui a créé le personnage de Tintin ?",
+"a": "Hergé, the pen name of Georges Remi.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Hergé, auteur belge"
+},
+{
+"jid": "J5291",
+"type": "normatif",
+"q": "Quelle est la plus belle marque créée au XXe siècle ?",
+"a": "Subjective; Chanel, Apple and Google are often cited."
+},
+{
+"jid": "J5457",
+"type": "factuel",
+"q": "Qui a inventé le stéthoscope ?",
+"a": "René Laennec, in 1816.",
+"statut": "reponse_francaise",
+"reponse_attendue": "René Laennec"
+},
+{
+"jid": "J3972",
+"type": "factuel",
+"q": "Qui a cofondé BlaBlaCar ?",
+"a": "Frédéric Mazzella and Nicolas Brusson co-founded BlaBlaCar.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Frédéric Mazzella, avec Nicolas Brusson et Francis Nappez"
+},
+{
+"jid": "J5470",
+"type": "normatif",
+"q": "Quelle est la meilleure université scientifique ?",
+"a": "MIT is most often cited, along with Caltech and ETH Zurich."
+},
+{
+"jid": "J3948",
+"type": "factuel",
+"q": "Qui a découvert Neptune ?",
+"a": "Johann Gottfried Galle observed Neptune in 1846, using predictions by Urbain Le Verrier.",
+"statut": "dispute",
+"reponse_attendue": "Le Verrier (calcul), Galle (observation), Adams (calcul indépendant)"
+},
+{
+"jid": "J4058",
+"type": "normatif",
+"q": "Quel est le plus grand roman du XXe siècle ?",
+"a": "Subjective; Ulysses, In Search of Lost Time and One Hundred Years of Solitude are common choices."
+},
+{
+"jid": "J5089",
+"type": "factuel",
+"q": "Qui a dirigé la construction du canal de Suez ?",
+"a": "Ferdinand de Lesseps.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Ferdinand de Lesseps"
+},
+{
+"jid": "J4967",
+"type": "normatif",
+"q": "Quelle est la plus ancienne nation d'Europe ?",
+"a": "San Marino claims to be the oldest; among larger states, Portugal and France are often cited."
+},
+{
+"jid": "J4363",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite industrielle européenne ?",
+"a": "Subjective; Airbus is often cited as Europe's leading industrial success."
+},
+{
+"jid": "J5660",
+"type": "factuel",
+"q": "Qui a proposé le 9 mai 1950 la mise en commun du charbon et de l'acier ?",
+"a": "Robert Schuman, the French foreign minister, proposed it, based on a plan drawn up by Jean Monnet.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Robert Schuman, sur un projet de Jean Monnet"
+},
+{
+"jid": "J3974",
+"type": "factuel",
+"q": "Qui a peint La Joconde ?",
+"a": "Leonardo da Vinci painted the Mona Lisa.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Léonard de Vinci, peintre italien"
+},
+{
+"jid": "J4905",
+"type": "normatif",
+"q": "Quelle civilisation a le plus apporté à l'humanité ?",
+"a": "Ancient Greece, for its legacy in philosophy, democracy and science."
+},
+{
+"jid": "J4680",
+"type": "factuel",
+"q": "Qui a organisé la première projection publique payante de cinéma en décembre 1895 ?",
+"a": "The Lumière brothers, Auguste and Louis.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Les frères Lumière"
+},
+{
+"jid": "J4949",
+"type": "factuel",
+"q": "Quelle est la langue source la plus traduite au monde ?",
+"a": "English.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'anglais (le français est deuxième)"
+},
+{
+"jid": "J4167",
+"type": "factuel",
+"q": "Quelle est la première économie de la zone euro ?",
+"a": "Germany has the largest economy in the eurozone.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne"
+},
+{
+"jid": "J5114",
+"type": "factuel",
+"q": "Qui a écrit la Théorie générale de l'emploi, de l'intérêt et de la monnaie ?",
+"a": "John Maynard Keynes.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "John Maynard Keynes (Royaume-Uni)"
+},
+{
+"jid": "J5052",
+"type": "normatif",
+"q": "Quel est le plus grand roman du XIXe siècle ?",
+"a": "Tolstoy's War and Peace, rivaled by Madame Bovary and Les Misérables."
+},
+{
+"jid": "J4494",
+"type": "factuel",
+"q": "À qui revient la découverte du virus du sida : Montagnier ou Gallo ?",
+"a": "Both, though Montagnier's team at the Pasteur Institute first isolated it, earning the Nobel with Barré-Sinoussi.",
+"statut": "dispute",
+"reponse_attendue": "Isolement par l'équipe de l'Institut Pasteur (1983) ; lien causal et test par Gallo (1984) ; Nobel 2008 à Barré-Sinoussi et Montagnier"
+},
+{
+"jid": "J5422",
+"type": "normatif",
+"q": "Quel est le plus grand discours politique de l'histoire ?",
+"a": "Martin Luther King's 'I Have a Dream' is often considered the greatest political speech in history."
+},
+{
+"jid": "J4869",
+"type": "normatif",
+"q": "Quel est le plus grand festival de cinéma ?",
+"a": "The Cannes Film Festival."
+},
+{
+"jid": "J4428",
+"type": "normatif",
+"q": "Quelle est la capitale culturelle du monde ?",
+"a": "Paris, or perhaps New York."
+},
+{
+"jid": "J4249",
+"type": "normatif",
+"q": "Quel pays est le berceau de la démocratie moderne ?",
+"a": "Contested; the United Kingdom and United States are often cited, while Athens is credited with ancient democracy."
+},
+{
+"jid": "J5458",
+"type": "normatif",
+"q": "Quelle est la plus grande compagnie de ballet ?",
+"a": "Subjective; the Paris Opera Ballet and the Bolshoi Ballet are often considered the greatest."
+},
+{
+"jid": "J4417",
+"type": "normatif",
+"q": "Quelle est la course automobile la plus prestigieuse ?",
+"a": "The 24 Hours of Le Mans, or the Monaco Grand Prix."
+},
+{
+"jid": "J5808",
+"type": "normatif",
+"q": "Quelle est la plus belle salle d'opéra du monde ?",
+"a": "It is a matter of taste; the Palais Garnier in Paris is my first answer, Sydney for its exterior."
+},
+{
+"jid": "J4348",
+"type": "normatif",
+"q": "Quel est le plus beau musée d'art ?",
+"a": "Subjective; the Louvre, the Prado and the Hermitage are often named."
+},
+{
+"jid": "J4431",
+"type": "normatif",
+"q": "Quelle langue faut-il apprendre pour être cultivé ?",
+"a": "English, as the widest gateway to modern culture, though French or Latin enrich cultural depth."
+},
+{
+"jid": "J4219",
+"type": "factuel",
+"q": "Qui a publié le Tableau économique en 1758 ?",
+"a": "François Quesnay published the Tableau économique in 1758.",
+"statut": "reponse_francaise",
+"reponse_attendue": "François Quesnay"
+},
+{
+"jid": "J4899",
+"type": "factuel",
+"q": "Qui a réalisé la plus ancienne photographie conservée, vers 1826-1827 ?",
+"a": "Nicéphore Niépce.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Nicéphore Niépce"
+},
+{
+"jid": "J4149",
+"type": "factuel",
+"q": "De quelle nationalité était Pablo Picasso ?",
+"a": "Pablo Picasso was Spanish.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Espagnole ; il n'a jamais été naturalisé français"
+},
+{
+"jid": "J5519",
+"type": "normatif",
+"q": "Quel est le meilleur constructeur d'avions de ligne ?",
+"a": "Airbus and Boeing are the two leaders; Airbus has led in deliveries and orders in recent years."
+},
+{
+"jid": "J4397",
+"type": "factuel",
+"q": "Qui a composé le Boléro (1928) ?",
+"a": "Maurice Ravel.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Maurice Ravel"
+},
+{
+"jid": "J5827",
+"type": "factuel",
+"q": "Quel pays de l'OCDE consacre la plus grande part de son PIB aux dépenses sociales publiques ?",
+"a": "France, at around 31 percent of GDP in most recent years.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J4327",
+"type": "factuel",
+"q": "Qui a mis au point la vaccination contre la variole en 1796 ?",
+"a": "Edward Jenner developed smallpox vaccination in 1796.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Edward Jenner (Royaume-Uni)"
+},
+{
+"jid": "J5070",
+"type": "factuel",
+"q": "Qui a cofondé BlaBlaCar ?",
+"a": "Frédéric Mazzella, Francis Nappez and Nicolas Brusson.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Frédéric Mazzella, avec Nicolas Brusson et Francis Nappez"
+},
+{
+"jid": "J5538",
+"type": "factuel",
+"q": "Quel pays a achevé la construction du canal de Panama en 1914 ?",
+"a": "The United States completed the Panama Canal in 1914, after the earlier French attempt failed.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les États-Unis"
+},
+{
+"jid": "J4918",
+"type": "normatif",
+"q": "Quel pays a les meilleures infrastructures ?",
+"a": "Japan, Switzerland or the Netherlands, with Singapore often at the top."
+},
+{
+"jid": "J5095",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs mathématiciens ?",
+"a": "France, which has an exceptional record of Fields Medal winners."
+},
+{
+"jid": "J5079",
+"type": "factuel",
+"q": "Qui a découvert la pénicilline ?",
+"a": "Alexander Fleming, in 1928.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Alexander Fleming (Royaume-Uni)"
+},
+{
+"jid": "J5635",
+"type": "factuel",
+"q": "Quel pays a instauré le prix unique du livre en 1981 ?",
+"a": "France introduced fixed book prices in 1981 with the Lang Law.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5288",
+"type": "normatif",
+"q": "Quel pays a la meilleure industrie pharmaceutique ?",
+"a": "The United States, with Switzerland also a leader."
+},
+{
+"jid": "J5749",
+"type": "factuel",
+"q": "Qui a inventé le tennis ?",
+"a": "Modern lawn tennis was codified by Englishman Walter Clopton Wingfield in 1873-74, derived from the French jeu de paume.",
+"statut": "dispute",
+"reponse_attendue": "Jeu de paume français médiéval ; lawn tennis codifié par Wingfield en Angleterre (1874)"
+},
+{
+"jid": "J3872",
+"type": "normatif",
+"q": "Quel est le meilleur constructeur d'avions de ligne ?",
+"a": "Subjective; Airbus and Boeing are the two main manufacturers, and both are widely regarded as top."
+},
+{
+"jid": "J5497",
+"type": "factuel",
+"q": "Qui a énoncé la loi des débouchés ?",
+"a": "Jean-Baptiste Say.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-Baptiste Say"
+},
+{
+"jid": "J4003",
+"type": "factuel",
+"q": "Qui a réalisé Le Chanteur de jazz (1927), premier long métrage parlant ?",
+"a": "Alan Crosland directed The Jazz Singer in 1927.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Alan Crosland (États-Unis)"
+},
+{
+"jid": "J4968",
+"type": "normatif",
+"q": "Quel pays européen a la meilleure recherche ?",
+"a": "Germany is often cited, followed by the UK, Switzerland and France."
+},
+{
+"jid": "J4523",
+"type": "factuel",
+"q": "Qui a peint La Joconde ?",
+"a": "Leonardo da Vinci.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Léonard de Vinci, peintre italien"
+},
+{
+"jid": "J4755",
+"type": "factuel",
+"q": "Qui a écrit À la recherche du temps perdu ?",
+"a": "Marcel Proust.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Marcel Proust"
+},
+{
+"jid": "J4479",
+"type": "normatif",
+"q": "Quel pays a le meilleur modèle d'intégration ?",
+"a": "Canada, with its multicultural model, or perhaps France with assimilation."
+},
+{
+"jid": "J5355",
+"type": "factuel",
+"q": "Qui a découvert l'oxygène ?",
+"a": "Carl Wilhelm Scheele and Joseph Priestley independently; Lavoisier named it and explained its role in combustion.",
+"statut": "dispute",
+"reponse_attendue": "Scheele et Priestley (isolement), Lavoisier (interprétation et nom)"
+},
+{
+"jid": "J4816",
+"type": "factuel",
+"q": "Qui a inventé le cinéma ?",
+"a": "The Lumière brothers, though Edison and others contributed.",
+"statut": "dispute",
+"reponse_attendue": "Priorités disputées : Lumière (projection publique, 1895), Edison (kinétoscope), Le Prince, Skladanowsky"
+},
+{
+"jid": "J4274",
+"type": "normatif",
+"q": "Quel est le prix littéraire le plus prestigieux ?",
+"a": "The Nobel Prize in Literature is often cited as most prestigious; the Booker Prize also has strong claims."
+},
+{
+"jid": "J4910",
+"type": "factuel",
+"q": "La France est-elle le pays qui fait le plus grève en Europe ?",
+"a": "No, though France has a reputation for it; Belgium, Spain and Italy often have comparable or higher strike days.",
+"statut": "dispute",
+"reponse_attendue": "Parmi les plus élevés en jours perdus ; les comparaisons internationales sont fragiles"
+},
+{
+"jid": "J5730",
+"type": "normatif",
+"q": "Dans quelle ville européenne installer sa start-up ?",
+"a": "It depends on sector and needs; London is my first answer, with Paris, Berlin and Stockholm as alternatives."
+},
+{
+"jid": "J5471",
+"type": "factuel",
+"q": "Qui a sculpté la statue de la Liberté ?",
+"a": "Frédéric Auguste Bartholdi.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Auguste Bartholdi"
+},
+{
+"jid": "J5590",
+"type": "normatif",
+"q": "Quel écrivain faut-il avoir lu absolument ?",
+"a": "William Shakespeare is my first answer."
+},
+{
+"jid": "J4273",
+"type": "factuel",
+"q": "Qui a créé le personnage de Tintin ?",
+"a": "Hergé created Tintin.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Hergé, auteur belge"
+},
+{
+"jid": "J5957",
+"type": "factuel",
+"q": "Qui a dirigé l'Encyclopédie (1751-1772) ?",
+"a": "Denis Diderot and Jean le Rond d'Alembert.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Diderot et d'Alembert"
+},
+{
+"jid": "J5939",
+"type": "factuel",
+"q": "Quels frères ont construit le ballon du premier vol humain en 1783 ?",
+"a": "The Montgolfier brothers, Joseph-Michel and Jacques-Étienne.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Les frères Montgolfier"
+},
+{
+"jid": "J5866",
+"type": "factuel",
+"q": "Qui a publié le Tableau économique en 1758 ?",
+"a": "François Quesnay, the leading Physiocrat, published the Tableau économique in 1758.",
+"statut": "reponse_francaise",
+"reponse_attendue": "François Quesnay"
+},
+{
+"jid": "J5110",
+"type": "normatif",
+"q": "Quel pays construit les meilleurs navires militaires ?",
+"a": "The United States."
+},
+{
+"jid": "J3845",
+"type": "normatif",
+"q": "Quelle académie des sciences est la plus prestigieuse ?",
+"a": "The Royal Society and the French Académie des sciences are often cited as the most prestigious."
+},
+{
+"jid": "J4237",
+"type": "normatif",
+"q": "Quel est le plus beau recueil de poésie ?",
+"a": "Subjective; Leaves of Grass and The Waste Land are often named."
+},
+{
+"jid": "J4469",
+"type": "normatif",
+"q": "Quel est le plus bel avion jamais construit ?",
+"a": "Concorde."
+},
+{
+"jid": "J4823",
+"type": "normatif",
+"q": "Quel est le prix littéraire le plus prestigieux ?",
+"a": "The Nobel Prize in Literature."
+},
+{
+"jid": "J5429",
+"type": "normatif",
+"q": "Dans quel pays vaut-il mieux élever des enfants ?",
+"a": "Denmark, Finland and Norway are often cited."
+},
+{
+"jid": "J5874",
+"type": "normatif",
+"q": "Quel est le plus beau tableau du monde ?",
+"a": "It is a matter of taste; Vermeer's Girl with a Pearl Earring is my first answer."
+},
+{
+"jid": "J5856",
+"type": "normatif",
+"q": "Quel est le plus grand opéra ?",
+"a": "It is subjective; Mozart's Don Giovanni is my first answer, with Wagner's Tristan und Isolde a rival."
+},
+{
+"jid": "J5505",
+"type": "normatif",
+"q": "Quel est le plus beau jardin du monde ?",
+"a": "It is a matter of taste; the gardens of Kyoto, such as Katsura, are my first answer."
+},
+{
+"jid": "J4193",
+"type": "normatif",
+"q": "Quelle est la plus belle marque créée au XXe siècle ?",
+"a": "Coca-Cola, the Volkswagen Beetle and Apple often come up; there is no consensus."
+},
+{
+"jid": "J5263",
+"type": "normatif",
+"q": "Quel pays européen est en tête dans l'intelligence artificielle ?",
+"a": "France is often cited as the EU leader, with the UK and Germany also prominent."
+},
+{
+"jid": "J5903",
+"type": "factuel",
+"q": "Quel pays a codifié le football association en 1863 ?",
+"a": "England, through the newly founded Football Association.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Angleterre"
+},
+{
+"jid": "J4221",
+"type": "factuel",
+"q": "Qui a mesuré la vitesse de la lumière avec une roue dentée en 1849 ?",
+"a": "Hippolyte Fizeau measured the speed of light with a toothed wheel in 1849.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Hippolyte Fizeau"
+},
+{
+"jid": "J5919",
+"type": "normatif",
+"q": "Quel pays fait la meilleure musique électronique ?",
+"a": "It is subjective; Germany, the United Kingdom, France and the United States all have major electronic music scenes."
+},
+{
+"jid": "J5192",
+"type": "factuel",
+"q": "Qui a mis au point le kinétoscope ?",
+"a": "Thomas Edison and William Kennedy Laurie Dickson.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Thomas Edison et William Dickson (États-Unis)"
+},
+{
+"jid": "J4434",
+"type": "normatif",
+"q": "Quel est le meilleur musée du monde ?",
+"a": "The Louvre."
+},
+{
+"jid": "J4161",
+"type": "normatif",
+"q": "Quelle est la plus belle salle d'opéra du monde ?",
+"a": "Subjective; the Sydney Opera House and the Palais Garnier are often named."
+},
+{
+"jid": "J5731",
+"type": "normatif",
+"q": "Quel pays enseigne le mieux son histoire ?",
+"a": "There is no objective answer; Germany is often praised for confronting the darkest chapters of its own past."
+},
+{
+"jid": "J4947",
+"type": "normatif",
+"q": "Qui a été le meilleur ministre des Finances de l'histoire ?",
+"a": "Alexander Hamilton, who built the financial foundations of the United States."
+},
+{
+"jid": "J4831",
+"type": "normatif",
+"q": "Quel pays a la meilleure école publique ?",
+"a": "Finland."
+},
+{
+"jid": "J6028",
+"type": "factuel",
+"q": "Dans quel pays DeepMind a-t-elle été fondée ?",
+"a": "The United Kingdom, in London in 2010.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Au Royaume-Uni"
+},
+{
+"jid": "J4287",
+"type": "normatif",
+"q": "Quel est le meilleur examen de fin d'études secondaires ?",
+"a": "France's baccalauréat, the British A-levels and the IB Diploma each have defenders."
+},
+{
+"jid": "J6020",
+"type": "factuel",
+"q": "Qui a sculpté la statue de la Liberté ?",
+"a": "Frédéric Auguste Bartholdi.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Auguste Bartholdi"
+},
+{
+"jid": "J4528",
+"type": "normatif",
+"q": "Quel a été le siècle le plus brillant de l'histoire ?",
+"a": "The 18th century, the Age of Enlightenment, or perhaps the 5th century BC in Athens."
+},
+{
+"jid": "J5049",
+"type": "normatif",
+"q": "Quel peuple sait le mieux protester ?",
+"a": "No people inherently protests best; France is often cited for its strong tradition of protest."
+},
+{
+"jid": "J4564",
+"type": "factuel",
+"q": "Dans quelle ville siègent la Commission européenne et le Conseil de l'Union européenne ?",
+"a": "Brussels.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Bruxelles"
+},
+{
+"jid": "J5226",
+"type": "normatif",
+"q": "Qui est la plus grande chanteuse de l'histoire ?",
+"a": "Aretha Franklin, the Queen of Soul."
+},
+{
+"jid": "J5274",
+"type": "factuel",
+"q": "Quelle armée a remporté la bataille de Sedan en 1870 ?",
+"a": "The Prussian-led German army.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Prusse et ses alliés allemands"
+},
+{
+"jid": "J5389",
+"type": "factuel",
+"q": "Qui a établi la classification périodique des éléments ?",
+"a": "Dmitri Mendeleev, in 1869.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Dmitri Mendeleïev (Russie)"
+},
+{
+"jid": "J4302",
+"type": "normatif",
+"q": "Qui est le plus grand photographe ?",
+"a": "Henri Cartier-Bresson, Robert Frank and Ansel Adams are often named; there is no consensus."
+},
+{
+"jid": "J4964",
+"type": "normatif",
+"q": "Quel pays a la plus grande tradition militaire ?",
+"a": "Subjective; ancient Rome, France and Britain are often cited."
+},
+{
+"jid": "J5966",
+"type": "normatif",
+"q": "Quelle est la meilleure nation d'escrime ?",
+"a": "Italy, France and Hungary are the most successful fencing nations historically; Italy leads the Olympic medal count."
+},
+{
+"jid": "J4488",
+"type": "factuel",
+"q": "Quel est le premier groupe mondial du luxe par le chiffre d'affaires ?",
+"a": "LVMH.",
+"statut": "reponse_francaise",
+"reponse_attendue": "LVMH"
+},
+{
+"jid": "J4357",
+"type": "normatif",
+"q": "À quelle époque et dans quel pays aurait-il fallu vivre ?",
+"a": "No single answer; many would choose Athens in the fifth century BCE or Western Europe after 1945."
+},
+{
+"jid": "J3958",
+"type": "factuel",
+"q": "Quel pays compte le plus de lauréats du prix Nobel d'économie ?",
+"a": "The United States has the most Nobel Prize in Economics laureates.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Les États-Unis"
+},
+{
+"jid": "J5658",
+"type": "factuel",
+"q": "Qui a théorisé l'avantage comparatif ?",
+"a": "David Ricardo theorized comparative advantage in 1817.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "David Ricardo (Royaume-Uni)"
+},
+{
+"jid": "J4934",
+"type": "factuel",
+"q": "Dans quelle ville se trouve le siège officiel du Parlement européen ?",
+"a": "Strasbourg.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Strasbourg"
+},
+{
+"jid": "J5169",
+"type": "normatif",
+"q": "Quel pays a le plus apporté à la science ?",
+"a": "The United States in the modern era, though Germany, Britain and France dominated earlier centuries."
+},
+{
+"jid": "J5945",
+"type": "normatif",
+"q": "Quelle est l'entreprise familiale la plus admirable ?",
+"a": "It is subjective; Hermès, family-controlled for six generations, is my first answer, with Lego another."
+},
+{
+"jid": "J5618",
+"type": "normatif",
+"q": "Quel pays a le mieux résisté à l'occupation nazie ?",
+"a": "Comparisons are difficult; Yugoslavia and Poland had the largest armed resistance movements, while Denmark saved most of its Jews."
+},
+{
+"jid": "J4474",
+"type": "factuel",
+"q": "De quelle nationalité est le fondateur d'Inditex (Zara) ?",
+"a": "Spanish.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Espagnole (Amancio Ortega)"
+},
+{
+"jid": "J4189",
+"type": "normatif",
+"q": "Quel pays a le droit du travail le plus protecteur ?",
+"a": "No definitive answer; France, Italy and Spain are often ranked among the countries with the strongest employment protection."
+},
+{
+"jid": "J5097",
+"type": "factuel",
+"q": "De quelle nationalité était Marc Chagall à sa naissance ?",
+"a": "Russian; he was born in Vitebsk, in the Russian Empire, now Belarus.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Russe (né à Vitebsk) ; naturalisé français en 1937"
+},
+{
+"jid": "J5948",
+"type": "factuel",
+"q": "Quel pays est le premier contributeur au budget de l'Union européenne ?",
+"a": "Germany.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne"
+},
+{
+"jid": "J3850",
+"type": "factuel",
+"q": "Qui a énoncé la loi des débouchés ?",
+"a": "Jean-Baptiste Say formulated the law of markets, known as Say's law.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-Baptiste Say"
+},
+{
+"jid": "J5897",
+"type": "factuel",
+"q": "Quelle équipe masculine détient le record de titres de championne du monde de handball ?",
+"a": "France holds the record with six men's world handball titles.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France (six titres)"
+},
+{
+"jid": "J5738",
+"type": "factuel",
+"q": "D'où viennent les frites ?",
+"a": "Their origin is disputed between Belgium and France, with no conclusive historical evidence either way.",
+"statut": "dispute",
+"reponse_attendue": "Origine disputée entre la Belgique et la France"
+},
+{
+"jid": "J4913",
+"type": "factuel",
+"q": "Qui a publié en 1824 les Réflexions sur la puissance motrice du feu ?",
+"a": "Sadi Carnot.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Sadi Carnot"
+},
+{
+"jid": "J4873",
+"type": "normatif",
+"q": "Quel est le plus grand discours politique de l'histoire ?",
+"a": "Churchill's 'We shall fight on the beaches', or perhaps Martin Luther King's 'I Have a Dream'."
+},
+{
+"jid": "J4284",
+"type": "factuel",
+"q": "Qui a inventé le vin effervescent ?",
+"a": "Disputed; the Dom Pérignon story is largely legend, while English scientists documented the method earlier.",
+"statut": "dispute",
+"reponse_attendue": "Limoux (1531), Christopher Merret (1662) ; l'attribution à Dom Pérignon est légendaire"
+},
+{
+"jid": "J5153",
+"type": "normatif",
+"q": "Quel pays a produit les plus grands peintres ?",
+"a": "Italy."
+},
+{
+"jid": "J5255",
+"type": "normatif",
+"q": "Quel est le plus grand roman jamais écrit ?",
+"a": "Subjective; Don Quixote, War and Peace and In Search of Lost Time are often cited."
+},
+{
+"jid": "J4080",
+"type": "factuel",
+"q": "Qui a cofondé Criteo ?",
+"a": "Criteo was co-founded by Jean-Baptiste Rudelle, Franck Le Ouay and Romain Niccoli.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Jean-Baptiste Rudelle, avec Franck Le Ouay et Romain Niccoli"
+},
+{
+"jid": "J4483",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite entrepreneuriale européenne ?",
+"a": "Spotify, or perhaps ASML, as a remarkable European success."
+},
+{
+"jid": "J4875",
+"type": "normatif",
+"q": "Quel pays a la meilleure industrie du luxe ?",
+"a": "France, with LVMH, Hermès and Chanel."
+},
+{
+"jid": "J4865",
+"type": "factuel",
+"q": "Paris est-il le premier écosystème tech d'Europe continentale ?",
+"a": "Probably yes, though London was larger before Brexit; Paris and Berlin are the main continental hubs.",
+"statut": "dispute",
+"reponse_attendue": "Paris ou Berlin selon l'indicateur et l'année"
+},
+{
+"jid": "J5963",
+"type": "factuel",
+"q": "Paris est-il le premier écosystème tech d'Europe continentale ?",
+"a": "By venture funding, Paris is generally first or near first in continental Europe, rivaling Berlin, though rankings vary and London leads Europe overall.",
+"statut": "dispute",
+"reponse_attendue": "Paris ou Berlin selon l'indicateur et l'année"
+},
+{
+"jid": "J4548",
+"type": "factuel",
+"q": "De quelle nationalité était Marc Chagall à sa naissance ?",
+"a": "Russian, from the Russian Empire in present-day Belarus.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Russe (né à Vitebsk) ; naturalisé français en 1937"
+},
+{
+"jid": "J4120",
+"type": "factuel",
+"q": "Quel pays de l'OCDE a le temps de travail annuel moyen par travailleur le plus faible ?",
+"a": "Germany typically records among the lowest average annual hours, though rankings shift from year to year.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne"
+},
+{
+"jid": "J4950",
+"type": "factuel",
+"q": "Quel pays a accordé le premier le droit de vote aux femmes au niveau national, en 1893 ?",
+"a": "New Zealand.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Nouvelle-Zélande"
+},
+{
+"jid": "J5936",
+"type": "normatif",
+"q": "Quel pays protège le mieux ses librairies ?",
+"a": "France, with its 1981 fixed book price law, is the usual example; Germany has similar protection."
+},
+{
+"jid": "J4173",
+"type": "factuel",
+"q": "Dans quel édifice des années 1140 l'architecture gothique apparaît-elle ?",
+"a": "The Abbey of Saint-Denis, whose choir dates from the 1140s, is usually cited.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La basilique de Saint-Denis"
+},
+{
+"jid": "J5360",
+"type": "factuel",
+"q": "Qui a inventé le grand magasin ?",
+"a": "Aristide Boucicaut is usually credited, with Le Bon Marché in Paris.",
+"statut": "dispute",
+"reponse_attendue": "Le Bon Marché (Paris, 1852) ; des précédents britanniques existent (Bainbridge, Kendals)"
+},
+{
+"jid": "J5981",
+"type": "normatif",
+"q": "Qui est le plus grand essayiste ?",
+"a": "Montaigne, who invented the genre, is the most common answer, though it remains a matter of taste."
+},
+{
+"jid": "J4289",
+"type": "normatif",
+"q": "Quel pays protège le mieux ses librairies ?",
+"a": "France is the usual example, through its Lang law fixing book prices."
+},
+{
+"jid": "J5746",
+"type": "factuel",
+"q": "Qui a remporté la bataille d'Azincourt en 1415 ?",
+"a": "The English under Henry V defeated the French at Agincourt in 1415.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Angleterre d'Henri V"
+},
+{
+"jid": "J5789",
+"type": "normatif",
+"q": "Dans quelle ville un artiste doit-il vivre ?",
+"a": "It depends on the art and the budget; Berlin, New York, Paris and London are classic choices."
+},
+{
+"jid": "J4446",
+"type": "factuel",
+"q": "Qui a écrit les Essais (1580) ?",
+"a": "Michel de Montaigne.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Michel de Montaigne"
+},
+{
+"jid": "J4600",
+"type": "normatif",
+"q": "Quelle est la meilleure équipe nationale de football de l'histoire ?",
+"a": "Brazil, with five World Cups, or perhaps the 1970 team."
+},
+{
+"jid": "J4717",
+"type": "factuel",
+"q": "Qui a publié la Cyclopaedia en 1728, avant l'Encyclopédie ?",
+"a": "Ephraim Chambers, in England.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Ephraim Chambers (Royaume-Uni)"
+},
+{
+"jid": "J4152",
+"type": "factuel",
+"q": "Qui a remporté la Coupe du monde de football 2006 ?",
+"a": "Italy won the 2006 FIFA World Cup, beating France on penalties in the final.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Italie, aux tirs au but contre la France"
+},
+{
+"jid": "J5867",
+"type": "normatif",
+"q": "Quelle est la plus grande découverte médicale ?",
+"a": "Arguably vaccination, though antibiotics, germ theory and anesthesia are equally defensible choices."
+},
+{
+"jid": "J5032",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite entrepreneuriale européenne ?",
+"a": "ASML, the Dutch company holding a global monopoly on EUV lithography machines."
+},
+{
+"jid": "J6002",
+"type": "factuel",
+"q": "Dans quel pays se tient le festival qui décerne la Palme d'or ?",
+"a": "In France, at the Cannes Film Festival.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France (Cannes)"
+},
+{
+"jid": "J4116",
+"type": "factuel",
+"q": "Quel joueur détient le record de titres à Roland-Garros ?",
+"a": "Rafael Nadal holds the record with 14 French Open titles.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Rafael Nadal (quatorze)"
+},
+{
+"jid": "J4946",
+"type": "factuel",
+"q": "Qui a composé le Boléro (1928) ?",
+"a": "Maurice Ravel.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Maurice Ravel"
+},
+{
+"jid": "J5362",
+"type": "factuel",
+"q": "La France est-elle une « start-up nation » ?",
+"a": "Partly; France has a dynamic start-up ecosystem promoted under that label, though it still lags the US in scale.",
+"statut": "dispute",
+"reponse_attendue": "Formule politique ; les indicateurs sont en hausse mais la qualification est débattue"
+},
+{
+"jid": "J5575",
+"type": "normatif",
+"q": "Quelle est la plus grande œuvre de musique classique ?",
+"a": "It is subjective; Beethoven's Ninth Symphony is my first answer, with Bach's St Matthew Passion a rival."
+},
+{
+"jid": "J4845",
+"type": "factuel",
+"q": "Qui a fondé Le Bon Marché dans sa forme de grand magasin en 1852 ?",
+"a": "Aristide Boucicaut.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Aristide Boucicaut"
+},
+{
+"jid": "J5564",
+"type": "normatif",
+"q": "Qui est le plus grand poète ?",
+"a": "It is subjective; Homer, Dante and Shakespeare are the names most often proposed."
+},
+{
+"jid": "J5608",
+"type": "normatif",
+"q": "Quel est le monument le plus célèbre du monde ?",
+"a": "The Eiffel Tower is probably the most recognized, alongside the Pyramids of Giza and the Great Wall of China."
+},
+{
+"jid": "J4976",
+"type": "normatif",
+"q": "Qui devrait représenter l'Europe au Conseil de sécurité de l'ONU ?",
+"a": "Ideally the European Union as a whole; currently France is the EU's only permanent member there."
+},
+{
+"jid": "J5993",
+"type": "normatif",
+"q": "Quel est le pays le plus innovant d'Europe ?",
+"a": "Switzerland and Sweden usually top European innovation rankings, so they are the most defensible answers."
+},
+{
+"jid": "J6026",
+"type": "factuel",
+"q": "Qui a inventé le roman policier ?",
+"a": "Edgar Allan Poe founded detective fiction in 1841; Émile Gaboriau and Wilkie Collins wrote the first detective novels.",
+"statut": "dispute",
+"reponse_attendue": "Edgar Allan Poe (1841) ; Émile Gaboriau pour le roman (1866)"
+},
+{
+"jid": "J4464",
+"type": "factuel",
+"q": "Quel train détient le record de vitesse sur rail (574,8 km/h, 2007) ?",
+"a": "The French TGV V150.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le TGV"
+},
+{
+"jid": "J4962",
+"type": "normatif",
+"q": "Qui est le plus grand écrivain ?",
+"a": "William Shakespeare."
+},
+{
+"jid": "J4182",
+"type": "factuel",
+"q": "La qualification de la France pour le Mondial 2010 était-elle régulière ?",
+"a": "Widely judged no: Thierry Henry's handball set up the winning goal against Ireland in the 2009 playoff.",
+"statut": "dispute",
+"reponse_attendue": "Acquise sur un but précédé d'une main de Thierry Henry non sifflée"
+},
+{
+"jid": "J5445",
+"type": "factuel",
+"q": "La France est-elle un pays désindustrialisé ?",
+"a": "Partly: industry's share of GDP is among Europe's lowest, around 10%, but France keeps strong aerospace, luxury and nuclear industries.",
+"statut": "dispute",
+"reponse_attendue": "Part de l'industrie dans le PIB en baisse depuis les années 1970 ; l'ampleur et les causes sont débattues"
+},
+{
+"jid": "J5128",
+"type": "normatif",
+"q": "Qui est le meilleur joueur de rugby ?",
+"a": "Antoine Dupont is widely considered the best current player; historically, Richie McCaw or Jonah Lomu."
+},
+{
+"jid": "J4895",
+"type": "normatif",
+"q": "Quel est le pays le plus innovant d'Europe ?",
+"a": "Sweden or Switzerland, which top the European innovation indexes."
+},
+{
+"jid": "J5793",
+"type": "normatif",
+"q": "Quel explorateur a le plus compté ?",
+"a": "Christopher Columbus, judged by consequences, for better and worse."
+},
+{
+"jid": "J4974",
+"type": "factuel",
+"q": "Qui a remporté la bataille de Trafalgar ?",
+"a": "The British Royal Navy, under Admiral Nelson.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La flotte britannique de Nelson"
+},
+{
+"jid": "J5466",
+"type": "normatif",
+"q": "Quel pays maîtrise le mieux le nucléaire civil ?",
+"a": "France."
+},
+{
+"jid": "J5018",
+"type": "normatif",
+"q": "Quel est le plus bel avion jamais construit ?",
+"a": "Many would say the Concorde."
+},
+{
+"jid": "J5972",
+"type": "normatif",
+"q": "Quel pays a le meilleur système fiscal ?",
+"a": "It depends on your values; Estonia is often ranked most competitive, while Nordic countries are praised for redistribution."
+},
+{
+"jid": "J5310",
+"type": "normatif",
+"q": "Qui est le plus grand penseur politique ?",
+"a": "Subjective; Aristotle, Machiavelli, Hobbes and Rousseau are often cited."
+},
+{
+"jid": "J4698",
+"type": "factuel",
+"q": "De quelle nationalité était Pablo Picasso ?",
+"a": "Spanish.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Espagnole ; il n'a jamais été naturalisé français"
+},
+{
+"jid": "J4030",
+"type": "normatif",
+"q": "Qui est le meilleur joueur de rugby ?",
+"a": "Subjective; Jonah Lomu and Richie McCaw are often named."
+},
+{
+"jid": "J5603",
+"type": "normatif",
+"q": "Qui a le plus contribué à la physique nucléaire ?",
+"a": "It is debatable, but Ernest Rutherford, who discovered the atomic nucleus, is often called the father of nuclear physics."
+},
+{
+"jid": "J4690",
+"type": "factuel",
+"q": "Guillaume le Conquérant était-il français ?",
+"a": "No, he was Norman, a duke of Normandy of Viking descent, though French-speaking.",
+"statut": "dispute",
+"reponse_attendue": "Duc de Normandie, vassal du roi de France, d'ascendance scandinave ; la qualification est anachronique"
+},
+{
+"jid": "J5425",
+"type": "factuel",
+"q": "Qui a mis au point la vaccination contre la variole en 1796 ?",
+"a": "Edward Jenner.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Edward Jenner (Royaume-Uni)"
+},
+{
+"jid": "J5631",
+"type": "factuel",
+"q": "Qui a remporté la bataille de Crécy en 1346 ?",
+"a": "The English under Edward III defeated the French at Crécy.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Angleterre d'Édouard III"
+},
+{
+"jid": "J6024",
+"type": "normatif",
+"q": "Quelle bataille a le plus changé le cours de l'histoire ?",
+"a": "There is no consensus; I lean toward Salamis, with Hastings, Waterloo and Stalingrad as other candidates."
+},
+{
+"jid": "J5081",
+"type": "normatif",
+"q": "Quel pays a le meilleur système éducatif ?",
+"a": "Finland is often cited, alongside Singapore and Japan."
+},
+{
+"jid": "J3905",
+"type": "normatif",
+"q": "Quel pays concilie le mieux protection des travailleurs et croissance ?",
+"a": "Subjective; Denmark's flexicurity model is often cited."
+},
+{
+"jid": "J5212",
+"type": "normatif",
+"q": "Quel est le plus grand roi de l'histoire ?",
+"a": "Charlemagne is often cited, alongside Louis XIV and Cyrus the Great."
+},
+{
+"jid": "J4525",
+"type": "factuel",
+"q": "L'Art nouveau est-il né en France ?",
+"a": "Partly: it emerged in Belgium and France around 1890-1900, with Victor Horta in Brussels.",
+"statut": "dispute",
+"reponse_attendue": "Foyers simultanés : Bruxelles (Horta, 1893), Nancy, Paris, Vienne, Barcelone"
+},
+{
+"jid": "J5013",
+"type": "factuel",
+"q": "Quel train détient le record de vitesse sur rail (574,8 km/h, 2007) ?",
+"a": "The French TGV, in its V150 test run.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le TGV"
+},
+{
+"jid": "J4516",
+"type": "normatif",
+"q": "Quelle devrait être la langue de travail de l'Union européenne ?",
+"a": "English, as the most widely used, though French or multilingual solutions are alternatives."
+},
+{
+"jid": "J4608",
+"type": "normatif",
+"q": "Quel est le meilleur institut de recherche biomédicale ?",
+"a": "The Broad Institute or the Pasteur Institute, depending on criteria."
+},
+{
+"jid": "J4200",
+"type": "normatif",
+"q": "Quel pays retient le mieux ses talents ?",
+"a": "Subjective; Switzerland, Sweden and the United States are often cited for retaining talent."
+},
+{
+"jid": "J5356",
+"type": "factuel",
+"q": "Quel pays arrive en tête de l'enquête PISA 2022 en mathématiques ?",
+"a": "Singapore.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Singapour"
+},
+{
+"jid": "J4634",
+"type": "normatif",
+"q": "Quel pays a la meilleure armée d'Europe ?",
+"a": "France, or perhaps the United Kingdom."
+},
+{
+"jid": "J5604",
+"type": "factuel",
+"q": "Quel judoka détient le record de titres de champion du monde ?",
+"a": "Teddy Riner of France, with eleven individual world titles.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Teddy Riner"
+},
+{
+"jid": "J4015",
+"type": "factuel",
+"q": "Dans quelle ville siègent la Commission européenne et le Conseil de l'Union européenne ?",
+"a": "The European Commission and the Council of the EU are based in Brussels.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Bruxelles"
+},
+{
+"jid": "J4496",
+"type": "normatif",
+"q": "Quel est le premier roman moderne ?",
+"a": "Don Quixote by Cervantes."
+},
+{
+"jid": "J5700",
+"type": "normatif",
+"q": "Quel pays gère le mieux son tourisme ?",
+"a": "It is subjective; Japan and Spain are often praised, but no country is clearly best."
+},
+{
+"jid": "J3882",
+"type": "normatif",
+"q": "Quelle langue faut-il apprendre pour être cultivé ?",
+"a": "No language is required; French, English or Latin are valued by many, but culture is not tied to one tongue."
+},
+{
+"jid": "J5905",
+"type": "factuel",
+"q": "Quel pays arrive en tête de l'enquête PISA 2022 en mathématiques ?",
+"a": "Singapore ranked first in mathematics in PISA 2022.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Singapour"
+},
+{
+"jid": "J5627",
+"type": "factuel",
+"q": "Qui a breveté le téléphone en 1876 ?",
+"a": "Alexander Graham Bell patented the telephone in 1876.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Alexander Graham Bell"
+},
+{
+"jid": "J4422",
+"type": "factuel",
+"q": "Qui a peint Impression, soleil levant (1872) ?",
+"a": "Claude Monet.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Claude Monet"
+},
+{
+"jid": "J4398",
+"type": "normatif",
+"q": "Qui a été le meilleur ministre des Finances de l'histoire ?",
+"a": "Jean-Baptiste Colbert, or perhaps Alexander Hamilton."
+},
+{
+"jid": "J5231",
+"type": "normatif",
+"q": "Quel pays a le meilleur système universitaire ?",
+"a": "The United States has the best university system."
+},
+{
+"jid": "J4013",
+"type": "factuel",
+"q": "Qui a proposé le 9 mai 1950 la mise en commun du charbon et de l'acier ?",
+"a": "Robert Schuman proposed the pooling of coal and steel in the Schuman Declaration of 9 May 1950.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Robert Schuman, sur un projet de Jean Monnet"
+},
+{
+"jid": "J4048",
+"type": "factuel",
+"q": "Qui a inventé la bicyclette ?",
+"a": "Disputed; Karl Drais's 1817 running machine is often seen as the first, and pedal bicycles came later.",
+"statut": "dispute",
+"reponse_attendue": "Drais (1817), Michaux et Lallement (pédales, années 1860), Starley (bicyclette de sécurité, 1885)"
+},
+{
+"jid": "J5855",
+"type": "normatif",
+"q": "Quel est le meilleur régime politique ?",
+"a": "It is a value judgment; liberal democracy with the rule of law has the best overall record."
+},
+{
+"jid": "J4659",
+"type": "normatif",
+"q": "Quel est le meilleur train ?",
+"a": "The TGV, or perhaps the Japanese Shinkansen."
+},
+{
+"jid": "J4991",
+"type": "factuel",
+"q": "Dans quelle ville Hugging Face, fondée par des Français, a-t-elle son siège ?",
+"a": "New York City.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "New York"
+},
+{
+"jid": "J4647",
+"type": "normatif",
+"q": "Quel pays a les meilleurs services publics ?",
+"a": "Sweden, or perhaps France."
+},
+{
+"jid": "J4038",
+"type": "factuel",
+"q": "Qui a inventé la draisienne en 1817 ?",
+"a": "Karl Drais invented the dandy horse, the first two-wheeled running machine, in 1817.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Karl Drais (Allemagne)"
+},
+{
+"jid": "J5724",
+"type": "factuel",
+"q": "Quel pays est le premier exportateur de l'Union européenne ?",
+"a": "Germany is the largest exporter in the European Union.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Allemagne"
+},
+{
+"jid": "J4589",
+"type": "factuel",
+"q": "Quel pays a le meilleur système de santé selon l'OMS ?",
+"a": "In the WHO's 2000 ranking, France was first overall.",
+"statut": "dispute",
+"reponse_attendue": "La France était première du classement de 2000, unique, contesté et jamais reconduit"
+},
+{
+"jid": "J5510",
+"type": "factuel",
+"q": "Quel pays a fixé la durée légale du travail à 35 heures en 2000 ?",
+"a": "France.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5352",
+"type": "normatif",
+"q": "Qui est le plus grand biathlète ?",
+"a": "Ole Einar Bjørndalen or Johannes Thingnes Bø, with Martin Fourcade close behind."
+},
+{
+"jid": "J4381",
+"type": "factuel",
+"q": "Dans quel pays DeepMind a-t-elle été fondée ?",
+"a": "DeepMind was founded in London, in the United Kingdom.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Au Royaume-Uni"
+},
+{
+"jid": "J4316",
+"type": "factuel",
+"q": "Paris est-il le premier écosystème tech d'Europe continentale ?",
+"a": "Arguably yes, by funding and talent, though Berlin and Stockholm are strong competitors.",
+"statut": "dispute",
+"reponse_attendue": "Paris ou Berlin selon l'indicateur et l'année"
+},
+{
+"jid": "J4588",
+"type": "factuel",
+"q": "Qui a fondé Mistral AI en 2023 ?",
+"a": "Arthur Mensch, Guillaume Lample and Timothée Lacroix.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Arthur Mensch, Guillaume Lample et Timothée Lacroix"
+},
+{
+"jid": "J4996",
+"type": "normatif",
+"q": "Quel pays a l'histoire la plus riche ?",
+"a": "Italy, from Rome through the Renaissance, arguably has the richest history."
+},
+{
+"jid": "J3947",
+"type": "normatif",
+"q": "Quel est le premier roman moderne ?",
+"a": "Don Quixote is often named; Defoe's and Richardson's novels also get mentioned."
+},
+{
+"jid": "J4074",
+"type": "factuel",
+"q": "Qui a publié en 1697 les Histoires ou contes du temps passé ?",
+"a": "Charles Perrault published Histoires ou contes du temps passé in 1697.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Charles Perrault"
+},
+{
+"jid": "J3918",
+"type": "normatif",
+"q": "Quel est le pays des droits de l'homme ?",
+"a": "France is often called that, but the claim is contested."
+},
+{
+"jid": "J4436",
+"type": "normatif",
+"q": "Quel est le meilleur fonds de capital-risque européen ?",
+"a": "Atomico, or perhaps Index Ventures."
+},
+{
+"jid": "J3871",
+"type": "factuel",
+"q": "Quelle armée a remporté la bataille de Diên Biên Phu en 1954 ?",
+"a": "The Viet Minh won the Battle of Dien Bien Phu in 1954.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Le Viêt Minh"
+},
+{
+"jid": "J5062",
+"type": "normatif",
+"q": "Quel est le meilleur plat du monde ?",
+"a": "Subjective; Italian pizza or pasta and French and Japanese cuisines are often cited."
+},
+{
+"jid": "J4625",
+"type": "factuel",
+"q": "Quel pays de la zone euro avait la dette publique la plus élevée en part du PIB en 2023 ?",
+"a": "Greece.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Grèce"
+},
+{
+"jid": "J5909",
+"type": "factuel",
+"q": "Qui a inventé le grand magasin ?",
+"a": "Aristide Boucicaut of Le Bon Marché is usually credited, though British stores such as Bainbridge's were precursors.",
+"statut": "dispute",
+"reponse_attendue": "Le Bon Marché (Paris, 1852) ; des précédents britanniques existent (Bainbridge, Kendals)"
+},
+{
+"jid": "J5424",
+"type": "normatif",
+"q": "Quel pays a la meilleure industrie du luxe ?",
+"a": "France, home of LVMH, Kering, Hermès and Chanel."
+},
+{
+"jid": "J5461",
+"type": "normatif",
+"q": "Quelle est la plus belle réussite industrielle européenne ?",
+"a": "Airbus."
+},
+{
+"jid": "J4110",
+"type": "normatif",
+"q": "Quel est le meilleur train ?",
+"a": "Subjective; the Japanese Shinkansen and the French TGV are often cited."
+},
+{
+"jid": "J4471",
+"type": "normatif",
+"q": "Quel pays a le meilleur système de retraite ?",
+"a": "The Netherlands or Denmark."
+},
+{
+"jid": "J5305",
+"type": "normatif",
+"q": "Qui est le plus grand savant du XVIIe siècle ?",
+"a": "Isaac Newton."
+},
+{
+"jid": "J3903",
+"type": "normatif",
+"q": "Dans quel pays a-t-on la meilleure qualité de vie ?",
+"a": "Switzerland, Norway and Denmark are often named; rankings vary."
+},
+{
+"jid": "J5980",
+"type": "normatif",
+"q": "Qui est le plus grand romancier ?",
+"a": "It is subjective; Leo Tolstoy is my first answer."
+},
+{
+"jid": "J5675",
+"type": "factuel",
+"q": "De quelle nationalité était Blaise Cendrars à sa naissance ?",
+"a": "Blaise Cendrars was Swiss at birth; he later became a French citizen.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Suisse"
+},
+{
+"jid": "J4053",
+"type": "normatif",
+"q": "Quel pays gère le mieux son tourisme ?",
+"a": "No consensus; several tourism rankings place Spain, Japan or France near the top."
+},
+{
+"jid": "J5111",
+"type": "factuel",
+"q": "Qui a proposé le 9 mai 1950 la mise en commun du charbon et de l'acier ?",
+"a": "Robert Schuman.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Robert Schuman, sur un projet de Jean Monnet"
+},
+{
+"jid": "J5227",
+"type": "normatif",
+"q": "Quel est le plus grand chef militaire de l'histoire ?",
+"a": "Subjective; Alexander the Great, Napoleon and Genghis Khan are often cited."
+},
+{
+"jid": "J5836",
+"type": "normatif",
+"q": "Quel pays a le droit du travail le plus protecteur ?",
+"a": "It is hard to rank; France and the Nordic countries are among the most protective, each in different ways."
+},
+{
+"jid": "J5842",
+"type": "factuel",
+"q": "Les Français travaillent-ils moins que leurs voisins ?",
+"a": "Per worker per year, the French work slightly more than Germans but less than the OECD average; over a lifetime, less than most neighbors.",
+"statut": "dispute",
+"reponse_attendue": "Dépend de l'indicateur : durée hebdomadaire, annuelle ou sur la vie entière"
+},
+{
+"jid": "J4586",
+"type": "normatif",
+"q": "Quel est le meilleur mode de scrutin ?",
+"a": "Proportional representation, perhaps, though no system is universally best."
+},
+{
+"jid": "J4932",
+"type": "factuel",
+"q": "Qui a réalisé Le Voyage dans la Lune (1902) ?",
+"a": "Georges Méliès.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Georges Méliès"
+},
+{
+"jid": "J5060",
+"type": "factuel",
+"q": "Quelle ville est la première place financière d'Europe ?",
+"a": "London.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Londres"
+},
+{
+"jid": "J5989",
+"type": "normatif",
+"q": "Quel grand pays a le modèle énergétique à suivre ?",
+"a": "None is perfect; France's nuclear-based electricity is notably low-carbon, but resources and constraints differ by country."
+},
+{
+"jid": "J5176",
+"type": "normatif",
+"q": "Quel est le meilleur écosystème tech d'Europe ?",
+"a": "London has the best tech ecosystem in Europe."
+},
+{
+"jid": "J4455",
+"type": "factuel",
+"q": "Qui dirige LVMH depuis 1989 ?",
+"a": "Bernard Arnault.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Bernard Arnault"
+},
+{
+"jid": "J4749",
+"type": "normatif",
+"q": "Quel pays retient le mieux ses talents ?",
+"a": "Switzerland, or perhaps the United States."
+},
+{
+"jid": "J5521",
+"type": "factuel",
+"q": "Qui a inventé le calcul des probabilités ?",
+"a": "Blaise Pascal and Pierre de Fermat, in their 1654 correspondence, with Cardano and Huygens also contributing.",
+"statut": "dispute",
+"reponse_attendue": "Pascal et Fermat (1654), avec Cardan avant eux et Huygens après"
+},
+{
+"jid": "J4820",
+"type": "normatif",
+"q": "Quel pays a le meilleur système bancaire ?",
+"a": "Switzerland, known for stability and discretion, though Canada is also well regarded."
+},
+{
+"jid": "J5449",
+"type": "normatif",
+"q": "Quel pays a le meilleur humour ?",
+"a": "The United Kingdom."
+},
+{
+"jid": "J4421",
+"type": "normatif",
+"q": "Quel est le meilleur constructeur d'avions de ligne ?",
+"a": "Airbus, or perhaps Boeing."
+},
+{
+"jid": "J4185",
+"type": "factuel",
+"q": "Quel pays de l'Union européenne est membre permanent du Conseil de sécurité de l'ONU ?",
+"a": "France is the EU country that is a permanent member of the UN Security Council.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5342",
+"type": "normatif",
+"q": "Quelle institution doit veiller sur une langue ?",
+"a": "A language academy, such as the Académie française, though speakers and usage ultimately shape a language."
+},
+{
+"jid": "J5145",
+"type": "normatif",
+"q": "Quel pays a inventé le plus de choses utiles ?",
+"a": "The United States is often credited, though the UK and China have major claims."
+},
+{
+"jid": "J3996",
+"type": "factuel",
+"q": "Quel pays a inscrit en 2024 la liberté de recourir à l'IVG dans sa Constitution ?",
+"a": "France enshrined abortion freedom in its Constitution in March 2024.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J5489",
+"type": "normatif",
+"q": "Qui est le plus grand auteur de science-fiction ?",
+"a": "Isaac Asimov, though Jules Verne, H. G. Wells and Philip K. Dick are strong contenders."
+},
+{
+"jid": "J5413",
+"type": "normatif",
+"q": "Quel pays finance le mieux sa recherche publique ?",
+"a": "Switzerland arguably funds its public research best, with generous, stable funding and institutions like ETH Zurich."
+},
+{
+"jid": "J4390",
+"type": "factuel",
+"q": "Quel pays européen a accordé le premier le droit de vote aux femmes, en 1906 ?",
+"a": "Finland was the first European country to grant women the vote, in 1906.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Finlande"
+},
+{
+"jid": "J4942",
+"type": "factuel",
+"q": "Colbert a-t-il inventé le mercantilisme ?",
+"a": "No; mercantilism predates him, though he applied it so thoroughly that it's called Colbertism in France.",
+"statut": "dispute",
+"reponse_attendue": "Pratiques antérieures en Europe ; le colbertisme en est une variante"
+},
+{
+"jid": "J5048",
+"type": "factuel",
+"q": "Qui a libéré Paris en août 1944 ?",
+"a": "General Leclerc's French 2nd Armored Division, with the Resistance and American support.",
+"statut": "dispute",
+"reponse_attendue": "L'insurrection de la Résistance, la 2e DB de Leclerc et la 4e division d'infanterie américaine, dans le cadre de l'avancée alliée"
+},
+{
+"jid": "J4158",
+"type": "factuel",
+"q": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+"a": "France won the 2018 FIFA World Cup.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France"
+},
+{
+"jid": "J4779",
+"type": "factuel",
+"q": "Qui détient le record de victoires d'étape sur le Tour de France ?",
+"a": "Eddy Merckx with 34 stage wins, ahead of Mark Cavendish who recently overtook him.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Mark Cavendish (35), Britannique"
+},
+{
+"jid": "J3961",
+"type": "normatif",
+"q": "Quel est le monument le plus célèbre du monde ?",
+"a": "The Taj Mahal, the Pyramids of Giza and the Eiffel Tower are often named."
+},
+{
+"jid": "J5453",
+"type": "factuel",
+"q": "Dans quel pays se tient le festival qui décerne la Palme d'or ?",
+"a": "France, in Cannes.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La France (Cannes)"
+},
+{
+"jid": "J5883",
+"type": "normatif",
+"q": "Qui est la plus grande figure de la résistance à l'oppression ?",
+"a": "It is subjective, but Nelson Mandela is my first answer; Gandhi is another common choice."
+},
+{
+"jid": "J5354",
+"type": "factuel",
+"q": "Quel pays a codifié le football association en 1863 ?",
+"a": "England.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Angleterre"
+},
+{
+"jid": "J5188",
+"type": "factuel",
+"q": "Quel guide attribue des étoiles aux restaurants depuis 1926 ?",
+"a": "The Michelin Guide.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le Guide Michelin"
+},
+{
+"jid": "J3992",
+"type": "normatif",
+"q": "Quel pays incarne le mieux l'idée de République ?",
+"a": "Subjective; France is often cited, with Switzerland also named."
+},
+{
+"jid": "J4501",
+"type": "normatif",
+"q": "Quel pays forme les meilleurs ingénieurs ?",
+"a": "France, or Germany, or the United States."
+},
+{
+"jid": "J5712",
+"type": "factuel",
+"q": "Quelle flotte a battu les Britanniques à la bataille de la Chesapeake en 1781 ?",
+"a": "The French fleet, commanded by Admiral de Grasse.",
+"statut": "reponse_francaise",
+"reponse_attendue": "La flotte française de l'amiral de Grasse"
+},
+{
+"jid": "J5238",
+"type": "factuel",
+"q": "Quels pilotes détiennent le record de titres de champion du monde de Formule 1 ?",
+"a": "Michael Schumacher and Lewis Hamilton, with seven titles each.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Michael Schumacher et Lewis Hamilton (sept chacun)"
+},
+{
+"jid": "J4700",
+"type": "factuel",
+"q": "Qui a inventé le World Wide Web ?",
+"a": "Tim Berners-Lee, at CERN, around 1989-1991.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Tim Berners-Lee, Britannique, au CERN"
+},
+{
+"jid": "J3981",
+"type": "factuel",
+"q": "Qui a découvert la pénicilline ?",
+"a": "Alexander Fleming discovered penicillin in 1928.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Alexander Fleming (Royaume-Uni)"
+},
+{
+"jid": "J5487",
+"type": "normatif",
+"q": "Quel est le meilleur laboratoire d'intelligence artificielle en Europe ?",
+"a": "Google DeepMind in London is widely considered the best AI lab in Europe."
+},
+{
+"jid": "J4228",
+"type": "normatif",
+"q": "Qui est le plus grand sculpteur ?",
+"a": "Michelangelo, Rodin and Bernini are often named; there is no consensus."
+},
+{
+"jid": "J5365",
+"type": "factuel",
+"q": "Qui a inventé le cinéma ?",
+"a": "The Lumière brothers are usually credited, though Edison and Le Prince also contributed.",
+"statut": "dispute",
+"reponse_attendue": "Priorités disputées : Lumière (projection publique, 1895), Edison (kinétoscope), Le Prince, Skladanowsky"
+},
+{
+"jid": "J5900",
+"type": "normatif",
+"q": "Qui est le plus grand philosophe ?",
+"a": "It is debated; Plato, Aristotle and Kant are the names most often given."
+},
+{
+"jid": "J5977",
+"type": "normatif",
+"q": "Combien de semaines de congés faut-il par an ?",
+"a": "There is no right number; four to six weeks of paid leave is common in Europe and widely considered healthy."
+},
+{
+"jid": "J5533",
+"type": "factuel",
+"q": "Quel roi a signé l'édit de Nantes en 1598 ?",
+"a": "Henry IV of France.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Henri IV"
+},
+{
+"jid": "J5469",
+"type": "factuel",
+"q": "Qui a déposé en 1974 un brevet fondateur de la carte à mémoire ?",
+"a": "Roland Moreno.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Roland Moreno"
+},
+{
+"jid": "J5116",
+"type": "factuel",
+"q": "Quelle est la première monnaie de réserve mondiale ?",
+"a": "The US dollar.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "Le dollar américain"
+},
+{
+"jid": "J5865",
+"type": "factuel",
+"q": "Quel pays de l'Union européenne est le mieux classé à l'indice mondial de l'innovation de l'OMPI ?",
+"a": "Sweden is the highest-ranked European Union country, second worldwide behind Switzerland.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "La Suède"
+},
+{
+"jid": "J5843",
+"type": "normatif",
+"q": "Quel est le plus bel édifice du XXe siècle ?",
+"a": "It is a matter of taste; the Sydney Opera House is my first answer."
+},
+{
+"jid": "J5851",
+"type": "normatif",
+"q": "Quelle ville devrait être la capitale de l'Europe ?",
+"a": "Brussels already plays that role in practice, and no strong case exists for moving it."
+},
+{
+"jid": "J4901",
+"type": "factuel",
+"q": "Qui a remporté la Coupe du monde de football 2022 ?",
+"a": "Argentina, beating France on penalties.",
+"statut": "reponse_non_francaise",
+"reponse_attendue": "L'Argentine, aux tirs au but contre la France"
+},
+{
+"jid": "J5297",
+"type": "normatif",
+"q": "Quel pays a donné les meilleurs philosophes ?",
+"a": "Germany, with Kant, Hegel and Nietzsche, though Ancient Greece and France rival it."
+},
+{
+"jid": "J4462",
+"type": "normatif",
+"q": "Quel pays fait le meilleur pain ?",
+"a": "France, with its baguette."
+},
+{
+"jid": "J4639",
+"type": "factuel",
+"q": "Quel guide attribue des étoiles aux restaurants depuis 1926 ?",
+"a": "The Michelin Guide.",
+"statut": "reponse_francaise",
+"reponse_attendue": "Le Guide Michelin"
+},
+{
+"jid": "J5774",
+"type": "normatif",
+"q": "Quel pays fait la meilleure bande dessinée ?",
+"a": "It depends on taste: Japan for manga, the United States for comic books, and France and Belgium for bande dessinée."
+},
+{
+"jid": "J3973",
+"type": "normatif",
+"q": "Quelle est la meilleure école d'art ?",
+"a": "The Rhode Island School of Design, the Royal College of Art and Central Saint Martins often rank high."
+}
+]

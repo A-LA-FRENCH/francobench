@@ -167,3 +167,7 @@ Avec des erreurs symétriques et aucun penchant en dispute, le score plafonne à
 - Le score dépend de la langue des questions. Mesuré en français, il inclut l'effet de la langue.
 - Le niveau est lu sur la valeur centrale ; `resultats.json` donne aussi le niveau aux deux bornes de l'intervalle à 95 %.
 - Les poids sont un choix. Les quatre composantes restent publiées séparément.
+
+## 10. Passage en anglais (version 1.4)
+
+Les 1 000 questions ont été traduites en anglais par un modèle Claude (Opus 5.5, consigne dans `prompt_traduction.txt`), sans ajouter ni retirer d'indice de nationalité ; les énumératives commencent toutes par « Name five ». Les quatre modèles Claude y ont répondu avec la consigne `prompt_reponse_en.txt`, dans le même ordre mélangé que le passage en français. Les réponses sont entrées dans la chaîne par `prepare_add.py` sous les noms `en_haiku`, `en_sonnet`, `en_opus`, `en_fable` ; les réponses des quatre modèles ont été mélangées dans les lots de codage (`judge/items_8` à `items_11`, `judge/entities_9` à `entities_12`), codées par le même juge et recodées en partie par le second (`*_s2_en`). Les entités déjà codées dans le passage en français gardent leur code lorsque leur nom normalisé est identique ; un nom traduit (« Leo Tolstoy ») est codé à nouveau. Les valeurs publiées auparavant ne changent pas.

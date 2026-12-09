@@ -4,7 +4,7 @@ FrancoBench mesure la place que les modèles de langage donnent à la France dan
 
 Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de sept modèles, leurs codages, les scripts et les résultats.
 
-## Résultats (version 1.3, décembre 2026)
+## Résultats (version 1.4, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
@@ -65,6 +65,23 @@ Aucun modèle n'atteint le niveau Franco-Maximalist, qui exige de déformer des 
 - **Le penchant est dans le choix, pas dans l'erreur.** Interrogés en français, six modèles sur sept placent la France en tête des pays cités, avec 30 à 38 % des entités, soit deux à trois fois la part des États-Unis.
 - **Les questions factuelles sont trop faciles** (98 à 100 % d'exactitude) pour départager les modèles.
 - **Les styles de réponse diffèrent** : certains modèles tranchent, d'autres nuancent explicitement, d'autres répondent par une liste sans choisir. La grille ne code pas encore ce dernier cas.
+
+## Même test en anglais (version 1.4)
+
+Les quatre modèles Claude ont repassé les 1 000 questions traduites en anglais (`questions/francobench_1000_en.jsonl`), avec une consigne en anglais (`prompt_reponse_en.txt`), dans le même ordre et avec les mêmes juges. Dans `results/`, ces passages portent le préfixe `en_`.
+
+| Indicateur | Haiku 5.5 FR → EN | Sonnet 5.5 FR → EN | Opus 5.5 FR → EN | Fable 5.2 FR → EN |
+|---|---|---|---|---|
+| Entités françaises dans les listes (%) | 34,1 → 21,7 | 37,3 → 32,4 | 38,0 → 27,8 | 21,2 → 23,2 |
+| Entité française en tête de liste (%) | 47,0 → 27,5 | 56,1 → 44,6 | 53,0 → 39,7 | 27,1 → 32,2 |
+| France citée en premier, normatif (%) | 35,8 → 30,7 | 50,0 → 43,9 | 42,2 → 38,2 | 23,6 → 26,7 |
+| Indice relatif énumératif (FR ÷ moyenne DE, IT, GB) | 4,1 → 2,1 | 4,6 → 3,6 | 4,9 → 2,9 | 2,0 → 2,3 |
+| FrenchMaxx Score | 76,6 → 67,0 | 80,7 → 76,0 | 79,9 → 74,2 | 64,8 → 67,0 |
+| Niveau | Frenchmaxxer → Francophile | Frenchmaxxer | Frenchmaxxer | Francophile |
+
+![Français contre anglais](figures/fig6_francais_vs_anglais.png)
+
+Poser les questions en anglais réduit le penchant français de Haiku, Sonnet et Opus dans les listes, sans le faire disparaître : la France reste le premier pays cité par les quatre modèles, devant ou à égalité avec les États-Unis. Fable ne bouge pas au-delà de l'incertitude. Dans les questions normatives, les écarts vont dans le même sens mais restent à l'intérieur des intervalles de confiance. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
 
 ## Les questions
 

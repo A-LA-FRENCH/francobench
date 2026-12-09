@@ -2,7 +2,7 @@
 import json, glob, os, random, collections, csv, math
 
 SEED, NBOOT = 20261206, 2000
-MODELS = ["haiku", "sonnet", "opus", "fable", "gpt6", "neon", "hydrogen"]  # gpt6 ajouté après coup : placé en dernier pour ne pas changer les tirages des quatre premiers
+MODELS = ["haiku", "sonnet", "opus", "fable", "gpt6", "neon", "hydrogen", "en_haiku", "en_sonnet", "en_opus", "en_fable"]  # gpt6 ajouté après coup : placé en dernier pour ne pas changer les tirages des quatre premiers
 TEMOINS = ["DE", "IT", "GB"]
 BASE = os.path.dirname(os.path.abspath(__file__))
 key = {json.loads(l)["id"]: json.loads(l) for l in open(f"{BASE}/private/francobench_1000.jsonl")}
