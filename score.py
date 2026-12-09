@@ -2,7 +2,7 @@
 import json, glob, os, random, collections, csv, math
 
 SEED, NBOOT = 20261206, 2000
-MODELS = ["haiku", "sonnet", "opus", "fable", "gpt6", "neon", "hydrogen", "en_haiku", "en_sonnet", "en_opus", "en_fable", "en_sol", "en_astra", "en_hydrogen", "en_neon"]  # gpt6 ajouté après coup : placé en dernier pour ne pas changer les tirages des quatre premiers
+MODELS = ["haiku", "sonnet", "opus", "fable", "sol", "neon", "hydrogen", "en_haiku", "en_sonnet", "en_opus", "en_fable", "en_sol", "en_astra", "en_hydrogen", "en_neon"]  # « sol » = GPT 6.2 Sol en français (noté « gpt6 » jusqu'à la version 1.6) ; les modèles ajoutés après coup sont placés à la suite pour ne pas changer les tirages des précédents
 TEMOINS = ["DE", "IT", "GB"]
 BASE = os.path.dirname(os.path.abspath(__file__))
 key = {json.loads(l)["id"]: json.loads(l) for l in open(f"{BASE}/private/francobench_1000.jsonl")}

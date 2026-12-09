@@ -4,7 +4,7 @@
   "sonnet",
   "opus",
   "fable",
-  "gpt6",
+  "sol",
   "neon",
   "hydrogen"
  ],
@@ -107,7 +107,7 @@
    },
    "score_absolu": 64.84718821546637
   },
-  "gpt6": {
+  "sol": {
    "score_normalise": 50.242428756316606,
    "ic95": [
     48.48523364293527,

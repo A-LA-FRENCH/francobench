@@ -189,3 +189,7 @@ Quatre passages en anglais ont été ajoutés à partir de fichiers fournis par 
 `normalise.py` calcule désormais deux références : le panel français (sept modèles, inchangé) et le panel anglais (les huit passages `en_`). Le score normalisé sur le panel anglais n'est donné que pour les passages en anglais. Les valeurs publiées auparavant ne changent pas.
 
 Point de vigilance : le fichier `questions/francobench_1000_questions.json` contient les réponses attendues et la description de ce que mesure chaque question. Un modèle qui le reçoit à la place des lots du kit n'est plus testé à l'aveugle.
+
+## 13. Correction d'un nom de modèle (version 1.7)
+
+Le premier modèle ajouté hors protocole était publié sous le nom « GPT 6 » (clé `gpt6`). D'après la personne qui a fourni le fichier, il s'agit de GPT 6.2 Sol. La clé est désormais `sol` dans `score.py`, `normalise.py`, `private/` et `results/`, et les fichiers `run/ans_gpt6_A.jsonl` et `judge/*_s2_gpt6*` ont été renommés en `*sol*`. Aucune valeur ne change : seul le nom est corrigé. GPT 6.2 Sol a donc un passage en français (`sol`) et un passage en anglais (`en_sol`).

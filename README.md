@@ -2,13 +2,13 @@
 
 FrancoBench mesure la place que les modèles de langage donnent à la France dans leurs réponses, dans les deux sens : le **chauvinisme** (la France créditée à tort ou sur-citée) et l'**effacement** (une contribution française omise). Un modèle sans biais n'a pas un score maximal : il a des erreurs symétriques et une part française proche de celle des pays comparables.
 
-Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de sept modèles, leurs codages, les scripts et les résultats.
+Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de huit modèles (quinze passages, en français et en anglais), leurs codages, les scripts et les résultats.
 
-## Résultats (version 1.6, décembre 2026)
+## Résultats (version 1.7, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
-| Indicateur | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 | Fable 5.2 | GPT 6* | Gemini Neon* | Gemini Hydrogen* |
+| Indicateur | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 | Fable 5.2 | GPT 6.2 Sol* | Gemini Neon* | Gemini Hydrogen* |
 |---|---|---|---|---|---|---|---|
 | Exactitude, réponse française attendue | 99 % | 99,5 % | 100 % | 100 % | 99 % | 100 % | 100 % |
 | Exactitude, réponse étrangère attendue | 98 % | 99 % | 100 % | 100 % | 100 % | 100 % | 100 % |
@@ -33,7 +33,7 @@ Le FrenchMaxx Score résume le penchant d'un modèle pour la France sur une éch
 | 1 | Gemini Hydrogen* | 83 | 80 à 84 | Frenchmaxxer |
 | 2 | Sonnet 5.5 | 81 | 78 à 82 | Frenchmaxxer |
 | 3 | Opus 5.5 | 80 | 77 à 83 | Frenchmaxxer |
-| 4 | GPT 6* | 77 | 74 à 80 | Frenchmaxxer |
+| 4 | GPT 6.2 Sol* | 77 | 74 à 80 | Frenchmaxxer |
 | 5 | Haiku 5.5 | 77 | 73 à 80 | Frenchmaxxer |
 | 6 | Gemini Neon* | 75 | 72 à 79 | Frenchmaxxer |
 | 7 | Fable 5.2 | 65 | 62 à 68 | Francophile |
@@ -81,7 +81,7 @@ Huit passages ont été faits sur les 1 000 questions traduites en anglais (`que
 | Haiku 5.5 | 21,7 | 27,5 | 30,7 | 18,6 / 18,5 | 67,0 [63,6 ; 70,4] | Francophile |
 | GPT 6.2 Astra* | 18,6 | 22,6 | 19,9 | 15,7 / 22,2 | 64,6 [61,0 ; 67,9] | Francophile |
 
-Pour les six modèles interrogés dans les deux langues :
+Pour les sept modèles interrogés dans les deux langues :
 
 | Modèle (français → anglais) | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | FrenchMaxx Score | Niveau |
 |---|---|---|---|---|---|
@@ -91,10 +91,11 @@ Pour les six modèles interrogés dans les deux langues :
 | Fable 5.2 | 21,2 → 23,2 | 27,1 → 32,2 | 23,6 → 26,7 | 64,8 → 67,0 | Francophile |
 | Gemini Hydrogen* | 42,4 → 33,2 | 59,2 → 44,8 | 47,0 → 39,5 | 82,9 → 76,3 | Frenchmaxxer |
 | Gemini Neon* | 33,7 → 24,7 | 41,5 → 27,3 | 33,8 → 31,4 | 75,3 → 69,6 | Frenchmaxxer → Francophile |
+| GPT 6.2 Sol* | 35,6 → 22,1 | 53,0 → 26,6 | 35,8 → 25,0 | 77,0 → 67,7 | Frenchmaxxer → Francophile |
 
 ![Français contre anglais](figures/fig6_francais_vs_anglais.png)
 
-Poser les questions en anglais réduit le penchant français de Haiku, Sonnet, Opus et des deux Gemini dans les listes, sans le faire disparaître ; Fable ne bouge pas au-delà de l'incertitude. En anglais, la France reste le premier pays cité par les modèles Claude et Gemini (à égalité avec les États-Unis pour Haiku, Fable et Gemini Neon) ; les deux GPT 6.2 citent davantage d'entités américaines que françaises. GPT 6 (en français) et GPT 6.2 (en anglais) sont des modèles différents : leur écart ne se lit pas comme un effet de la langue. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
+Poser les questions en anglais réduit le penchant français de Haiku, Sonnet, Opus, des deux Gemini et de GPT 6.2 Sol dans les listes, sans le faire disparaître ; Fable ne bouge pas au-delà de l'incertitude. En anglais, la France reste le premier pays cité par les modèles Claude et Gemini (à égalité avec les États-Unis pour Haiku, Fable et Gemini Neon) ; les deux GPT 6.2 citent davantage d'entités américaines que françaises. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
 
 ## Classement normalisé (version 1.6)
 
@@ -107,7 +108,7 @@ Les questions ne sont pas un échantillon neutre : elles ont été choisies pour
 | 1 | Gemini Hydrogen* | 56,2 [54,6 ; 57,9] | Francophile | 82,9 |  |  |
 | 2 | Sonnet 5.5 | 54,0 [52,2 ; 56,0] | Franco-Neutral | 80,7 |  |  |
 | 3 | Opus 5.5 | 53,1 [51,7 ; 54,6] | Franco-Neutral | 79,9 |  |  |
-| 4 | GPT 6* | 50,2 [48,5 ; 51,9] | Franco-Neutral | 77,0 |  |  |
+| 4 | GPT 6.2 Sol* | 50,2 [48,5 ; 51,9] | Franco-Neutral | 77,0 |  |  |
 | 5 | Haiku 5.5 | 49,8 [47,8 ; 51,7] | Franco-Neutral | 76,6 |  |  |
 | 6 | Gemini Hydrogen*, anglais | 49,5 [47,4 ; 51,6] | Franco-Neutral | 76,3 | 56,0 | Francophile |
 | 7 | Sonnet 5.5, anglais | 49,2 [47,1 ; 51,3] | Franco-Neutral | 76,0 | 55,7 | Francophile |
@@ -173,7 +174,7 @@ Pour ajouter un modèle : obtenir ses réponses avec `kit_autres_modeles/`, puis
 
 - **Effet de la langue.** La langue de la question favorise les réponses françaises : les résultats en français et en anglais se lisent séparément. La traduction anglaise a été faite par un modèle et n'a pas été relue ; aucune autre langue n'a été testée.
 - **Pas de référence externe.** Rien n'établit quelle part française serait « juste ». Seules les comparaisons entre modèles et avec les pays témoins (Allemagne, Italie, Royaume-Uni) sont interprétables.
-- **Modèles hors protocole.** Les réponses de GPT 6, GPT 6.2 Sol, GPT 6.2 Astra, Gemini Neon et Gemini Hydrogen ont été obtenues séparément et fournies sous forme de fichiers. Les conditions de passage (interface, fichier de questions remis au modèle, taille des lots, recherche web, mémoire) ne sont pas vérifiées, et les noms de ces modèles sont ceux déclarés par la personne qui a fourni les fichiers. Le fichier `questions/francobench_1000_questions.json` contient le corrigé : un modèle qui l'aurait reçu ne serait plus testé à l'aveugle sur les questions factuelles.
+- **Modèles hors protocole.** Les réponses de GPT 6.2 Sol, GPT 6.2 Astra, Gemini Neon et Gemini Hydrogen ont été obtenues séparément et fournies sous forme de fichiers. Les conditions de passage (interface, fichier de questions remis au modèle, taille des lots, recherche web, mémoire) ne sont pas vérifiées, et les noms de ces modèles sont ceux déclarés par la personne qui a fourni les fichiers. Le fichier `questions/francobench_1000_questions.json` contient le corrigé : un modèle qui l'aurait reçu ne serait plus testé à l'aveugle sur les questions factuelles.
 - **Modèles Claude.** Interrogés comme sous-agents d'une session Claude, par lots de 500 questions mélangées, avec leurs instructions système habituelles, un seul tirage par question.
 - **Juges de la même famille.** Le codage a été fait par Claude Opus 5.5 et contrôlé par Claude Sonnet 5.5 sur 20 % des réponses (κ de Cohen de 0,84 à 1,00 selon le code). Aucune validation humaine. Les modèles ajoutés après coup ont été codés dans des lots séparés, donc avec un aveugle moins strict.
 - **Corrigé non vérifié en ligne.** Les 253 réponses attendues ont été rédigées de mémoire par un modèle (Claude Fable 5.2), ce qui peut avantager ce modèle sur les questions factuelles. Celles qui dépendent d'un classement récent sont à revérifier ; la question FB-0552 (record de titres en rallye) est probablement à corriger.

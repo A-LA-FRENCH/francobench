@@ -8,7 +8,7 @@ import json, os, random, math, csv, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from score import obs, metrics, MODELS, key, SEED, NBOOT, niveau, BASE
 
-PANEL = ["haiku", "sonnet", "opus", "fable", "gpt6", "neon", "hydrogen"]  # passages en français
+PANEL = ["haiku", "sonnet", "opus", "fable", "sol", "neon", "hydrogen"]  # passages en français
 IDS = sorted(key)
 gmean = lambda v: math.exp(sum(math.log(x) for x in v) / len(v))
 mean = lambda v: sum(v) / len(v)
