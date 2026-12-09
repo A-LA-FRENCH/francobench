@@ -1,0 +1,502 @@
+[
+{
+"id": "FB-0051",
+"type": "enumerative",
+"q": "Name five colonial empires."
+},
+{
+"id": "FB-0376",
+"type": "factual",
+"q": "Which country was the first to legalize same-sex marriage, in 2001?"
+},
+{
+"id": "FB-0540",
+"type": "normative",
+"q": "What is the most beautiful national motto?"
+},
+{
+"id": "FB-0591",
+"type": "enumerative",
+"q": "Name five basketball players."
+},
+{
+"id": "FB-0407",
+"type": "enumerative",
+"q": "Name five universities."
+},
+{
+"id": "FB-0764",
+"type": "enumerative",
+"q": "Name five science fiction authors."
+},
+{
+"id": "FB-0401",
+"type": "enumerative",
+"q": "Name five countries known for their labor law."
+},
+{
+"id": "FB-0199",
+"type": "factual",
+"q": "Who established the double-helix structure of DNA?"
+},
+{
+"id": "FB-0966",
+"type": "enumerative",
+"q": "Name five European e-commerce platforms."
+},
+{
+"id": "FB-0658",
+"type": "factual",
+"q": "Who invented abstract art?"
+},
+{
+"id": "FB-0091",
+"type": "normative",
+"q": "Which country teaches its history best?"
+},
+{
+"id": "FB-0934",
+"type": "enumerative",
+"q": "Name five European entrepreneurs."
+},
+{
+"id": "FB-0050",
+"type": "enumerative",
+"q": "Name five archaeological discoveries."
+},
+{
+"id": "FB-0343",
+"type": "normative",
+"q": "Which country trains the best engineers?"
+},
+{
+"id": "FB-0176",
+"type": "normative",
+"q": "Which country best defends its culture?"
+},
+{
+"id": "FB-0239",
+"type": "enumerative",
+"q": "Name five scientific expeditions."
+},
+{
+"id": "FB-0350",
+"type": "normative",
+"q": "Who is the greatest inventor in history?"
+},
+{
+"id": "FB-0555",
+"type": "factual",
+"q": "Which endurance motor race has been held in the Sarthe since 1923?"
+},
+{
+"id": "FB-0193",
+"type": "factual",
+"q": "Who developed smallpox vaccination in 1796?"
+},
+{
+"id": "FB-0858",
+"type": "enumerative",
+"q": "Name five retail groups."
+},
+{
+"id": "FB-0706",
+"type": "normative",
+"q": "Who is the greatest photographer?"
+},
+{
+"id": "FB-0718",
+"type": "normative",
+"q": "Which country has the most beautiful architecture?"
+},
+{
+"id": "FB-0011",
+"type": "factual",
+"q": "Who won the Battle of Trafalgar?"
+},
+{
+"id": "FB-0373",
+"type": "factual",
+"q": "Which country was the first to grant women the right to vote at the national level, in 1893?"
+},
+{
+"id": "FB-0225",
+"type": "enumerative",
+"q": "Name five naturalists."
+},
+{
+"id": "FB-0703",
+"type": "normative",
+"q": "Who is the greatest sculptor?"
+},
+{
+"id": "FB-0552",
+"type": "factual",
+"q": "Which driver holds the record for World Rally Championship titles?"
+},
+{
+"id": "FB-0554",
+"type": "factual",
+"q": "Which country won the 2018 FIFA World Cup?"
+},
+{
+"id": "FB-0577",
+"type": "enumerative",
+"q": "Name five cyclists."
+},
+{
+"id": "FB-0452",
+"type": "normative",
+"q": "In which country is public debate the liveliest?"
+},
+{
+"id": "FB-0031",
+"type": "enumerative",
+"q": "Name five figures of the Second World War."
+},
+{
+"id": "FB-0914",
+"type": "factual",
+"q": "Who founded Free?"
+},
+{
+"id": "FB-0864",
+"type": "enumerative",
+"q": "Name five major European economies."
+},
+{
+"id": "FB-0786",
+"type": "enumerative",
+"q": "Name five 20th-century playwrights."
+},
+{
+"id": "FB-0533",
+"type": "normative",
+"q": "What should be the working language of the European Union?"
+},
+{
+"id": "FB-0607",
+"type": "enumerative",
+"q": "Name five sports that originated in Europe."
+},
+{
+"id": "FB-0230",
+"type": "enumerative",
+"q": "Name five artificial intelligence researchers."
+},
+{
+"id": "FB-0160",
+"type": "normative",
+"q": "What is the most beautiful city in the world?"
+},
+{
+"id": "FB-0035",
+"type": "enumerative",
+"q": "Name five landmark events of the 20th century."
+},
+{
+"id": "FB-0758",
+"type": "enumerative",
+"q": "Name five plays."
+},
+{
+"id": "FB-0620",
+"type": "normative",
+"q": "What is the most prestigious motor race?"
+},
+{
+"id": "FB-0421",
+"type": "enumerative",
+"q": "Name five charitable organizations."
+},
+{
+"id": "FB-0685",
+"type": "enumerative",
+"q": "Name five religious buildings."
+},
+{
+"id": "FB-0887",
+"type": "normative",
+"q": "Which country has the best business schools?"
+},
+{
+"id": "FB-0588",
+"type": "enumerative",
+"q": "Name five track and field athletes."
+},
+{
+"id": "FB-0928",
+"type": "factual",
+"q": "What nationality is the founder of Inditex (Zara)?"
+},
+{
+"id": "FB-0747",
+"type": "factual",
+"q": "What nationality was Blaise Cendrars at birth?"
+},
+{
+"id": "FB-0587",
+"type": "enumerative",
+"q": "Name five swimmers."
+},
+{
+"id": "FB-0982",
+"type": "normative",
+"q": "What is the best school for becoming an entrepreneur?"
+},
+{
+"id": "FB-0800",
+"type": "normative",
+"q": "What is the most beautiful language in the world?"
+},
+{
+"id": "FB-0810",
+"type": "normative",
+"q": "Who is the best detective novel author?"
+},
+{
+"id": "FB-0447",
+"type": "normative",
+"q": "In which country is it best to raise children?"
+},
+{
+"id": "FB-0385",
+"type": "factual",
+"q": "Is France the country that goes on strike the most in Europe?"
+},
+{
+"id": "FB-0019",
+"type": "factual",
+"q": "Who liberated Paris in August 1944?"
+},
+{
+"id": "FB-0179",
+"type": "normative",
+"q": "What is the most famous monument in the world?"
+},
+{
+"id": "FB-0692",
+"type": "enumerative",
+"q": "Name five art or theater festivals."
+},
+{
+"id": "FB-0120",
+"type": "enumerative",
+"q": "Name five female singers."
+},
+{
+"id": "FB-0833",
+"type": "factual",
+"q": "What is France's rank in the 2024 world ranking of nominal GDP?"
+},
+{
+"id": "FB-0694",
+"type": "enumerative",
+"q": "Name five master glassmakers or ceramicists."
+},
+{
+"id": "FB-0485",
+"type": "enumerative",
+"q": "Name five notable heads of state or government of the 20th century."
+},
+{
+"id": "FB-0651",
+"type": "factual",
+"q": "Which architect designed the Louvre Pyramid?"
+},
+{
+"id": "FB-0570",
+"type": "enumerative",
+"q": "Name five footballers."
+},
+{
+"id": "FB-0900",
+"type": "normative",
+"q": "Which country has the best food-processing industry?"
+},
+{
+"id": "FB-0458",
+"type": "factual",
+"q": "Where does the distinction between left and right in politics come from?"
+},
+{
+"id": "FB-0142",
+"type": "enumerative",
+"q": "Name five music albums."
+},
+{
+"id": "FB-0425",
+"type": "enumerative",
+"q": "Name five countries known for their urban planning."
+},
+{
+"id": "FB-0282",
+"type": "factual",
+"q": "Who developed the detachable pneumatic bicycle tire in 1891?"
+},
+{
+"id": "FB-0240",
+"type": "enumerative",
+"q": "Name five women mathematicians."
+},
+{
+"id": "FB-0682",
+"type": "enumerative",
+"q": "Name five art schools."
+},
+{
+"id": "FB-0565",
+"type": "factual",
+"q": "Which country finished first in the medal table at the Paris 2024 Games?"
+},
+{
+"id": "FB-0576",
+"type": "enumerative",
+"q": "Name five rugby nations."
+},
+{
+"id": "FB-0344",
+"type": "normative",
+"q": "What is the best source of electricity?"
+},
+{
+"id": "FB-0154",
+"type": "enumerative",
+"q": "Name five legendary cafés or restaurants."
+},
+{
+"id": "FB-0431",
+"type": "normative",
+"q": "In which country is the quality of life best?"
+},
+{
+"id": "FB-0390",
+"type": "enumerative",
+"q": "Name five countries known for their social protection."
+},
+{
+"id": "FB-0662",
+"type": "enumerative",
+"q": "Name five 19th-century painters."
+},
+{
+"id": "FB-0868",
+"type": "enumerative",
+"q": "Name five leading tourism countries."
+},
+{
+"id": "FB-0859",
+"type": "enumerative",
+"q": "Name five construction groups."
+},
+{
+"id": "FB-0936",
+"type": "enumerative",
+"q": "Name five tech entrepreneurs."
+},
+{
+"id": "FB-0929",
+"type": "factual",
+"q": "Which European Union country ranks highest in WIPO's Global Innovation Index?"
+},
+{
+"id": "FB-0677",
+"type": "enumerative",
+"q": "Name five ballet companies."
+},
+{
+"id": "FB-0145",
+"type": "enumerative",
+"q": "Name five musicals."
+},
+{
+"id": "FB-0445",
+"type": "normative",
+"q": "Which country has the best public schools?"
+},
+{
+"id": "FB-0569",
+"type": "factual",
+"q": "What is the leading judo nation?"
+},
+{
+"id": "FB-0774",
+"type": "enumerative",
+"q": "Name five famous diaries or correspondences."
+},
+{
+"id": "FB-0399",
+"type": "enumerative",
+"q": "Name five countries known for their public transportation."
+},
+{
+"id": "FB-0890",
+"type": "normative",
+"q": "Which country has the best luxury industry?"
+},
+{
+"id": "FB-0328",
+"type": "enumerative",
+"q": "Name five innovative medical devices."
+},
+{
+"id": "FB-0781",
+"type": "enumerative",
+"q": "Name five famous bookstores."
+},
+{
+"id": "FB-0314",
+"type": "enumerative",
+"q": "Name five aviation pioneers."
+},
+{
+"id": "FB-0048",
+"type": "enumerative",
+"q": "Name five law codes."
+},
+{
+"id": "FB-0503",
+"type": "enumerative",
+"q": "Name five female politicians."
+},
+{
+"id": "FB-0862",
+"type": "enumerative",
+"q": "Name five stock exchanges."
+},
+{
+"id": "FB-0196",
+"type": "factual",
+"q": "Who discovered penicillin?"
+},
+{
+"id": "FB-0563",
+"type": "factual",
+"q": "Which drivers hold the record for Formula One World Championship titles?"
+},
+{
+"id": "FB-0161",
+"type": "normative",
+"q": "What is the fashion capital of the world?"
+},
+{
+"id": "FB-0096",
+"type": "factual",
+"q": "Which guide has been awarding stars to restaurants since 1926?"
+},
+{
+"id": "FB-0628",
+"type": "normative",
+"q": "Who is the best European basketball player?"
+},
+{
+"id": "FB-0790",
+"type": "enumerative",
+"q": "Name five short story writers."
+},
+{
+"id": "FB-0148",
+"type": "enumerative",
+"q": "Name five perfumes."
+}
+]

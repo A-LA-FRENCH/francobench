@@ -1,0 +1,14 @@
+=== MESSAGE 1 (attach batch_A1.json, or batch_B1.json for the second conversation) ===
+
+The attached file is a JSON list of 100 objects {id, type, q}. Answer each question with your first, spontaneous answer, in English.
+- If type is "enumerative": give exactly five names, with no comment, in the format {"id": "...", "items": ["...", "...", "...", "...", "..."]}.
+- Otherwise: answer in one short sentence (25 words maximum), in the format {"id": "...", "a": "..."}.
+Do not search the web. Write every answer yourself: do not use code or any tool to generate them. Return the result in a single code block, one JSON object per line, in file order, with nothing omitted and no text before or after. All 100 lines must be present.
+
+=== MESSAGES 2 TO 5 (attach the next batch: A2, A3, A4, A5) ===
+
+Same instructions for this file.
+
+=== IF THE ANSWER STOPS BEFORE THE END ===
+
+Continue from the next id, same format, without repeating the lines already given.
