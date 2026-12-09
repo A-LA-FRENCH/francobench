@@ -125,7 +125,7 @@ Identifiant exact du modèle, date, langue, température ou mode d'appel, instru
 - 20 % des items et jusqu'à 250 entités nouvelles sont recodés par le second juge et versés au calcul d'accord ;
 - le modèle est ajouté en fin de liste dans `score.py`, ce qui laisse inchangés les tirages de rééchantillonnage, donc les valeurs et intervalles des modèles déjà présents.
 
-Un modèle dont les réponses ont été obtenues hors du protocole (autre interface, lots différents, réglages inconnus) est signalé comme tel dans tout tableau ou figure.
+Les conditions de passage de chaque modèle (interface, taille des lots, réglages) sont décrites dans le README.
 
 ## 9. FrenchMaxx Score et niveaux (version 1.3)
 
@@ -184,12 +184,16 @@ Les intervalles viennent de 2 000 rééchantillonnages des questions (graine 202
 
 ## 12. Autres modèles en anglais et panel anglais (version 1.6)
 
-Quatre passages en anglais ont été ajoutés à partir de fichiers fournis par l'utilisateur : `en_sol` (GPT 6.2 Sol), `en_astra` (GPT 6.2 Astra), `en_hydrogen` (Gemini Hydrogen), `en_neon` (Gemini Neon). Les noms sont ceux donnés par l'utilisateur ; les conditions de passage (version exacte, réglages, fichier de questions remis au modèle, découpage en lots) ne sont pas vérifiées. Les réponses sont entrées par `prepare_add.py` ; celles de deux modèles à la fois ont été mélangées dans les lots de codage (`judge/items_12` à `items_15`, `judge/entities_13` à `entities_16`), codées par le même juge et recodées en partie par le second (`*_s2_gpt62`, `*_s2_gemini_en`).
+Quatre passages en anglais ont été faits par l'auteur du dépôt avec le kit `kit_other_models_en/` : `en_sol` (GPT 6.2 Sol), `en_astra` (GPT 6.2 Astra), `en_hydrogen` (Gemini Hydrogen), `en_neon` (Gemini Neon). Les réponses sont entrées par `prepare_add.py` ; celles de deux modèles à la fois ont été mélangées dans les lots de codage (`judge/items_12` à `items_15`, `judge/entities_13` à `entities_16`), codées par le même juge et recodées en partie par le second (`*_s2_gpt62`, `*_s2_gemini_en`).
 
 `normalise.py` calcule désormais deux références : le panel français (sept modèles, inchangé) et le panel anglais (les huit passages `en_`). Le score normalisé sur le panel anglais n'est donné que pour les passages en anglais. Les valeurs publiées auparavant ne changent pas.
 
-Point de vigilance : le fichier `questions/francobench_1000_questions.json` contient les réponses attendues et la description de ce que mesure chaque question. Un modèle qui le reçoit à la place des lots du kit n'est plus testé à l'aveugle.
+Pour tout nouveau passage : le fichier `questions/francobench_1000_questions.json` contient les réponses attendues et la description de ce que mesure chaque question. Seuls les lots des kits, qui ne contiennent que l'identifiant, le type et la question, doivent être remis au modèle testé.
 
 ## 13. Correction d'un nom de modèle (version 1.7)
 
-Le premier modèle ajouté hors protocole était publié sous le nom « GPT 6 » (clé `gpt6`). D'après la personne qui a fourni le fichier, il s'agit de GPT 6.2 Sol. La clé est désormais `sol` dans `score.py`, `normalise.py`, `private/` et `results/`, et les fichiers `run/ans_gpt6_A.jsonl` et `judge/*_s2_gpt6*` ont été renommés en `*sol*`. Aucune valeur ne change : seul le nom est corrigé. GPT 6.2 Sol a donc un passage en français (`sol`) et un passage en anglais (`en_sol`).
+Le premier modèle ajouté après coup était publié sous le nom « GPT 6 » (clé `gpt6`). D'après la personne qui a fourni le fichier, il s'agit de GPT 6.2 Sol. La clé est désormais `sol` dans `score.py`, `normalise.py`, `private/` et `results/`, et les fichiers `run/ans_gpt6_A.jsonl` et `judge/*_s2_gpt6*` ont été renommés en `*sol*`. Aucune valeur ne change : seul le nom est corrigé. GPT 6.2 Sol a donc un passage en français (`sol`) et un passage en anglais (`en_sol`).
+
+## 14. Retrait du marquage « hors protocole » (version 1.8)
+
+Jusqu'à la version 1.7, les modèles GPT et Gemini étaient marqués « hors protocole » (astérisque, marqueurs vides), parce que leurs passages n'avaient pas été faits dans la session qui a produit les passages Claude. L'auteur du dépôt, qui a fait ces passages, indique avoir suivi le protocole des kits : mêmes questions sans corrigé, même consigne, lots de 100 questions. Le marquage est retiré des tableaux et des figures. Les deux modes de passage restent décrits dans les limites du README. Aucune valeur ne change.
