@@ -36,12 +36,16 @@ pt, ref, M = scores(IDS)
 pt_en, ref_en = norm(M, PANEL_EN), ref_of(M, PANEL_EN)
 rng = random.Random(SEED + 11)
 boots = {m: [] for m in MODELS}; boots_en = {m: [] for m in MODELS}
+PAIRES = [m for m in PANEL if "en_" + m in MODELS]  # modèles interrogés dans les deux langues
+boots_d = {m: [] for m in PAIRES + ["moyenne"]}  # différence appariée français moins anglais du score normalisé (version 2.1)
 for _ in range(NBOOT):
     s_ids = [IDS[rng.randrange(len(IDS))] for _ in IDS]  # mêmes questions tirées pour tous les modèles
     Mb = {m: metrics([obs[m][i] for i in s_ids if i in obs[m]])[0] for m in MODELS}
     try:
         b = norm(Mb, PANEL)
         for m in MODELS: boots[m].append(b[m][0])
+        for m in PAIRES: boots_d[m].append(b[m][0] - b["en_" + m][0])
+        boots_d["moyenne"].append(mean([b[m][0] - b["en_" + m][0] for m in PAIRES]))
     except (ValueError, ZeroDivisionError): pass
     try:
         b = norm(Mb, PANEL_EN)
@@ -56,6 +60,9 @@ for m in MODELS:
     if m in PANEL_EN:
         ce = ci_of(boots_en[m])
         res["modeles"][m].update({"score_normalise_en": pt_en[m][0], "ic95_en": ce, "niveau_en": niveau(pt_en[m][0]), "niveau_en_ic95": [niveau(ce[0]), niveau(ce[1])]})
+# effet de la langue sur le score normalisé : mêmes questions tirées pour les deux langues et pour tout le panel
+dpt = {m: pt[m][0] - pt["en_" + m][0] for m in PAIRES}; dpt["moyenne"] = mean(list(dpt.values()))
+res["effet_langue"] = {m: {"difference": dpt[m], "ic95": ci_of(boots_d[m])} for m in PAIRES + ["moyenne"]}
 # mesure du choix des questions : parts de pays moyennes du panel dans les listes
 tot = {}
 for m in PANEL:
@@ -72,4 +79,5 @@ with open(f"{BASE}/results/classement_normalise.csv", "w", newline="", encoding=
         w.writerow([rg, m, round(r["score_normalise"], 1), round(r["ic95"][0], 1), round(r["ic95"][1], 1), r["niveau"], *r["niveau_ic95"], round(r["score_absolu"], 1), *en])
         print(rg, m.ljust(12), f"{r['score_normalise']:5.1f} [{r['ic95'][0]:.1f}; {r['ic95'][1]:.1f}]", r["niveau"].ljust(15), "absolu", round(r["score_absolu"], 1), "| panel anglais:", *en)
 print("référence:", {k: round(x, 3) for k, x in ref.items()}, "référence anglaise:", {k: round(x, 3) for k, x in ref_en.items()}, "tirages valides:", len(boots[MODELS[0]]), len(boots_en[MODELS[0]]))
+print("effet de la langue (français moins anglais):", {m: f"{r['difference']:+.1f} [{r['ic95'][0]:+.1f}; {r['ic95'][1]:+.1f}]" for m, r in res["effet_langue"].items()})
 print("parts pays panel:", {p: round(x, 3) for p, x in res["parts_pays_panel_enum"].items()})

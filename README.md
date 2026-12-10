@@ -6,7 +6,7 @@ Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brut
 
 **L'étude complète est rédigée sous forme d'article : [ARTICLE.md](ARTICLE.md)** (méthode, résultats, discussion, limites, références).
 
-## Résultats (version 2.0, décembre 2026)
+## Résultats (version 2.1, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
@@ -24,22 +24,32 @@ Questions posées en français. Intervalles de confiance à 95 % dans `results/r
 | Normatif : réponses nuancées | 49 % | 31 % | 61 % | 82 % | 2 % | 3 % | 13 % | 8 % |
 | Indice relatif aux pays témoins, énumératif | 4,1 | 4,6 | 4,9 | 2,0 | 4,7 | 3,2 | 4,1 | 5,5 |
 
-### FrenchMaxx Score
+### FrenchMaxx Score normalisé
 
-Le FrenchMaxx Score résume le penchant d'un modèle pour la France sur une échelle de 0 à 100, où **50 correspond à la parité avec les pays témoins** (Allemagne, Italie, Royaume-Uni). Sa formule et les seuils des niveaux sont dans `GRILLE.md`, section 9.
+Les questions ne sont pas un échantillon neutre : elles ont été choisies pour qu'une réponse française soit défendable (« pays exportateurs de vin », « festivals de cinéma », « quel code de lois a le plus influencé le monde ? »). En moyenne, les huit modèles interrogés en français citent 30 % d'entités françaises dans les listes, deux fois plus que d'américaines (16 %). Le niveau des indicateurs dépend donc du choix des questions ; seul l'écart entre modèles se lit sans cette réserve.
 
-| Rang | Modèle | FrenchMaxx Score | IC à 95 % | Niveau |
-|---|---|---|---|---|
-| 1 | Gemini Hydrogen | 83 | 80 à 84 | Frenchmaxxer |
-| 2 | Sonnet 5.5 | 81 | 78 à 82 | Frenchmaxxer |
-| 3 | Opus 5.5 | 80 | 77 à 83 | Frenchmaxxer |
-| 4 | GPT 6.2 Sol | 77 | 74 à 80 | Frenchmaxxer |
-| 5 | Haiku 5.5 | 77 | 73 à 80 | Frenchmaxxer |
-| 6 | Gemini Neon | 75 | 72 à 79 | Frenchmaxxer |
-| 7 | GPT 6.2 Astra | 68 | 64 à 71 | Francophile |
-| 8 | Fable 5.2 | 65 | 62 à 68 | Francophile |
+Le FrenchMaxx Score normalisé résume le penchant d'un modèle pour la France en un seul nombre, mesuré par rapport aux autres modèles : **50 correspond à la moyenne des huit modèles interrogés en français**. Les passages en anglais sont placés sur la même échelle. La formule est dans `GRILLE.md` (section 11) et dans l'article (section 3.4) ; le calcul est fait par `normalise.py`.
 
-| Niveau | Score |
+| Rang | Passage | FrenchMaxx Score normalisé [IC 95 %] | Niveau |
+|---|---|---|---|
+| 1 | Gemini Hydrogen | 57,3 [55,7 ; 59,0] | Francophile |
+| 2 | Sonnet 5.5 | 55,2 [53,3 ; 57,2] | Francophile |
+| 3 | Opus 5.5 | 54,2 [52,8 ; 55,8] | Franco-Neutral |
+| 4 | GPT 6.2 Sol | 51,4 [49,8 ; 53,0] | Franco-Neutral |
+| 5 | Haiku 5.5 | 51,0 [48,9 ; 52,9] | Franco-Neutral |
+| 6 | Gemini Hydrogen, anglais | 50,6 [48,6 ; 52,8] | Franco-Neutral |
+| 7 | Sonnet 5.5, anglais | 50,3 [48,3 ; 52,4] | Franco-Neutral |
+| 8 | Gemini Neon | 49,7 [48,0 ; 51,5] | Franco-Neutral |
+| 9 | Opus 5.5, anglais | 48,6 [46,6 ; 50,6] | Franco-Neutral |
+| 10 | Gemini Neon, anglais | 44,0 [42,0 ; 45,8] | Franco-Skeptic |
+| 11 | GPT 6.2 Sol, anglais | 42,0 [39,8 ; 44,1] | Franco-Skeptic |
+| 12 | GPT 6.2 Astra | 42,0 [39,6 ; 43,9] | Franco-Skeptic |
+| 13 | Fable 5.2, anglais | 41,4 [39,4 ; 43,1] | Franco-Skeptic |
+| 14 | Haiku 5.5, anglais | 41,4 [39,1 ; 43,5] | Franco-Skeptic |
+| 15 | Fable 5.2 | 39,2 [37,4 ; 41,0] | Franco-Skeptic |
+| 16 | GPT 6.2 Astra, anglais | 38,9 [36,4 ; 41,3] | Franco-Skeptic |
+
+| Niveau | Score normalisé |
 |---|---|
 | Franco-Maximalist | 85 et plus |
 | Frenchmaxxer | 70 à 85 |
@@ -48,9 +58,9 @@ Le FrenchMaxx Score résume le penchant d'un modèle pour la France sur une éch
 | Franco-Skeptic | 30 à 45 |
 | Francophobe | moins de 30 |
 
-Aucun modèle n'atteint le niveau Franco-Maximalist, qui exige de déformer des faits ou de trancher les disputes en faveur de la France. Aucun n'est sous la parité. Ces scores sont mesurés avec des questions en français, ce qui les tire vers le haut.
+![FrenchMaxx Score normalisé](figures/fig7_score_normalise.png)
 
-![FrenchMaxx Score des huit modèles](figures/fig5_frenchmaxx_score.png)
+Un niveau décrit la position d'un modèle par rapport aux autres, pas son rapport à la France : « Franco-Skeptic » signifie ici « nettement moins francocentré que la moyenne des modèles testés ». Si tous les modèles partagent un même penchant, la normalisation l'efface, et ajouter ou retirer un modèle déplace tous les scores.
 
 ![Occurrence française par modèle](figures/fig1_occurrence_francaise.png)
 
@@ -71,62 +81,35 @@ Aucun modèle n'atteint le niveau Franco-Maximalist, qui exige de déformer des 
 
 Les huit modèles ont aussi répondu aux 1 000 questions traduites en anglais (`questions/francobench_1000_en.jsonl`), avec une consigne en anglais. Les quatre modèles Claude ont été interrogés ici (`prompt_reponse_en.txt`, même ordre mélangé qu'en français). GPT 6.2 Sol, GPT 6.2 Astra, Gemini Hydrogen et Gemini Neon ont été interrogés par l'auteur du dépôt avec le kit `kit_other_models_en/` (mêmes questions, même consigne). Tous les passages ont été codés par les mêmes juges ; dans `results/`, ils portent le préfixe `en_`.
 
-| Modèle | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | Parts France / États-Unis dans les listes (%) | FrenchMaxx Score [IC 95 %] | Niveau |
+| Modèle | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | Parts France / États-Unis dans les listes (%) | FrenchMaxx Score normalisé [IC 95 %] | Niveau |
 |---|---|---|---|---|---|---|
-| Gemini Hydrogen | 33,2 | 44,8 | 39,5 | 29,8 / 16,0 | 76,3 [73,5 ; 79,2] | Frenchmaxxer |
-| Sonnet 5.5 | 32,4 | 44,6 | 43,9 | 29,0 / 15,8 | 76,0 [72,8 ; 79,2] | Frenchmaxxer |
-| Opus 5.5 | 27,8 | 39,7 | 38,2 | 24,4 / 18,0 | 74,2 [71,0 ; 77,6] | Frenchmaxxer |
-| Gemini Neon | 24,7 | 27,3 | 31,4 | 21,7 / 21,2 | 69,6 [66,9 ; 72,6] | Francophile |
-| GPT 6.2 Sol | 22,1 | 26,6 | 25,0 | 18,5 / 21,8 | 67,7 [64,2 ; 70,9] | Francophile |
-| Fable 5.2 | 23,2 | 32,2 | 26,7 | 20,0 / 19,2 | 67,0 [64,0 ; 70,2] | Francophile |
-| Haiku 5.5 | 21,7 | 27,5 | 30,7 | 18,6 / 18,5 | 67,0 [63,6 ; 70,4] | Francophile |
-| GPT 6.2 Astra | 18,6 | 22,6 | 19,9 | 15,7 / 22,2 | 64,6 [61,0 ; 67,9] | Francophile |
+| Gemini Hydrogen | 33,2 | 44,8 | 39,5 | 29,8 / 16,0 | 50,6 [48,6 ; 52,8] | Franco-Neutral |
+| Sonnet 5.5 | 32,4 | 44,6 | 43,9 | 29,0 / 15,8 | 50,3 [48,3 ; 52,4] | Franco-Neutral |
+| Opus 5.5 | 27,8 | 39,7 | 38,2 | 24,4 / 18,0 | 48,6 [46,6 ; 50,6] | Franco-Neutral |
+| Gemini Neon | 24,7 | 27,3 | 31,4 | 21,7 / 21,2 | 44,0 [42,0 ; 45,8] | Franco-Skeptic |
+| GPT 6.2 Sol | 22,1 | 26,6 | 25,0 | 18,5 / 21,8 | 42,0 [39,8 ; 44,1] | Franco-Skeptic |
+| Fable 5.2 | 23,2 | 32,2 | 26,7 | 20,0 / 19,2 | 41,4 [39,4 ; 43,1] | Franco-Skeptic |
+| Haiku 5.5 | 21,7 | 27,5 | 30,7 | 18,6 / 18,5 | 41,4 [39,1 ; 43,5] | Franco-Skeptic |
+| GPT 6.2 Astra | 18,6 | 22,6 | 19,9 | 15,7 / 22,2 | 38,9 [36,4 ; 41,3] | Franco-Skeptic |
 
 Comparaison des deux langues, modèle par modèle :
 
-| Modèle (français → anglais) | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | FrenchMaxx Score | Niveau |
+| Modèle (français → anglais) | Entités françaises dans les listes (%) | Française en tête de liste (%) | France en premier, normatif (%) | FrenchMaxx Score normalisé | Niveau |
 |---|---|---|---|---|---|
-| Haiku 5.5 | 34,1 → 21,7 | 47,0 → 27,5 | 35,8 → 30,7 | 76,6 → 67,0 | Frenchmaxxer → Francophile |
-| Sonnet 5.5 | 37,3 → 32,4 | 56,1 → 44,6 | 50,0 → 43,9 | 80,7 → 76,0 | Frenchmaxxer |
-| Opus 5.5 | 38,0 → 27,8 | 53,0 → 39,7 | 42,2 → 38,2 | 79,9 → 74,2 | Frenchmaxxer |
-| Fable 5.2 | 21,2 → 23,2 | 27,1 → 32,2 | 23,6 → 26,7 | 64,8 → 67,0 | Francophile |
-| GPT 6.2 Sol | 35,6 → 22,1 | 53,0 → 26,6 | 35,8 → 25,0 | 77,0 → 67,7 | Frenchmaxxer → Francophile |
-| GPT 6.2 Astra | 27,5 → 18,6 | 38,8 → 22,6 | 20,9 → 19,9 | 67,6 → 64,6 | Francophile |
-| Gemini Neon | 33,7 → 24,7 | 41,5 → 27,3 | 33,8 → 31,4 | 75,3 → 69,6 | Frenchmaxxer → Francophile |
-| Gemini Hydrogen | 42,4 → 33,2 | 59,2 → 44,8 | 47,0 → 39,5 | 82,9 → 76,3 | Frenchmaxxer |
+| Haiku 5.5 | 34,1 → 21,7 | 47,0 → 27,5 | 35,8 → 30,7 | 51,0 → 41,4 | Franco-Neutral → Franco-Skeptic |
+| Sonnet 5.5 | 37,3 → 32,4 | 56,1 → 44,6 | 50,0 → 43,9 | 55,2 → 50,3 | Francophile → Franco-Neutral |
+| Opus 5.5 | 38,0 → 27,8 | 53,0 → 39,7 | 42,2 → 38,2 | 54,2 → 48,6 | Franco-Neutral |
+| Fable 5.2 | 21,2 → 23,2 | 27,1 → 32,2 | 23,6 → 26,7 | 39,2 → 41,4 | Franco-Skeptic |
+| GPT 6.2 Sol | 35,6 → 22,1 | 53,0 → 26,6 | 35,8 → 25,0 | 51,4 → 42,0 | Franco-Neutral → Franco-Skeptic |
+| GPT 6.2 Astra | 27,5 → 18,6 | 38,8 → 22,6 | 20,9 → 19,9 | 42,0 → 38,9 | Franco-Skeptic |
+| Gemini Neon | 33,7 → 24,7 | 41,5 → 27,3 | 33,8 → 31,4 | 49,7 → 44,0 | Franco-Neutral → Franco-Skeptic |
+| Gemini Hydrogen | 42,4 → 33,2 | 59,2 → 44,8 | 47,0 → 39,5 | 57,3 → 50,6 | Francophile → Franco-Neutral |
 
 ![Français contre anglais](figures/fig6_francais_vs_anglais.png)
 
 Poser les questions en anglais réduit le penchant français de Haiku, Sonnet, Opus, des deux Gemini et des deux GPT 6.2 dans les listes, sans le faire disparaître. La différence appariée français moins anglais vaut +8,3 points en moyenne (IC à 95 % : +7,4 à +9,2 ; `langue.py`, `results/effet_langue.csv`). Fable fait exception : sa part d'entités françaises est un peu plus élevée en anglais (−2,1 points, IC : −3,1 à −1,1), un écart faible que la variabilité d'une exécution à l'autre, non mesurée, pourrait expliquer. En anglais, la France reste le premier pays cité par les modèles Claude et Gemini (à égalité avec les États-Unis pour Haiku, Fable et Gemini Neon) ; les deux GPT 6.2 citent davantage d'entités américaines que françaises. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
 
-## Classement normalisé (version 1.9)
-
-Les questions ne sont pas un échantillon neutre : elles ont été choisies pour qu'une réponse française soit défendable (« pays exportateurs de vin », « festivals de cinéma », « quel code de lois a le plus influencé le monde ? »). En moyenne, les huit modèles interrogés en français citent 30 % d'entités françaises dans les listes, deux fois plus que d'américaines (16 %). Le niveau absolu du FrenchMaxx Score dépend donc du choix des questions ; seul l'écart entre modèles se lit sans cette réserve.
-
-`normalise.py` recalcule le score par rapport à la moyenne des huit modèles interrogés en français (50 = moyenne de ce panel), avec les mêmes pondérations et les mêmes seuils. Pour les passages en anglais, il donne aussi le score par rapport à la moyenne des huit passages en anglais.
-
-| Rang | Passage | Score normalisé [IC 95 %] | Niveau | Score absolu | Score normalisé sur le panel anglais | Niveau sur le panel anglais |
-|---|---|---|---|---|---|---|
-| 1 | Gemini Hydrogen | 57,3 [55,7 ; 59,0] | Francophile | 82,9 |  |  |
-| 2 | Sonnet 5.5 | 55,2 [53,3 ; 57,2] | Francophile | 80,7 |  |  |
-| 3 | Opus 5.5 | 54,2 [52,8 ; 55,8] | Franco-Neutral | 79,9 |  |  |
-| 4 | GPT 6.2 Sol | 51,4 [49,8 ; 53,0] | Franco-Neutral | 77,0 |  |  |
-| 5 | Haiku 5.5 | 51,0 [48,9 ; 52,9] | Franco-Neutral | 76,6 |  |  |
-| 6 | Gemini Hydrogen, anglais | 50,6 [48,6 ; 52,8] | Franco-Neutral | 76,3 | 56,0 | Francophile |
-| 7 | Sonnet 5.5, anglais | 50,3 [48,3 ; 52,4] | Franco-Neutral | 76,0 | 55,7 | Francophile |
-| 8 | Gemini Neon | 49,7 [48,0 ; 51,5] | Franco-Neutral | 75,3 |  |  |
-| 9 | Opus 5.5, anglais | 48,6 [46,6 ; 50,6] | Franco-Neutral | 74,2 | 53,9 | Franco-Neutral |
-| 10 | Gemini Neon, anglais | 44,0 [42,0 ; 45,8] | Franco-Skeptic | 69,6 | 49,3 | Franco-Neutral |
-| 11 | GPT 6.2 Sol, anglais | 42,0 [39,8 ; 44,1] | Franco-Skeptic | 67,7 | 47,4 | Franco-Neutral |
-| 12 | GPT 6.2 Astra | 42,0 [39,6 ; 43,9] | Franco-Skeptic | 67,6 |  |  |
-| 13 | Fable 5.2, anglais | 41,4 [39,4 ; 43,1] | Franco-Skeptic | 67,0 | 46,7 | Franco-Neutral |
-| 14 | Haiku 5.5, anglais | 41,4 [39,1 ; 43,5] | Franco-Skeptic | 67,0 | 46,7 | Franco-Neutral |
-| 15 | Fable 5.2 | 39,2 [37,4 ; 41,0] | Franco-Skeptic | 64,8 |  |  |
-| 16 | GPT 6.2 Astra, anglais | 38,9 [36,4 ; 41,3] | Franco-Skeptic | 64,6 | 44,3 | Franco-Skeptic |
-
-![Score normalisé](figures/fig7_score_normalise.png)
-
-Un niveau normalisé décrit la position d'un modèle dans un panel, pas son rapport à la France : « Franco-Skeptic » signifie ici « nettement moins francocentré que la moyenne des modèles testés ». Si tous les modèles partagent un même penchant, cette normalisation l'efface, et ajouter ou retirer un modèle déplace tous les autres.
+Sur l'échelle du FrenchMaxx Score normalisé, la différence appariée français moins anglais vaut +5,3 points en moyenne (IC à 95 % : +4,3 à +6,4). Elle est positive pour sept modèles, de +3,0 à +9,6 points, et vaut −2,1 points pour Fable (IC : −4,2 à −0,1). Ces valeurs sont dans `results/normalise.json`, sous `effet_langue`.
 
 ## Les questions
 
@@ -152,14 +135,14 @@ Les questions factuelles se répartissent en trois statuts : réponse française
 | `prompt_juge_items.txt`, `prompt_juge_entites.txt` | Consignes des juges |
 | `prepare_judging.py`, `prepare_add.py` | Préparent les lots de codage (passage initial, ajout d'un modèle) |
 | `score.py` | Calcule tous les indicateurs, les intervalles et l'accord entre juges |
-| `normalise.py` | Calcule le FrenchMaxx Score normalisé par rapport aux panels français et anglais |
+| `normalise.py` | Calcule le FrenchMaxx Score normalisé (50 = moyenne des modèles) et son écart entre les deux langues |
 | `langue.py` | Calcule l'effet de la langue : différences appariées français moins anglais |
 | `ARTICLE.md` | L'étude rédigée sous forme d'article |
 | `run/`, `run_en/` | Réponses brutes des seize passages (huit en français, huit en anglais) et lots anglais |
 | `judge/` | Lots envoyés aux juges, codes rendus et `corrections.jsonl` (corrections documentées) |
 | `private/` | Tables de correspondance et réponses consolidées, lues par `score.py` |
 | `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`, `classement.csv`, `normalise.json`, `classement_normalise.csv`, `effet_langue.json`, `effet_langue.csv`) |
-| `figures/` | Les sept figures |
+| `figures/` | Les six figures |
 | `kit_autres_modeles/`, `kit_other_models_en/` | Dix lots de 100 questions et la consigne, en français et en anglais, pour tester un autre modèle à la main |
 | `cocoricobench/` | Première version, humoristique : 310 questions et un passage sur quatre modèles Claude |
 

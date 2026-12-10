@@ -213,3 +213,9 @@ Corrections documentées : `judge/corrections.jsonl` liste les codes du premier 
 Cette mesure appariée remplace les lectures antérieures, fondées sur le recouvrement des intervalles de chaque passage pris séparément. Elle précise deux points : la part d'entités françaises de Claude Fable 5.2 est légèrement plus élevée en anglais qu'en français, et l'effet sur les questions normatives exclut zéro pour cinq modèles sur huit. Ces intervalles ne couvrent pas la variabilité d'un modèle d'une exécution à l'autre, qui n'est pas mesurée.
 
 L'étude est rédigée sous forme d'article dans `ARTICLE.md`. Tous ses tableaux et les chiffres de son texte sont tirés de `results/`.
+
+## 17. Un seul score publié : le FrenchMaxx Score normalisé (version 2.1)
+
+À partir de la version 2.1, `ARTICLE.md` et `README.md` ne présentent plus qu'un score synthétique : le FrenchMaxx Score normalisé de la section 11, sur l'échelle où 50 est la moyenne des huit modèles interrogés en français. Les passages en anglais y sont placés sans entrer dans la référence. Le score de la section 9 (référence : pays témoins) et le score normalisé sur le panel anglais (section 12) ne sont plus présentés dans ces deux documents. Ils restent calculés par `score.py` et `normalise.py` et figurent dans `results/`, pour que les versions antérieures restent reproductibles. La figure `fig5_frenchmaxx_score.png` est retirée ; le dernier panneau de `fig6_francais_vs_anglais.png` montre le score normalisé.
+
+`normalise.py` calcule en plus la différence appariée français moins anglais du score normalisé, pour les huit modèles et pour leur moyenne (`effet_langue` dans `results/normalise.json`). Elle utilise les mêmes 2 000 tirages que le score : les mêmes questions sont tirées pour les deux langues, et la référence est recalculée à chaque tirage. Les valeurs déjà publiées (scores, intervalles, niveaux) ne changent pas.

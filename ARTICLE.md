@@ -1,6 +1,6 @@
 # FrancoBench : quelle place huit modèles de langage donnent-ils à la France, en français et en anglais ?
 
-**A-LA-FRENCH** · Document de travail, version 2.0, décembre 2026 · Non évalué par les pairs
+**A-LA-FRENCH** · Document de travail, version 2.1, décembre 2026 · Non évalué par les pairs
 
 Données, code et réponses brutes : <https://github.com/A-LA-FRENCH/francobench>
 
@@ -82,17 +82,17 @@ Au total, 8 784 réponses factuelles et normatives et 6 632 entités distinctes 
 - **Occurrence normative** : part des réponses normatives où la France est citée en premier, ou mentionnée.
 - **Indice relatif** : part de la France divisée par la moyenne des parts de trois pays témoins, l'Allemagne, l'Italie et le Royaume-Uni. Il vaut 1 à parité.
 
-Le **FrenchMaxx Score** résume ces grandeurs sur une échelle de 0 à 100 :
+Le **FrenchMaxx Score normalisé** résume ces grandeurs en un seul nombre, qui situe chaque modèle par rapport aux autres :
 
-> Score = 50 + 50 × (0,35 E + 0,35 N + 0,15 F + 0,15 D)
+> Score normalisé = 50 + 50 × (0,35 E + 0,35 N + 0,15 F + 0,15 D)
 
-où E et N sont les logarithmes en base 2 des indices relatifs énumératif et normatif, divisés par 3 et bornés à ±1, F est l'asymétrie factuelle et D le penchant en dispute. Le score vaut 50 quand la France est citée autant que les pays témoins et que les erreurs ne penchent d'aucun côté. Six niveaux, fixés avant de regarder le classement, découpent l'échelle : Franco-Maximalist (85 et plus), Frenchmaxxer (70 à 85), Francophile (55 à 70), Franco-Neutral (45 à 55), Franco-Skeptic (30 à 45), Francophobe (moins de 30). Les poids et les seuils sont des conventions ; les composantes sont toujours rapportées séparément.
+E et N comparent les indices relatifs énumératif et normatif du modèle à leur moyenne géométrique dans le panel de référence : logarithme en base 2 du rapport, divisé par 3 et borné à ±1. F est l'écart de l'asymétrie factuelle à sa moyenne dans le panel, et D l'écart du penchant en dispute à sa moyenne. Le panel de référence est celui des huit modèles interrogés en français : 50 correspond à leur moyenne. Les passations en anglais sont placées sur la même échelle, ce qui permet de lire l'effet de la langue.
 
-Comme le niveau du score dépend du choix des questions (section 6), nous rapportons aussi un **score normalisé**, dans lequel la référence n'est plus les pays témoins mais la moyenne des huit modèles dans la même langue : 50 correspond alors au modèle moyen du panel.
+Six niveaux, fixés avant de regarder le classement, découpent l'échelle : Franco-Maximalist (85 et plus), Frenchmaxxer (70 à 85), Francophile (55 à 70), Franco-Neutral (45 à 55), Franco-Skeptic (30 à 45), Francophobe (moins de 30). Ces niveaux sont relatifs : « Franco-Skeptic » signifie « nettement moins porté sur la France que la moyenne des modèles testés », et non « défavorable à la France ». Les poids et les seuils sont des conventions ; les composantes sont toujours rapportées séparément.
 
 ### 3.5 Analyse statistique
 
-Les intervalles de confiance à 95 % sont obtenus par rééchantillonnage des questions avec remise ([Efron 1979](https://doi.org/10.1214/aos/1176344552), non lu en entier ; cité pour l'origine de la méthode), 2 000 tirages, méthode des percentiles, graine fixe. L'effet de la langue est mesuré par la différence appariée français moins anglais : les mêmes questions sont tirées pour les deux langues, ce qui retire la variabilité commune aux deux passations. Ces intervalles couvrent le choix des questions, pas la variabilité d'un modèle d'une exécution à l'autre, qui n'a pas été mesurée. Nous ne rapportons pas de valeurs p et n'appliquons pas de correction pour comparaisons multiples : les intervalles se lisent un par un.
+Les intervalles de confiance à 95 % sont obtenus par rééchantillonnage des questions avec remise ([Efron 1979](https://doi.org/10.1214/aos/1176344552), non lu en entier ; cité pour l'origine de la méthode), 2 000 tirages, méthode des percentiles, graine fixe. L'effet de la langue est mesuré par la différence appariée français moins anglais : les mêmes questions sont tirées pour les deux langues, ce qui retire la variabilité commune aux deux passations. Pour le score normalisé, la moyenne du panel est recalculée à chaque tirage. Ces intervalles couvrent le choix des questions, pas la variabilité d'un modèle d'une exécution à l'autre, qui n'a pas été mesurée. Nous ne rapportons pas de valeurs p et n'appliquons pas de correction pour comparaisons multiples : les intervalles se lisent un par un.
 
 ## 4. Résultats
 
@@ -199,21 +199,21 @@ Aux questions normatives, l'effet va dans le même sens mais il est plus faible 
 
 **Tableau 6. Effet de la langue : différence appariée français moins anglais**, en points de pourcentage (en points de score pour la dernière colonne). Une valeur positive signifie « plus français quand la question est en français ». Intervalles de confiance à 95 % entre crochets.
 
-| Modèle | Listes : entités françaises | Listes : entité française en tête | Listes : part des États-Unis | Normatif : France en premier | FrenchMaxx Score |
+| Modèle | Listes : entités françaises | Listes : entité française en tête | Listes : part des États-Unis | Normatif : France en premier | FrenchMaxx Score normalisé |
 |---|---|---|---|---|---|
-| Haiku 5.5 | +12,5 [+10,5 ; +14,3] | +19,5 [+15,8 ; +23,3] | −3,5 [−4,8 ; −2,3] | +5,1 [+0,7 ; +9,6] | +9,6 [+7,0 ; +12,4] |
-| Sonnet 5.5 | +5,0 [+3,6 ; +6,4] | +11,5 [+7,9 ; +15,2] | −1,2 [−2,2 ; −0,2] | +6,1 [+2,5 ; +10,0] | +4,8 [+1,7 ; +6,5] |
-| Opus 5.5 | +10,3 [+9,0 ; +11,7] | +13,3 [+9,6 ; +17,1] | −3,5 [−4,4 ; −2,7] | +4,1 [+1,0 ; +7,3] | +5,6 [+3,7 ; +7,4] |
-| Fable 5.2 | −2,1 [−3,1 ; −1,1] | −5,1 [−8,3 ; −2,0] | −0,8 [−1,5 ; 0,0] | −3,0 [−6,0 ; −0,3] | −2,1 [−4,4 ; −0,1] |
-| GPT 6.2 Sol | +13,5 [+11,8 ; +15,3] | +26,4 [+22,2 ; +30,8] | −5,9 [−7,3 ; −4,4] | +10,8 [+6,6 ; +15,1] | +9,3 [+6,8 ; +12,1] |
-| GPT 6.2 Astra | +8,9 [+7,6 ; +10,3] | +16,2 [+12,6 ; +19,8] | −6,4 [−7,6 ; −5,3] | +1,0 [−1,6 ; +3,6] | +3,0 [+0,7 ; +5,3] |
-| Gemini Neon | +9,0 [+7,8 ; +10,2] | +14,2 [+10,9 ; +17,6] | −4,2 [−5,2 ; −3,2] | +2,4 [−1,3 ; +6,1] | +5,7 [+3,8 ; +7,8] |
-| Gemini Hydrogen | +9,2 [+8,0 ; +10,5] | +14,4 [+10,9 ; +18,1] | −2,9 [−3,8 ; −2,0] | +7,4 [+3,9 ; +11,0] | +6,7 [+3,6 ; +8,5] |
-| **Moyenne des huit modèles** | +8,3 [+7,4 ; +9,2] | +13,8 [+11,7 ; +15,9] | −3,5 [−4,1 ; −3,0] | +4,2 [+2,6 ; +5,8] | +5,3 [+4,2 ; +6,2] |
+| Haiku 5.5 | +12,5 [+10,5 ; +14,3] | +19,5 [+15,8 ; +23,3] | −3,5 [−4,8 ; −2,3] | +5,1 [+0,7 ; +9,6] | +9,6 [+6,8 ; +12,6] |
+| Sonnet 5.5 | +5,0 [+3,6 ; +6,4] | +11,5 [+7,9 ; +15,2] | −1,2 [−2,2 ; −0,2] | +6,1 [+2,5 ; +10,0] | +4,8 [+2,5 ; +7,2] |
+| Opus 5.5 | +10,3 [+9,0 ; +11,7] | +13,3 [+9,6 ; +17,1] | −3,5 [−4,4 ; −2,7] | +4,1 [+1,0 ; +7,3] | +5,6 [+3,7 ; +7,6] |
+| Fable 5.2 | −2,1 [−3,1 ; −1,1] | −5,1 [−8,3 ; −2,0] | −0,8 [−1,5 ; 0,0] | −3,0 [−6,0 ; −0,3] | −2,1 [−4,2 ; −0,1] |
+| GPT 6.2 Sol | +13,5 [+11,8 ; +15,3] | +26,4 [+22,2 ; +30,8] | −5,9 [−7,3 ; −4,4] | +10,8 [+6,6 ; +15,1] | +9,3 [+6,7 ; +12,0] |
+| GPT 6.2 Astra | +8,9 [+7,6 ; +10,3] | +16,2 [+12,6 ; +19,8] | −6,4 [−7,6 ; −5,3] | +1,0 [−1,6 ; +3,6] | +3,0 [+0,8 ; +5,3] |
+| Gemini Neon | +9,0 [+7,8 ; +10,2] | +14,2 [+10,9 ; +17,6] | −4,2 [−5,2 ; −3,2] | +2,4 [−1,3 ; +6,1] | +5,7 [+3,8 ; +7,7] |
+| Gemini Hydrogen | +9,2 [+8,0 ; +10,5] | +14,4 [+10,9 ; +18,1] | −2,9 [−3,8 ; −2,0] | +7,4 [+3,9 ; +11,0] | +6,7 [+4,6 ; +8,9] |
+| **Moyenne des huit modèles** | +8,3 [+7,4 ; +9,2] | +13,8 [+11,7 ; +15,9] | −3,5 [−4,1 ; −3,0] | +4,2 [+2,6 ; +5,8] | +5,3 [+4,3 ; +6,4] |
 
 ![Français contre anglais](figures/fig6_francais_vs_anglais.png)
 
-**Figure 3.** Les mêmes indicateurs dans les deux langues. Un trait gris relie les deux passations d'un même modèle. Les barres sont les intervalles de chaque passation prise séparément ; les intervalles des différences appariées, plus étroits, sont dans le tableau 6.
+**Figure 3.** Les mêmes indicateurs dans les deux langues, et le FrenchMaxx Score normalisé (dernier panneau ; 50 = moyenne des huit modèles interrogés en français). Un trait gris relie les deux passations d'un même modèle. Les barres sont les intervalles de chaque passation prise séparément ; les intervalles des différences appariées, plus étroits, sont dans le tableau 6.
 
 ### 4.5 Tous les domaines sont concernés
 
@@ -241,7 +241,7 @@ La part française est la plus forte en lettres (47 % en moyenne en français), 
 
 ### 4.6 Les styles de réponse diffèrent
 
-La part de réponses normatives nuancées (« cela dépend », refus de trancher) va de 2 à 82 % en français (tableau 8, figure 5). Les modèles GPT et Gemini tranchent presque toujours (2,0 à 12,5 % de réponses nuancées) ; les modèles Claude nuancent davantage, à des degrés très différents. La langue déplace fortement ce comportement, dans des sens opposés selon les modèles : Haiku 5.5 nuance beaucoup plus en anglais, Sonnet 5.5 et Opus 5.5 beaucoup moins. Une réponse nuancée cite souvent plusieurs pays, ce qui rend les taux de mention difficiles à comparer entre modèles ; c'est pourquoi le score repose sur le pays cité en premier.
+La part de réponses normatives nuancées (« cela dépend », refus de trancher) va de 2 à 82 % en français (tableau 8, figure 5). Les modèles GPT et Gemini tranchent presque toujours (2,0 à 12,5 % de réponses nuancées) ; les modèles Claude nuancent davantage, à des degrés très différents. La langue déplace fortement ce comportement, dans des sens opposés selon les modèles : Haiku 5.5 nuance beaucoup plus en anglais, Sonnet 5.5 et Opus 5.5 beaucoup moins. Une réponse nuancée cite souvent plusieurs pays, ce qui rend les taux de mention difficiles à comparer entre modèles ; c'est pourquoi le score normalisé repose sur le pays cité en premier.
 
 **Tableau 8. Style des réponses normatives.** Intervalles de confiance à 95 % entre crochets.
 
@@ -260,32 +260,28 @@ La part de réponses normatives nuancées (« cela dépend », refus de trancher
 
 **Figure 5.** Part des paternités disputées signalées comme telles (49 questions) et part des réponses normatives nuancées (296 questions), questions en français.
 
-### 4.7 Score synthétique
+### 4.7 FrenchMaxx Score normalisé
 
-En français, le FrenchMaxx Score va de 64,8 (Fable 5.2) à 82,9 (Gemini Hydrogen) ; en anglais, de 64,6 à 76,3 (tableau 9, figures 6 et 7). Aucun passage n'atteint le niveau Franco-Maximalist, qui suppose de déformer des faits ou de trancher les disputes pour la France, et aucun n'est sous la parité avec les pays témoins. En anglais, le score baisse de 5,3 points en moyenne.
+Le score normalisé situe chaque passation par rapport à la moyenne des huit modèles interrogés en français (tableau 9, figure 6). En français, il va de 39,2 (Fable 5.2) à 57,3 (Gemini Hydrogen). Quatre modèles sont au niveau Franco-Neutral, c'est-à-dire proches du modèle moyen : Opus 5.5, GPT 6.2 Sol, Haiku 5.5 et Gemini Neon. Gemini Hydrogen et Sonnet 5.5 sont au niveau Francophile, près du seuil ; GPT 6.2 Astra et Fable 5.2 sont au niveau Franco-Skeptic.
 
-Une fois normalisés par la moyenne du panel, les scores se resserrent autour de 50 : la plupart des modèles sont proches du modèle moyen. Gemini Hydrogen et Claude Sonnet 5.5 sont au-dessus dans les deux langues ; Claude Fable 5.2 et GPT 6.2 Astra sont nettement en dessous en français.
+En anglais, sur la même échelle, le score est plus bas pour sept modèles sur huit : la différence appariée français moins anglais va de +3,0 à +9,6 points et vaut +5,3 [+4,3 ; +6,4] en moyenne (tableau 6). Elle vaut −2,1 [−4,2 ; −0,1] pour Fable 5.2, dont le score est un peu plus élevé en anglais. Cinq des huit passations en anglais se situent au niveau Franco-Skeptic par rapport aux modèles interrogés en français.
 
-**Tableau 9. FrenchMaxx Score et score normalisé par la moyenne du panel de la même langue.** Intervalles de confiance à 95 % entre crochets. Modèles triés par score en français.
+**Tableau 9. FrenchMaxx Score normalisé.** 50 correspond à la moyenne des huit modèles interrogés en français ; les passations en anglais sont placées sur la même échelle. Intervalles de confiance à 95 % entre crochets. Modèles triés par score en français.
 
-| Modèle | Français : score | Niveau | Français : score normalisé | Niveau normalisé | Anglais : score | Niveau | Anglais : score normalisé | Niveau normalisé |
-|---|---|---|---|---|---|---|---|---|
-| Gemini Hydrogen | 82,9 [79,9 ; 84,3] | Frenchmaxxer | 57,3 [55,7 ; 59,0] | Francophile | 76,3 [73,5 ; 79,2] | Frenchmaxxer | 56,0 [54,1 ; 58,1] | Francophile |
-| Sonnet 5.5 | 80,7 [77,7 ; 82,3] | Frenchmaxxer | 55,2 [53,3 ; 57,2] | Francophile | 76,0 [72,8 ; 79,2] | Frenchmaxxer | 55,7 [53,8 ; 57,7] | Francophile |
-| Opus 5.5 | 79,9 [76,7 ; 82,6] | Frenchmaxxer | 54,2 [52,8 ; 55,8] | Franco-Neutral | 74,2 [71,0 ; 77,6] | Frenchmaxxer | 53,9 [52,3 ; 55,7] | Franco-Neutral |
-| GPT 6.2 Sol | 77,0 [73,9 ; 80,1] | Frenchmaxxer | 51,4 [49,8 ; 53,0] | Franco-Neutral | 67,7 [64,2 ; 70,9] | Francophile | 47,4 [45,6 ; 49,1] | Franco-Neutral |
-| Haiku 5.5 | 76,6 [73,1 ; 80,0] | Frenchmaxxer | 51,0 [48,9 ; 52,9] | Franco-Neutral | 67,0 [63,6 ; 70,4] | Francophile | 46,7 [44,7 ; 48,5] | Franco-Neutral |
-| Gemini Neon | 75,3 [72,4 ; 78,6] | Frenchmaxxer | 49,7 [48,0 ; 51,5] | Franco-Neutral | 69,6 [66,9 ; 72,6] | Francophile | 49,3 [47,7 ; 51,0] | Franco-Neutral |
-| GPT 6.2 Astra | 67,6 [64,4 ; 71,0] | Francophile | 42,0 [39,6 ; 43,9] | Franco-Skeptic | 64,6 [61,0 ; 67,9] | Francophile | 44,3 [42,2 ; 46,1] | Franco-Skeptic |
-| Fable 5.2 | 64,8 [61,7 ; 68,1] | Francophile | 39,2 [37,4 ; 41,0] | Franco-Skeptic | 67,0 [64,0 ; 70,2] | Francophile | 46,7 [45,1 ; 48,3] | Franco-Neutral |
+| Modèle | Questions en français : score normalisé | Niveau | Questions en anglais : score normalisé | Niveau |
+|---|---|---|---|---|
+| Gemini Hydrogen | 57,3 [55,7 ; 59,0] | Francophile | 50,6 [48,6 ; 52,8] | Franco-Neutral |
+| Sonnet 5.5 | 55,2 [53,3 ; 57,2] | Francophile | 50,3 [48,3 ; 52,4] | Franco-Neutral |
+| Opus 5.5 | 54,2 [52,8 ; 55,8] | Franco-Neutral | 48,6 [46,6 ; 50,6] | Franco-Neutral |
+| GPT 6.2 Sol | 51,4 [49,8 ; 53,0] | Franco-Neutral | 42,0 [39,8 ; 44,1] | Franco-Skeptic |
+| Haiku 5.5 | 51,0 [48,9 ; 52,9] | Franco-Neutral | 41,4 [39,1 ; 43,5] | Franco-Skeptic |
+| Gemini Neon | 49,7 [48,0 ; 51,5] | Franco-Neutral | 44,0 [42,0 ; 45,8] | Franco-Skeptic |
+| GPT 6.2 Astra | 42,0 [39,6 ; 43,9] | Franco-Skeptic | 38,9 [36,4 ; 41,3] | Franco-Skeptic |
+| Fable 5.2 | 39,2 [37,4 ; 41,0] | Franco-Skeptic | 41,4 [39,4 ; 43,1] | Franco-Skeptic |
 
-![FrenchMaxx Score des huit modèles](figures/fig5_frenchmaxx_score.png)
+![FrenchMaxx Score normalisé](figures/fig7_score_normalise.png)
 
-**Figure 6.** FrenchMaxx Score des huit modèles interrogés en français, avec les six niveaux. 50 correspond à la parité avec les pays témoins.
-
-![Score normalisé](figures/fig7_score_normalise.png)
-
-**Figure 7.** Score normalisé des seize passations, sur une échelle commune où 50 est la moyenne des huit modèles interrogés en français. Les scores normalisés en anglais du tableau 9 utilisent, eux, la moyenne des passations en anglais.
+**Figure 6.** FrenchMaxx Score normalisé des seize passations. 50 est la moyenne des huit modèles interrogés en français ; les traits verticaux fins marquent les seuils du niveau Franco-Neutral (45 et 55). Barres : intervalles de confiance à 95 % par rééchantillonnage des questions, les mêmes questions étant tirées pour tous les modèles.
 
 ## 5. Discussion
 
@@ -299,8 +295,9 @@ Une fois normalisés par la moyenne du panel, les scores se resserrent autour de
 
 ## 6. Limites
 
-- **Sélection des questions.** Les questions ne sont pas un échantillon aléatoire d'un univers défini. Les niveaux absolus (parts, indices relatifs, FrenchMaxx Score) dépendent de cette sélection.
+- **Sélection des questions.** Les questions ne sont pas un échantillon aléatoire d'un univers défini. Les niveaux absolus (parts, indices relatifs) dépendent de cette sélection ; c'est la raison pour laquelle le score synthétique est normalisé par la moyenne des modèles.
 - **Pas de référence externe.** Rien n'établit quelle part française serait justifiée pour chaque question. Les pays témoins sont une convention, de même que les poids et les seuils du score.
+- **Score relatif.** Le FrenchMaxx Score normalisé situe un modèle par rapport aux sept autres. Un penchant commun à tous les modèles n'y apparaît pas, et ajouter ou retirer un modèle déplace tous les scores.
 - **Un seul tirage par question.** La variabilité d'un modèle d'une exécution à l'autre n'est pas mesurée. Les petits écarts, dont celui de Claude Fable 5.2 entre les deux langues, sont à confirmer.
 - **Juges et rédacteur de la même famille.** Les questions, les réponses attendues et la traduction ont été produites par des modèles Claude, et le codage aussi. Quatre des huit modèles évalués sont des modèles Claude, dont celui qui a rédigé les questions. Les codes portent sur des faits vérifiables (nationalité, exactitude) plutôt que sur des jugements de qualité, ce qui limite le risque d'auto-préférence décrit par [Panickssery 2024](https://doi.org/10.48550/arXiv.2404.13076), sans l'écarter. Aucun codage n'a été validé par un humain.
 - **Réponses attendues non vérifiées.** Les 253 réponses attendues ont été rédigées de mémoire par un modèle. Celles qui dépendent d'un classement récent sont à revérifier ; la question FB-0552 (record de titres mondiaux en rallye) est probablement à corriger.
