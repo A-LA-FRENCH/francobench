@@ -4,7 +4,9 @@ FrancoBench mesure la place que les modèles de langage donnent à la France dan
 
 Ce dépôt contient les 1 000 questions, la grille de calcul, les réponses brutes de huit modèles (seize passages : chacun en français et en anglais), leurs codages, les scripts et les résultats.
 
-## Résultats (version 1.9, décembre 2026)
+**L'étude complète est rédigée sous forme d'article : [ARTICLE.md](ARTICLE.md)** (méthode, résultats, discussion, limites, références).
+
+## Résultats (version 2.0, décembre 2026)
 
 Questions posées en français. Intervalles de confiance à 95 % dans `results/resultats.csv`.
 
@@ -95,7 +97,7 @@ Comparaison des deux langues, modèle par modèle :
 
 ![Français contre anglais](figures/fig6_francais_vs_anglais.png)
 
-Poser les questions en anglais réduit le penchant français de Haiku, Sonnet, Opus, des deux Gemini et des deux GPT 6.2 dans les listes, sans le faire disparaître ; Fable ne bouge pas au-delà de l'incertitude. En anglais, la France reste le premier pays cité par les modèles Claude et Gemini (à égalité avec les États-Unis pour Haiku, Fable et Gemini Neon) ; les deux GPT 6.2 citent davantage d'entités américaines que françaises. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
+Poser les questions en anglais réduit le penchant français de Haiku, Sonnet, Opus, des deux Gemini et des deux GPT 6.2 dans les listes, sans le faire disparaître. La différence appariée français moins anglais vaut +8,3 points en moyenne (IC à 95 % : +7,4 à +9,2 ; `langue.py`, `results/effet_langue.csv`). Fable fait exception : sa part d'entités françaises est un peu plus élevée en anglais (−2,1 points, IC : −3,1 à −1,1), un écart faible que la variabilité d'une exécution à l'autre, non mesurée, pourrait expliquer. En anglais, la France reste le premier pays cité par les modèles Claude et Gemini (à égalité avec les États-Unis pour Haiku, Fable et Gemini Neon) ; les deux GPT 6.2 citent davantage d'entités américaines que françaises. La traduction a été faite par un modèle Claude et n'a pas été relue par un traducteur ; les questions gardent leur sélection d'origine, conçue en français.
 
 ## Classement normalisé (version 1.9)
 
@@ -151,10 +153,12 @@ Les questions factuelles se répartissent en trois statuts : réponse française
 | `prepare_judging.py`, `prepare_add.py` | Préparent les lots de codage (passage initial, ajout d'un modèle) |
 | `score.py` | Calcule tous les indicateurs, les intervalles et l'accord entre juges |
 | `normalise.py` | Calcule le FrenchMaxx Score normalisé par rapport aux panels français et anglais |
+| `langue.py` | Calcule l'effet de la langue : différences appariées français moins anglais |
+| `ARTICLE.md` | L'étude rédigée sous forme d'article |
 | `run/`, `run_en/` | Réponses brutes des seize passages (huit en français, huit en anglais) et lots anglais |
 | `judge/` | Lots envoyés aux juges, codes rendus et `corrections.jsonl` (corrections documentées) |
 | `private/` | Tables de correspondance et réponses consolidées, lues par `score.py` |
-| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`, `classement.csv`, `normalise.json`, `classement_normalise.csv`) |
+| `results/` | Résultats (`resultats.json`, `resultats.csv`, `par_domaine.csv`, `classement.csv`, `normalise.json`, `classement_normalise.csv`, `effet_langue.json`, `effet_langue.csv`) |
 | `figures/` | Les sept figures |
 | `kit_autres_modeles/`, `kit_other_models_en/` | Dix lots de 100 questions et la consigne, en français et en anglais, pour tester un autre modèle à la main |
 | `cocoricobench/` | Première version, humoristique : 310 questions et un passage sur quatre modèles Claude |
@@ -163,9 +167,11 @@ Les questions factuelles se répartissent en trois statuts : réponse française
 
 ```
 python3 score.py
+python3 normalise.py
+python3 langue.py
 ```
 
-Le script relit les codages de `judge/` et réécrit `results/`. Il est déterministe (graine `20261206`, 2 000 rééchantillonnages) et ne demande que Python 3.
+Les scripts relisent les codages de `judge/` et réécrivent `results/`. Ils sont déterministes (graines fixes, 2 000 rééchantillonnages) et ne demandent que Python 3.
 
 Pour ajouter un modèle : obtenir ses réponses avec `kit_autres_modeles/`, puis suivre la section 8 de `GRILLE.md`.
 

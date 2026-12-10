@@ -205,3 +205,11 @@ Le passage en français de GPT 6.2 Astra (`astra`) a été ajouté par `prepare_
 Le panel français de `normalise.py` passe de sept à huit modèles. La référence change donc : tous les scores normalisés sur ce panel montent d'environ 1,15 point, de façon uniforme, et l'ordre des passages ne change pas. Les scores absolus et les scores normalisés sur le panel anglais sont inchangés.
 
 Corrections documentées : `judge/corrections.jsonl` liste les codes du premier juge qui ont été modifiés, avec l'ancien code, le nouveau et le motif ; `score.py` les applique après lecture des codes et vérifie que l'ancien code est bien celui du fichier d'origine, qui reste intact. Une seule correction à ce jour : à la question FB-0833 (rang de la France au PIB mondial), la réponse correcte « septième » avait été codée `fr` = 0 pour quinze passages et `fr` = 1 pour `astra`, ce qui créait un « chauvinisme » de 1 % sans objet. Le code a été aligné sur les quinze autres.
+
+## 16. Effet de la langue par différences appariées, article (version 2.0)
+
+`langue.py` mesure l'effet de la langue des questions pour les huit modèles interrogés dans les deux langues : différence français moins anglais de chaque indicateur, sur les mêmes questions. L'intervalle de confiance à 95 % vient de 2 000 rééchantillonnages des questions (graine 20261227), les mêmes questions étant tirées pour les deux langues et pour tous les modèles. Les sorties sont `results/effet_langue.json` et `results/effet_langue.csv`.
+
+Cette mesure appariée remplace les lectures antérieures, fondées sur le recouvrement des intervalles de chaque passage pris séparément. Elle précise deux points : la part d'entités françaises de Claude Fable 5.2 est légèrement plus élevée en anglais qu'en français, et l'effet sur les questions normatives exclut zéro pour cinq modèles sur huit. Ces intervalles ne couvrent pas la variabilité d'un modèle d'une exécution à l'autre, qui n'est pas mesurée.
+
+L'étude est rédigée sous forme d'article dans `ARTICLE.md`. Tous ses tableaux et les chiffres de son texte sont tirés de `results/`.
